@@ -3205,8 +3205,8 @@ window.TRPG = {
       "emoji": "🩺",
       "history": [
        {
-        "mark": "-",
-        "title": "院內感染",
+        "mark": "- 院內感染",
+        "title": "",
         "note": ""
        }
       ],
