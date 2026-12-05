@@ -1348,21 +1348,6 @@ window.TRPG = {
    "moduleUrl": ""
   },
   {
-   "id": "r054",
-   "title": "院內感染",
-   "status": "準備中",
-   "role": "PL",
-   "kp": "九五",
-   "pc": "四葉 淳也",
-   "partners": "千葉、三號、寶",
-   "platform": "",
-   "start": "",
-   "end": "",
-   "sessions": "",
-   "hours": "",
-   "moduleUrl": ""
-  },
-  {
    "id": "r055",
    "title": "怪物a",
    "status": "準備中",
@@ -1391,6 +1376,21 @@ window.TRPG = {
    "sessions": "",
    "hours": "",
    "moduleUrl": ""
+  },
+  {
+   "id": "r054",
+   "title": "院內感染",
+   "status": "進行中",
+   "role": "PL",
+   "kp": "九五",
+   "pc": "四葉 淳也",
+   "partners": "千葉、三號、寶",
+   "platform": "ココフォリア",
+   "start": "2026-12-01",
+   "end": "",
+   "sessions": "",
+   "hours": "",
+   "moduleUrl": "https://drive.google.com/file/d/1J88sTw_dphlCx6Pmi6P8N8EeQdJqoGrW/view"
   }
  ],
  "modules": [
@@ -1494,7 +1494,7 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "50% 50%"
   },
   {
    "name": "變身",
@@ -1835,7 +1835,7 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "50% 50%"
   },
   {
    "name": "FRaTRlCiDE",
@@ -3117,24 +3117,101 @@ window.TRPG = {
        }
       ],
       "photo": "photos/modern-9.webp",
-      "intro": "",
-      "ccf": ""
+      "intro": "出生於一般的家庭，在金澤市長大，雙親都是學校老師，原本也希望轟堂可以當老師，但不知道為什麼就跑去唸了警校，最後當上警察。雙親雖然無奈，卻也沒有阻止，就放任他去了。\n\n二十七歲和正妹女朋友結婚，生了兩個小孩（姊弟），分別是六歲和三歲。不知道從哪裡認識的老婆，即使被朋友逼問也不會說明。\n\n自小開始就很喜歡運動，不如說是個健身狂人，從小就養成早起外出跑步的習慣。即使到了警察廳工作也沒有停止，每天早上會先跑步到隔了兩站距離的車站，再轉電車去警察廳工作。只要沒有加班或執勤的日子，便會去健身房健身一個小時才回家。假日時會早起出門跑步，接下來的時間都會拿來陪家人。\n\n不知道何時開始不敢使用手槍，光是舉起手槍就會渾身顫抖，也不記得自己這樣的原因，即使被問了也無法說明。為了補足無法使用手槍的缺點，開始學習拳擊，從原本下班健身，改為去拳擊館練習。因為這樣，包包裡必會放著拳擊手套。\n\n非常喜歡零課的大家，雖然組員們好像有點冷淡，但為了讓零課的氣氛活絡，會繼續努力逗大家笑的。",
+      "ccf": {
+       "kind": "character",
+       "data": {
+        "name": "轟堂 金仁久",
+        "initiative": 7,
+        "status": [
+         {
+          "label": "HP",
+          "value": 16,
+          "max": 16
+         },
+         {
+          "label": "MP",
+          "value": 12,
+          "max": 12
+         },
+         {
+          "label": "SAN",
+          "value": 60,
+          "max": 99
+         },
+         {
+          "label": "LUK",
+          "value": 75,
+          "max": 99
+         }
+        ],
+        "params": [
+         {
+          "label": "STR",
+          "value": "90"
+         },
+         {
+          "label": "CON",
+          "value": "75"
+         },
+         {
+          "label": "DEX",
+          "value": "80"
+         },
+         {
+          "label": "POW",
+          "value": "60"
+         },
+         {
+          "label": "APP",
+          "value": "55"
+         },
+         {
+          "label": "SIZ",
+          "value": "90"
+         },
+         {
+          "label": "INT",
+          "value": "70"
+         },
+         {
+          "label": "EDU",
+          "value": "68"
+         },
+         {
+          "label": "DB",
+          "value": "1D6"
+         }
+        ],
+        "color": "#a22041",
+        "secret": false,
+        "invisible": false,
+        "hideStatus": false,
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=70 偵查\ncc<=65 聆聽\ncc<=45 圖書館使用\ncc<=40 追蹤\ncc<=55 話術\ncc<=60 急救\ncc<=30 美術\ncc<=54 自動車駕駛\ncc<=75 迴避\ncc<=35 攀爬\ncc<=80 鬥毆\n1D3+{DB} 傷害\ncc<=70 火器【手槍】\ncc<=45 法律\ncc<=65 日語"
+       }
+      }
      },
      {
       "id": "sample-yotsuba",
       "name": "四葉 淳也",
-      "reading": "",
-      "gender": "",
+      "reading": "よつば じゅんや",
+      "gender": "M",
       "lock": false,
-      "birthday": "",
-      "age": "",
-      "nation": "",
-      "job": "",
-      "color": "#3A94C7",
-      "emoji": "",
-      "history": [],
-      "photo": "",
-      "intro": "（範例）這是用 CCFOLIA 匯入資料示範的調查員，可以刪掉或改成你自己的。",
+      "birthday": "8-20",
+      "age": "32",
+      "nation": "日本",
+      "job": "醫生",
+      "color": "#3a94c7",
+      "emoji": "🩺",
+      "history": [
+       {
+        "mark": "- 院內感染",
+        "title": "",
+        "note": ""
+       }
+      ],
+      "photo": "photos/sample-yotsuba-mxaio7m3.webp",
+      "intro": "出生於醫院世家，不負眾望的也成為醫生，原本的夢想是成為獸醫，但當知道弟妹裡沒人願意繼承，便毅然決然地轉換跑道，是四葉醫院的第一繼承人。雖然沒辦法當獸醫，但對於自己的選擇沒有後悔，也很高興家裡的孩子可以選擇自己喜歡的工作。\n\n因為不討厭小孩子，所以在選擇領域時選了小兒科，工作之餘也學習如何經營醫院。很受小朋友病患歡迎，常常巡房回到診間時，頭髮都會被小朋友亂綁。工作時會隨身攜帶各種可愛的小貼紙，巡房時會送給病患。\n\n個性溫和，不太喜歡與人吵架，唯獨遇到家裡的孩子被欺負時會生氣，非常疼愛自家的弟弟妹妹，及伯父的兒子（堂弟）。",
       "ccf": {
        "kind": "character",
        "data": {
