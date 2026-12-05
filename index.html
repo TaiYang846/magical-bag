@@ -177,6 +177,7 @@ dialog::backdrop{background:rgba(10,14,35,.55)}
 .totop{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:6;width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(6px);color:var(--ink);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
 .totop.show{opacity:1;pointer-events:auto;transform:none}.totop:hover{background:var(--sun);border-color:var(--acc)}
 .totop svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.lnk{font:inherit;font-size:13px;color:var(--mute);background:none;border:0;cursor:pointer;opacity:.6}.lnk:hover{opacity:1;text-decoration:underline}
 footer{margin-top:72px;padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:13px;text-align:center}
 @media (prefers-reduced-motion:reduce){.tg::after{transition:none}.totop{transition:none}.sun::before{animation:none}.spine{transition:none}html{scroll-behavior:auto}}
 </style>
@@ -202,15 +203,16 @@ footer{margin-top:72px;padding:28px 0 48px;border-top:1px solid var(--line);colo
 <section id="shelf" class="page"><div class="wrap"><h2>模組書架</h2><p class="sub">一本書脊就是一個模組：書越高，人數越多；頂端金色是有秘密 HO。點開看詳細。</p>
  <div class="bar" id="shelfBar"></div><div class="shelf" id="books"></div></div></section>
 </main>
-<footer><div class="wrap">想改內容：打開 <b>data.js</b> 修改後存檔就好，不用動這個檔案。</div></footer>
+<footer><div class="wrap"><button class="lnk" id="editBtn">編輯</button></div></footer>
 <button class="totop" id="toTop" aria-label="回到最上面"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <dialog id="dlg"></dialog>
 <dialog id="lg"><div class="bk"><div class="in" style="padding-top:24px"><h3 style="font-size:20px">登入</h3><div class="fld"><input id="acc" type="text" placeholder="帳號" autocomplete="username" autocapitalize="off" aria-label="帳號"><input id="pw" type="password" placeholder="密碼" autocomplete="current-password" aria-label="密碼"></div><button class="pill" id="pwGo" style="background:var(--ink);color:var(--paper);width:100%;margin-top:12px;padding:6px">登入</button><p class="err" id="pwErr" role="alert"></p></div></div></dialog>
 
 <script src="data.js"></script>
 <script src="private.js"></script>
-<script>
+<script id="app">
 const D=window.TRPG,P=D.profile,$=s=>document.querySelector(s);
+const IMG=p=>(window.PENDING&&window.PENDING[p])||p;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const chip=(t,on)=>`<span class="chip ${on===undefined?"":on?"on":"off"}">${esc(t)}</span>`;
 const hrs=t=>{const h=/([\d.]+)\s*hr/.exec(t||""),m=/(\d+)\s*min/.exec(t||"");return (h?+h[1]:0)+(m?+m[1]/60:0)};
@@ -219,7 +221,7 @@ const now=new Date();
 
 /* ---------- 名片 ---------- */
 $("#name").textContent=P.name;
-$("#frame").innerHTML=P.avatar?`<img src="${esc(P.avatar)}" alt="${esc(P.name)}">`:'<div class="sun"><span class="ph">圖片</span></div>';
+$("#frame").innerHTML=P.avatar?`<img src="${esc(IMG(P.avatar))}" alt="${esc(P.name)}">`:'<div class="sun"><span class="ph">圖片</span></div>';
 $("#tag").textContent=`${P.since} 年入坑，TRPG 經歷約 ${now.getFullYear()-P.since} 年`;
 $("#upd").textContent=`${P.updated} 編輯`;
 let runs=D.runs;
@@ -300,7 +302,7 @@ $("#shelfBar").addEventListener("input",e=>{if(e.target.id==="sq"){fm.q=e.target
 function openMod(i){
  const m=D.modules[i],[main,...alias]=m.name.split(/\s+/);
  const col=TC[typ(m)]||TC["未分類"];
- $("#dlg").innerHTML=`<div class="bk"><div class="cvbox">${m.cover?`<img src="${esc(m.cover)}" alt="${esc(main)} 封面" style="object-position:${esc(m.coverPos||"50% 50%")}">`:`<div class="cvph" style="background:${col}">封面</div>`}<button class="x" aria-label="關閉" onclick="dlg.close()">×</button></div>
+ $("#dlg").innerHTML=`<div class="bk"><div class="cvbox">${m.cover?`<img src="${esc(IMG(m.cover))}" alt="${esc(main)} 封面" style="object-position:${esc(m.coverPos||"50% 50%")}">`:`<div class="cvph" style="background:${col}">封面</div>`}<button class="x" aria-label="關閉" onclick="dlg.close()">×</button></div>
  <div class="in"><h3>${esc(main)}</h3>${alias.length?`<p class="al">${esc(alias.join(" "))}</p>`:""}<p class="al">${esc(m.author)}</p>
  <div class="row" style="margin-top:10px">${[m.players,m.era,...m.type].filter(Boolean).map(x=>chip(x)).join("")}${m.secret?chip("秘密 HO"):""}${m.mode?chip(m.mode):""}${m.translated?chip("有中文翻譯"):""}</div>
  ${m.intro?`<p class="intro">${esc(m.intro)}</p>`:""}${m.note?`<p class="note">「${esc(m.note)}」</p>`:""}${m.url?`<a class="btn" href="${esc(m.url)}" target="_blank" rel="noopener">前往商品頁</a>`:""}</div></div>`;
@@ -315,10 +317,12 @@ const hx=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("
 async function decrypt(acc,pw){const P=window.TRPG_PRIVATE,a=acc.trim().toLowerCase(),id=hx(await crypto.subtle.digest("SHA-256",new TextEncoder().encode("trpg:"+a))),E=P.users.find(u=>u.id===id);if(!E)throw new Error("no user");
  const k0=await crypto.subtle.importKey("raw",new TextEncoder().encode(a+":"+pw),"PBKDF2",false,["deriveKey"]);
  const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:b64(E.salt),iterations:P.iter,hash:"SHA-256"},k0,{name:"AES-GCM",length:256},false,["decrypt"]);
- return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b64(E.iv)},key,b64(E.ct))))}
+ const raw=new Uint8Array(await crypto.subtle.decrypt({name:"AES-GCM",iv:b64(E.iv)},key,b64(E.ct))),dk=await crypto.subtle.importKey("raw",raw,"AES-GCM",false,["decrypt"]);
+ const out=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b64(P.payload.iv)},dk,b64(P.payload.ct))));window.DEK=raw;return out}
+
 function paintLogin(){$("#loginBtn").textContent=PRIV?"🔓 登出":"🔒 登入";$("#lockHint").textContent=PRIV?"":"點開每個團可看詳細資訊；心得、團錄、房間需登入才能點選。";
  runs=D.runs.concat(PRIV?(PRIV.runs||[]).map(r=>({...r,hidden:true})):[]);drawStats();drawLog()}
-async function tryLogin(acc,pw,quiet){try{PRIV=await decrypt(acc,pw);try{sessionStorage.setItem("cred",JSON.stringify([acc,pw]))}catch(e){}$("#lg").close();paintLogin()}catch(e){if(!quiet)$("#pwErr").textContent=window.crypto&&crypto.subtle?"帳號或密碼不對，再試一次。":"這個環境不支援加密，請用 https 網址開啟。"}}
+async function tryLogin(acc,pw,quiet){try{PRIV=await decrypt(acc,pw);try{sessionStorage.setItem("cred",JSON.stringify([acc,pw]))}catch(e){}$("#lg").close();paintLogin();if(window.__wantEdit){window.__wantEdit=0;openEditor()}}catch(e){if(!quiet)$("#pwErr").textContent=window.crypto&&crypto.subtle?"帳號或密碼不對，再試一次。":"這個環境不支援加密，請用 https 網址開啟。"}}
 $("#loginBtn").onclick=()=>{if(PRIV){PRIV=null;try{sessionStorage.removeItem("cred")}catch(e){}paintLogin()}else{$("#pwErr").textContent="";$("#pw").value="";$("#lg").showModal();$("#acc").focus()}};
 const go=()=>tryLogin($("#acc").value,$("#pw").value);
 $("#pwGo").onclick=go;[$("#acc"),$("#pw")].forEach(i=>i.addEventListener("keydown",e=>{if(e.key==="Enter")go()}));
@@ -337,7 +341,7 @@ const fmtBd=bd=>{const m=/^(\d+)-(\d+)$/.exec(bd||"");return m?`${m[1]}月${m[2]
 const bdTxt=bd=>bd?(zod(bd)?zod(bd)+" ":"生日 ")+fmtBd(bd):"";
 const allPC=PCS.eras.flatMap(e=>e.cards.map(c=>({...c,era:e.name})));
 let pe=PCS.eras[0].id;const sym={F:"♀",M:"♂"};
-const photo=c=>`<div class="pph">${c.photo?`<img src="${esc(c.photo)}" alt="${esc(c.name)}">`:`<span>${esc(c.emoji||"👤")}</span>`}</div>`;
+const photo=c=>`<div class="pph">${c.photo?`<img src="${esc(IMG(c.photo))}" alt="${esc(c.name)}">`:`<span>${esc(c.emoji||"👤")}</span>`}</div>`;
 $("#pcNote").textContent=PCS.note;
 function drawPCs(){
  $("#pcBar").innerHTML=PCS.eras.map(e=>`<button class="pill" data-e="${e.id}" aria-pressed="${pe===e.id}">${esc(e.name)}・${e.cards.length}</button>`).join("")+`<span class="sub" style="margin:0 0 0 8px">${Object.entries(PCS.legend).map(([k,v])=>`${esc(k)} ${esc(v)}`).join("　")}</span>`;
@@ -381,6 +385,12 @@ function route(){const h=location.hash.slice(1),pm=/^pc\/(.+)$/.exec(h),id=pm?"p
  document.querySelectorAll(".tabs a").forEach(a=>a.getAttribute("href")==="#"+tab?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  scrollTo(0,0)}
 addEventListener("hashchange",route);route();
+
+/* ---------- 編輯台入口 ---------- */
+window.APP={priv:()=>PRIV,reboot(){document.querySelectorAll("body>:not(script)").forEach(e=>e.replaceWith(e.cloneNode(true)));new Function(document.getElementById("app").textContent)()}};
+function openEditor(){if(!PRIV){window.__wantEdit=1;$("#pwErr").textContent="編輯前請先登入";$("#lg").showModal();return}
+ if(window.TRPG_EDIT)return TRPG_EDIT.open();const s=document.createElement("script");s.src="edit.js";s.onload=()=>TRPG_EDIT.open();s.onerror=()=>alert("找不到 edit.js，請確認它有一起上傳。");document.body.append(s)}
+$("#editBtn").onclick=openEditor;
 </script>
 </body>
 </html>
