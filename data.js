@@ -3,7 +3,7 @@
 window.TRPG = {
  "profile": {
   "name": "太陽",
-  "avatar": "",
+  "avatar": "avatar/img-mxak1xwx.jpg",
   "since": 2021,
   "updated": "2026.5.21",
   "systems": {
