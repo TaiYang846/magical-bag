@@ -110,19 +110,20 @@ function ruleSpec(s){const L=a=>(a||[]).map(r=>Array.isArray(r)?r.join("｜"):r)
 const nextId=()=>"r"+String(Math.max(0,...[...D.runs,...W.runs].map(r=>+String(r.id).slice(1)||0))+1).padStart(3,"0");
 function editRun(r,h){const L=W.links[r.id]||{};modal(r.title?"編輯經歷":"新增經歷",RUN,{...r,_hidden:h,_review:L.review||"",_log:L.log||"",_room:L.room||""},o=>{
  if(!o.title.trim())return alert("請填團名"),false;const n={};for(const k in o)if(k[0]!=="_")n[k]=o[k];
- D.runs=D.runs.filter(x=>x.id!==n.id);W.runs=W.runs.filter(x=>x.id!==n.id);(o._hidden?W.runs:D.runs).push(n);
+ const put=a=>{const i=a.findIndex(x=>x.id===n.id);i>=0?a[i]=n:a.push(n)};if(o._hidden){D.runs=D.runs.filter(x=>x.id!==n.id);put(W.runs)}else{W.runs=W.runs.filter(x=>x.id!==n.id);put(D.runs)}
  const l=Object.fromEntries(Object.entries({review:o._review,log:o._log,room:o._room}).filter(([,v])=>v));Object.keys(l).length?W.links[n.id]=l:delete W.links[n.id]})}
 function editIn(title,spec,obj,arr,isNew){modal(title,spec,structuredClone(obj),o=>{if(isNew)arr.push(o);else Object.assign(obj,o)})}
 function editPC(c,e,isNew){const eras=D.pcs.eras;modal(isNew?"新增調查員":"編輯調查員",PC(eras),{...structuredClone(c),_era:e.id},o=>{const era=eras.find(x=>x.id===o._era),n={...o};delete n._era;
- if(!n.name.trim())return alert("請填姓名"),false;e.cards=e.cards.filter(x=>x.id!==n.id);era.cards.push(n)})}
+ if(!n.name.trim())return alert("請填姓名"),false;const i=e.cards.findIndex(x=>x.id===n.id);if(i>=0&&era===e)e.cards[i]=n;else{if(i>=0)e.cards.splice(i,1);era.cards.push(n)}})}
 function editRule(i,o){modal("編輯房規",ruleSpec(o),o,x=>{D.rules[i]=x},{html:`<div class="fa" style="justify-content:flex-start;margin-top:10px"><button class="eb" data-x="ab">＋新增區塊</button>${(o.blocks||[]).map((b,j)=>`<button class="eb" data-x="db${j}">刪除區塊 ${j+1}</button>`).join("")}</div>`,
  on:(x,o)=>{x==="ab"?(o.blocks=o.blocks||[]).push({h:"新區塊",items:[]}):o.blocks.splice(+x.slice(2),1);editRule(i,o)}})}
 const del=(n,f)=>{if(confirm(`確定要刪除「${n}」嗎？`)){f();S.dirty=true;render()}};
+function mvPC(i,d){const{o,e}=LIST[i],a=e.cards,j=a.indexOf(o),k=j+d;if(k<0||k>=a.length)return;[a[j],a[k]]=[a[k],a[j]];S.dirty=true;render()}
 const ACT={
  runs:{add:()=>editRun({id:nextId(),title:"",status:"準備中",role:"KP",kp:"太陽",pc:"",partners:"",platform:"ココフォリア",start:"",end:"",sessions:"",hours:"",moduleUrl:""},false),ed:i=>editRun(LIST[i].o,LIST[i].h),
   dl:i=>del(LIST[i].o.title,()=>{const id=LIST[i].o.id;D.runs=D.runs.filter(x=>x.id!==id);W.runs=W.runs.filter(x=>x.id!==id);delete W.links[id]})},
  mods:{add:()=>editIn("新增模組",MOD,{name:"",alias:"",author:"",players:"",era:"",type:[],secret:false,mode:"",url:"",note:"",translated:false,cover:"",intro:"",coverPos:""},D.modules,true),ed:i=>editIn("編輯模組",MOD,LIST[i].o,D.modules),dl:i=>del(LIST[i].o.name,()=>D.modules.splice(LIST[i].i,1))},
- pcs:{add:()=>editPC({id:"pc-"+Date.now().toString(36),name:"",reading:"",gender:"",lock:false,birthday:"",age:"",nation:"",job:"",color:"#9aa3c7",emoji:"",history:[],photo:"",intro:"",ccf:""},D.pcs.eras[0],true),ed:i=>editPC(LIST[i].o,LIST[i].e),dl:i=>del(LIST[i].o.name,()=>LIST[i].e.cards=LIST[i].e.cards.filter(x=>x!==LIST[i].o))},
+ pcs:{add:()=>editPC({id:"pc-"+Date.now().toString(36),name:"",reading:"",gender:"",lock:false,birthday:"",age:"",nation:"",job:"",color:"#9aa3c7",emoji:"",history:[],photo:"",intro:"",ccf:""},D.pcs.eras[0],true),ed:i=>editPC(LIST[i].o,LIST[i].e),up:i=>mvPC(i,-1),dn:i=>mvPC(i,1),dl:i=>del(LIST[i].o.name,()=>LIST[i].e.cards=LIST[i].e.cards.filter(x=>x!==LIST[i].o))},
  mines:{add:()=>editIn("新增項目",MINE,{item:"",level:"yellow",note:""},D.mines,true),ed:i=>editIn("編輯項目",MINE,LIST[i].o,D.mines),dl:i=>del(LIST[i].o.item,()=>D.mines.splice(LIST[i].i,1))},
  rules:{add:()=>{D.rules.push({title:"新段落",items:[]});S.dirty=true;render()},ed:i=>editRule(i,structuredClone(D.rules[i])),dl:i=>del(D.rules[i].title,()=>D.rules.splice(i,1))},
  prof:{apply(){read($("#pf"),PROF(),D);S.dirty=true;st("已套用，記得按「儲存到 GitHub」")}},
@@ -136,12 +137,12 @@ const ACT={
 const ACC=()=>window.TRPG_PRIVATE.users.map(u=>W.accts.find(a=>a.id===u.id)||{id:u.id,name:"（舊帳號，沒有記錄名稱）",at:""});
 const TABS=[["prof","名片"],["rules","房規"],["runs","經歷"],["pcs","調查員"],["mines","地雷"],["mods","模組"],["acct","帳號"],["gh","GitHub 設定"]];
 const st=(m,err)=>{S.msg=m;const e=$("#est");if(e){e.textContent=m;e.style.color=err?"var(--red)":""}};
-const listHtml=rows=>rows.map((r,i)=>(r.m+r.s).toLowerCase().includes(S.q.toLowerCase())?`<div class="li"><div><b>${esc(r.m)}</b><small>${esc(r.s)}</small></div><button class="eb" data-act="ed" data-i="${i}">編輯</button><button class="eb" data-act="dl" data-i="${i}">刪除</button></div>`:"").join("");
+const listHtml=rows=>rows.map((r,i)=>(r.m+r.s).toLowerCase().includes(S.q.toLowerCase())?`<div class="li"><div><b>${esc(r.m)}</b><small>${esc(r.s)}</small></div>${r.mv?`<button class="eb" data-act="up" data-i="${i}" title="往前移">↑</button><button class="eb" data-act="dn" data-i="${i}" title="往後移">↓</button>`:""}<button class="eb" data-act="ed" data-i="${i}">編輯</button><button class="eb" data-act="dl" data-i="${i}">刪除</button></div>`:"").join("");
 const lp=(rows,lab)=>{LIST=rows;return `<div class="tb"><button class="eb pri" data-act="add">＋ ${lab}</button><input id="eq" type="search" placeholder="搜尋" value="${esc(S.q)}"></div><div class="ls" id="ls">${listHtml(rows)}</div>`};
 function pane(){const p=$("#epane"),t=S.tab;
  if(t==="runs")p.innerHTML=lp([...D.runs.map(o=>({o,h:0})),...W.runs.map(o=>({o,h:1}))].sort((a,b)=>(b.o.start||"9").localeCompare(a.o.start||"9")).map(x=>({...x,m:(x.h?"🔒 ":"")+x.o.title,s:`${x.o.role}・${x.o.status}・${x.o.start||"未開始"}`})),"新增經歷");
  else if(t==="mods")p.innerHTML=lp(D.modules.map((o,i)=>({o,i,m:o.name,s:[o.author,o.players,o.type.join("／")].filter(Boolean).join("・")})),"新增模組");
- else if(t==="pcs")p.innerHTML=lp(D.pcs.eras.flatMap(e=>e.cards.map(o=>({o,e,m:o.name,s:e.name+"・"+(o.job||"")}))),"新增調查員");
+ else if(t==="pcs")p.innerHTML=lp(D.pcs.eras.flatMap(e=>e.cards.map(o=>({o,e,m:o.name,s:e.name+"・"+(o.job||""),mv:1}))),"新增調查員");
  else if(t==="mines")p.innerHTML=`<label class="ef w" style="margin-bottom:12px"><span>其他備註（顯示在地雷頁下方）</span><textarea id="rmk" rows="3">${esc(D.mineRemark)}</textarea></label>`+lp(D.mines.map((o,i)=>({o,i,m:o.item,s:LV[o.level]+(o.note?"・"+o.note:"")})),"新增項目");
  else if(t==="rules")p.innerHTML=lp(D.rules.map((o,i)=>({o,i,m:o.title,s:`${(o.items||[]).length} 條・${(o.blocks||[]).length} 個區塊`})),"新增段落");
  else if(t==="prof"){const sp=PROF();p.innerHTML=`<div id="pf"><div class="ff">${sp.map(f=>fld(f,D)).join("")}</div></div><div class="fa"><button class="eb pri" data-act="apply">套用變更</button></div>`;wire($("#pf"),sp,D)}
