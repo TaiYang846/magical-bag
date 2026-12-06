@@ -2878,7 +2878,7 @@ window.TRPG = {
    "type": [
     "Closed"
    ],
-   "secret": false,
+   "secret": true,
    "mode": "新規限",
    "url": "https://hin4society.booth.pm/items/4648370",
    "note": "NPC很帥",
