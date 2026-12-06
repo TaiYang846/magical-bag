@@ -283,6 +283,7 @@ drawLog();
 
 /* ---------- 模組書架 ---------- */
 const TC={"City探索":"#4a6fa8","Closed":"#b0506c","タイマン":"#35806b","回SAN本":"#7563b0","推理":"#9a6b2a","未分類":"#6b7186"};
+const tcol=t=>TC[t]||(t==="未分類"?"#6b7186":`hsl(${[...t].reduce((a,c)=>a*31+c.charCodeAt(0),7)%360} 38% 36%)`);
 const typ=m=>m.type[0]||"未分類";
 const rng=m=>{const n=(m.players.match(/\d+/g)||[]).map(Number);return n.length?[n[0],n[1]??n[0]]:[5,9]};
 const ht=m=>{const h=rng(m)[1];return h<=1?112:h<=2?130:h<=4?148:166};
@@ -293,13 +294,13 @@ const PL=["全部","1人","2人","3–4人","5人以上"];
 const hit=(m,p)=>{const[l,h]=rng(m);return p==="全部"||(p==="1人"?l<=1&&h>=1:p==="2人"?l<=2&&h>=2:p==="3–4人"?l<=4&&h>=3:h>=5)};
 function drawShelf(){
  const types=["全部",...new Set(D.modules.map(typ))];
- if(!KS)$("#shelfBar").innerHTML=types.map(t=>`<button class="pill" data-t="${t}" aria-pressed="${fm.type===t}">${t!=="全部"?`<span class="legend"><i style="background:${TC[t]||TC["未分類"]}"></i>${t}</span>`:t}</button>`).join("")+'<span class="sep"></span>'
+ if(!KS)$("#shelfBar").innerHTML=types.map(t=>`<button class="pill" data-t="${t}" aria-pressed="${fm.type===t}">${t!=="全部"?`<span class="legend"><i style="background:${tcol(t)}"></i>${t}</span>`:t}</button>`).join("")+'<span class="sep"></span>'
   +`<select id="spl" aria-label="人數">${PL.map(p=>`<option ${fm.pl===p?"selected":""}>${p}</option>`).join("")}</select>`
   +`<button class="pill" id="ssec" aria-pressed="${fm.sec}">有秘密 HO</button>`
   +`<input id="sq" type="search" placeholder="搜尋名稱、作者" value="${esc(fm.q)}" aria-label="搜尋模組"><span class="sub" style="margin:0" id="cnt"></span>`;
  const list=D.modules.map((m,i)=>({m,i})).filter(({m})=>(fm.type==="全部"||m.type.includes(fm.type)||(fm.type==="未分類"&&!m.type.length))&&hit(m,fm.pl)&&(!fm.sec||m.secret)&&(m.name+(m.alias||"")+m.author).toLowerCase().includes(fm.q.toLowerCase()));
  $("#cnt").textContent=`共 ${list.length} 本`;
- $("#books").innerHTML=list.map(({m,i})=>`<div class="slot" data-n="${esc(m.alias?m.name+"\n"+m.alias:m.name)}" style="--h:${ht(m)}px"><button class="spine ${m.secret?"sec":""}" data-i="${i}" aria-label="${esc(m.name)}" style="height:${ht(m)}px;width:${spw(m,i)}px;background:${TC[typ(m)]||TC["未分類"]}">${esc(m.name)}</button></div>`).join("")||'<p class="sub" style="padding:20px">書架上沒有符合的模組。</p>';
+ $("#books").innerHTML=list.map(({m,i})=>`<div class="slot" data-n="${esc(m.alias?m.name+"\n"+m.alias:m.name)}" style="--h:${ht(m)}px"><button class="spine ${m.secret?"sec":""}" data-i="${i}" aria-label="${esc(m.name)}" style="height:${ht(m)}px;width:${spw(m,i)}px;background:${tcol(typ(m))}">${esc(m.name)}</button></div>`).join("")||'<p class="sub" style="padding:20px">書架上沒有符合的模組。</p>';
 }
 $("#shelfBar").addEventListener("click",e=>{const t=e.target.closest("[data-t]");if(t){fm.type=t.dataset.t;drawShelf()}if(e.target.closest("#ssec")){fm.sec=!fm.sec;drawShelf()}});
 $("#shelfBar").addEventListener("change",e=>{if(e.target.id==="spl"){fm.pl=e.target.value;drawShelf()}});
@@ -307,7 +308,7 @@ const shQ=e=>{if(e.target.id==="sq"){fm.q=e.target.value;KS=1;drawShelf();KS=0}}
 $("#shelfBar").addEventListener("input",e=>{if(!e.isComposing)shQ(e)});$("#shelfBar").addEventListener("compositionend",shQ);
 function openMod(i){
  const m=D.modules[i],main=m.name,alias=m.alias?[m.alias]:[];
- const col=TC[typ(m)]||TC["未分類"];
+ const col=tcol(typ(m));
  $("#dlg").innerHTML=`<div class="bk"><div class="cvbox">${m.cover?`<img src="${esc(IMG(m.cover))}" alt="${esc(main)} 封面" style="object-position:${esc(m.coverPos||"50% 50%")}">`:`<div class="cvph" style="background:${col}">封面</div>`}<button class="x" aria-label="關閉" onclick="dlg.close()">×</button></div>
  <div class="in"><h3>${esc(main)}</h3>${alias.length?`<p class="al">${esc(alias.join(" "))}</p>`:""}<p class="al">${esc(m.author)}</p>
  <div class="row" style="margin-top:10px">${[m.players,m.era,...m.type].filter(Boolean).map(x=>chip(x)).join("")}${m.secret?chip("秘密 HO"):""}${m.mode?chip(m.mode):""}${m.translated?chip("有中文翻譯"):""}</div>
