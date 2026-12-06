@@ -1424,9 +1424,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/4052580",
    "note": "",
    "translated": false,
-   "cover": "",
-   "intro": "",
-   "coverPos": "",
+   "cover": "covers/img-mxbbsks4.jpg",
+   "intro": "解ければ事件、解けねば事故。\n犯人になりたくなければ推理を奏でろ、探索者！\n\n6種類のハンドアウトを自由に選択した瞬間が、招待状を受け取った合図。\n神話事象と知識を駆使して、館のミステリを解き明かそう！\n\nさて、目の前の皿には料理ではなく一通の洒落た封筒が置かれていた。",
+   "coverPos": "100% 50%",
    "alias": ""
   },
   {
@@ -3502,5 +3502,12 @@ window.TRPG = {
     ]
    }
   ]
- }
+ },
+ "typeOptions": [
+  "City探索",
+  "Closed",
+  "タイマン",
+  "回SAN本",
+  "推理"
+ ]
 };
