@@ -2203,15 +2203,17 @@ window.TRPG = {
    "author": "おぐらっこ",
    "players": "4人",
    "era": "現代",
-   "type": [],
+   "type": [
+    "Closed"
+   ],
    "secret": false,
    "mode": "",
    "url": "https://ogura777777.booth.pm/items/7883612",
-   "note": "看不懂是啥，連類型都不知道怎麼分",
+   "note": "看了之後超級後悔，沒看過這麼難看的= =",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxc0w2tv.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "牛郎俱樂部marmelo"
   },
   {
