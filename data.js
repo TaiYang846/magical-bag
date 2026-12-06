@@ -18,13 +18,13 @@ window.TRPG = {
    ]
   },
   "days": {
-   "一": true,
-   "二": true,
-   "三": true,
-   "四": true,
-   "五": true,
-   "六": false,
-   "日": false
+   "一": 1,
+   "二": 1,
+   "三": 1,
+   "四": 1,
+   "五": 1,
+   "六": 0,
+   "日": 0
   },
   "time": "21:30～24:00（需提早約時間）",
   "relations": [
@@ -82,45 +82,38 @@ window.TRPG = {
   "axes": [
    {
     "l": "KP",
-    "r": "PL",
     "pos": 2,
-    "label": ""
+    "r": "PL"
    },
    {
     "l": "第一人稱",
-    "r": "第三人稱",
     "pos": 7,
-    "label": ""
+    "r": "第三人稱"
    },
    {
     "l": "簡短描述",
-    "r": "細節描寫",
     "pos": 6,
-    "label": ""
+    "r": "細節描寫"
    },
    {
     "l": "操控角色",
-    "r": "沉浸代入",
     "pos": 3,
-    "label": ""
+    "r": "沉浸代入"
    },
    {
     "l": "輕鬆",
-    "r": "沉浸",
     "pos": 5,
-    "label": ""
+    "r": "沉浸"
    },
    {
     "l": "規則",
-    "r": "即興",
     "pos": 7,
-    "label": ""
+    "r": "即興"
    },
    {
     "l": "GM主導",
-    "r": "共同創作",
     "pos": 8,
-    "label": ""
+    "r": "共同創作"
    }
   ],
   "likes": [
@@ -1415,7 +1408,8 @@ window.TRPG = {
    "translated": false,
    "cover": "covers/last-0.jpg",
    "intro": "なにが、人を人たらしめるのか。\nそれは文化か、形か、それとも感情か\n\nそれらが無ければ「ひとでなし」か？\n\n「ひとでない」君たちは「0」だ。",
-   "coverPos": "50% 44%"
+   "coverPos": "50% 44%",
+   "alias": ""
   },
   {
    "name": "花肌創造しい",
@@ -1432,10 +1426,11 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "潮騒に月見\n潮鳴中的月見里",
+   "name": "潮騒に月見",
    "author": "七篠K",
    "players": "2~4人",
    "era": "大正",
@@ -1449,10 +1444,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "潮鳴中的月見里"
   },
   {
-   "name": "海も枯れるまで\n至海枯時",
+   "name": "海も枯れるまで",
    "author": "ねこずし卓",
    "players": "2人",
    "era": "現代",
@@ -1466,7 +1462,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "至海枯時"
   },
   {
    "name": "傀儡怪儡",
@@ -1483,7 +1480,8 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
    "name": "片鱗",
@@ -1500,7 +1498,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": "50% 50%"
+   "coverPos": "50% 50%",
+   "alias": ""
   },
   {
    "name": "變身",
@@ -1517,10 +1516,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "鰯と柊\n木魚",
+   "name": "鰯と柊",
    "author": "○助",
    "players": "2人",
    "era": "現代",
@@ -1534,10 +1534,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "木魚"
   },
   {
-   "name": "かいぶつたちとマホラカルト\n邪典",
+   "name": "かいぶつたちとマホラカルト",
    "author": "辿条",
    "players": "4人",
    "era": "現代",
@@ -1551,10 +1552,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "邪典"
   },
   {
-   "name": "あトの祀リ\n蛙祭",
+   "name": "あトの祀リ",
    "author": "つきのわむく",
    "players": "4人",
    "era": "現代",
@@ -1568,7 +1570,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "蛙祭"
   },
   {
    "name": "傀逅",
@@ -1585,7 +1588,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
    "name": "同居人",
@@ -1602,7 +1606,8 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
    "name": "猫カフェ行ったら猫耳生えた",
@@ -1619,10 +1624,11 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "ロトカ・ヴォルテラの愛堕討ち\n洛特卡・沃爾泰拉的愛墮侵攻",
+   "name": "ロトカ・ヴォルテラの愛堕討ち",
    "author": "しろは",
    "players": "2人",
    "era": "現代",
@@ -1636,10 +1642,11 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "洛特卡・沃爾泰拉的愛墮侵攻"
   },
   {
-   "name": "同じ空には昇れない\n同空",
+   "name": "同じ空には昇れない",
    "author": "○助",
    "players": "2人",
    "era": "現代",
@@ -1653,10 +1660,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "同空"
   },
   {
-   "name": "レプリカントの葬列\n複製人的葬列",
+   "name": "レプリカントの葬列",
    "author": "○助",
    "players": "2人",
    "era": "現代",
@@ -1670,7 +1678,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "複製人的葬列"
   },
   {
    "name": "神婚",
@@ -1687,10 +1696,11 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "うみがめのスープ◆誰が殺したミステリー\n海龜湯",
+   "name": "うみがめのスープ◆誰が殺したミステリー",
    "author": "秀俊",
    "players": "3人",
    "era": "現代",
@@ -1704,7 +1714,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "海龜湯"
   },
   {
    "name": "四季送り",
@@ -1721,10 +1732,11 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "ソロモンと七つの輪\n所羅門與七枚戒指",
+   "name": "ソロモンと七つの輪",
    "author": "左に右折",
    "players": "7人",
    "era": "特殊",
@@ -1738,7 +1750,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "所羅門與七枚戒指"
   },
   {
    "name": "嗄囬",
@@ -1756,10 +1769,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "若鷲の双眸\n雛鷹的雙眸",
+   "name": "若鷲の双眸",
    "author": "たろ書房",
    "players": "2人",
    "era": "現代",
@@ -1773,10 +1787,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "雛鷹的雙眸"
   },
   {
-   "name": "ウェヌスの聖痕\n維納斯的聖痕",
+   "name": "ウェヌスの聖痕",
    "author": "たろ書房",
    "players": "2人",
    "era": "現代",
@@ -1790,10 +1805,11 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "維納斯的聖痕"
   },
   {
-   "name": "闇をゆく者達の宴\n行走於黑暗中的人之宴/闇宴",
+   "name": "闇をゆく者達の宴",
    "author": "久海夏輝",
    "players": "5～6人",
    "era": "現代",
@@ -1807,10 +1823,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "行走於黑暗中的人之宴/闇宴"
   },
   {
-   "name": "静なるテロリスタ\n靜謐的反抗者/美術館",
+   "name": "静なるテロリスタ",
    "author": "霧島ジャック",
    "players": "4人",
    "era": "現代",
@@ -1824,7 +1841,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "靜謐的反抗者/美術館"
   },
   {
    "name": "My dear,“H”",
@@ -1841,7 +1859,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": "50% 50%"
+   "coverPos": "50% 50%",
+   "alias": ""
   },
   {
    "name": "FRaTRlCiDE",
@@ -1858,7 +1877,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
    "name": "REGlCiDE-full",
@@ -1873,10 +1893,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "スイサイダルアクト\n自殺行為",
+   "name": "スイサイダルアクト",
    "author": "桧垣",
    "players": "4人",
    "era": "現代",
@@ -1890,10 +1911,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "自殺行為"
   },
   {
-   "name": "碧い心臓\n碧色心臟",
+   "name": "碧い心臓",
    "author": "じんつき",
    "players": "3人",
    "era": "現代",
@@ -1907,10 +1929,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "碧色心臟"
   },
   {
-   "name": "神を騙るメルヒェン\n冒充神明的童話",
+   "name": "神を騙るメルヒェン",
    "author": "デルタ",
    "players": "4人",
    "era": "現代",
@@ -1924,10 +1947,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "冒充神明的童話"
   },
   {
-   "name": "アルセーヌとシャーロック\n亞森與夏洛克",
+   "name": "アルセーヌとシャーロック",
    "author": "ニナゴア",
    "players": "2人",
    "era": "現代",
@@ -1941,7 +1965,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "亞森與夏洛克"
   },
   {
    "name": "胡桃炸裂症候群",
@@ -1958,10 +1983,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "死季の亡霊達\n死季的亡靈們",
+   "name": "死季の亡霊達",
    "author": "七式復讐屋",
    "players": "4人",
    "era": "現代",
@@ -1975,10 +2001,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "死季的亡靈們"
   },
   {
-   "name": "イタリャーナ・ヴィアッジョ！〜美食編〜\n義大利之旅～美食篇～",
+   "name": "イタリャーナ・ヴィアッジョ！〜美食編〜",
    "author": "月野ルネ",
    "players": "多人",
    "era": "現代",
@@ -1990,10 +2017,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "義大利之旅～美食篇～"
   },
   {
-   "name": "Gin・Craze\n金酒",
+   "name": "Gin・Craze",
    "author": "待機™(たいきたいむ)",
    "players": "5人",
    "era": "現代",
@@ -2007,7 +2035,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "金酒"
   },
   {
    "name": "虚構水銀注射",
@@ -2024,7 +2053,8 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
    "name": "愚者炎症手術",
@@ -2041,10 +2071,11 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "咲って、スイートピー\n綻放吧香豌豆",
+   "name": "咲って、スイートピー",
    "author": "ぶんどき",
    "players": "2人",
    "era": "現代",
@@ -2056,10 +2087,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "綻放吧香豌豆"
   },
   {
-   "name": "ぶんぷく四重奏\n分福狸貓四重奏",
+   "name": "ぶんぷく四重奏",
    "author": "うみのみりん",
    "players": "4人",
    "era": "現代",
@@ -2073,10 +2105,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "分福狸貓四重奏"
   },
   {
-   "name": "拝啓、贖イ郵便局の皆様へ\n敬啟、致贖罪郵便局的各位",
+   "name": "拝啓、贖イ郵便局の皆様へ",
    "author": "ヘルプマン",
    "players": "4人",
    "era": "現代",
@@ -2090,10 +2123,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "敬啟、致贖罪郵便局的各位"
   },
   {
-   "name": "対魔人特例課：最後の審判\n對魔人特例課",
+   "name": "対魔人特例課：最後の審判",
    "author": "神の水割りロック",
    "players": "4人",
    "era": "現代",
@@ -2107,10 +2141,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "對魔人特例課"
   },
   {
-   "name": "十三番目の騎士\n第十三位騎士",
+   "name": "十三番目の騎士",
    "author": "👾",
    "players": "4～5人",
    "era": "現代",
@@ -2124,10 +2159,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "第十三位騎士"
   },
   {
-   "name": "ナイトミュージアム企画中！！\n博物館奇妙夜企劃中",
+   "name": "ナイトミュージアム企画中！！",
    "author": "kaza",
    "players": "4人",
    "era": "現代",
@@ -2141,10 +2177,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "博物館奇妙夜企劃中"
   },
   {
-   "name": "ライラプス・スクアッド\nlailaps．squad",
+   "name": "ライラプス・スクアッド",
    "author": "たろ書房",
    "players": "4人",
    "era": "現代",
@@ -2158,10 +2195,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "lailaps．squad"
   },
   {
-   "name": "ホストクラブマルメロ\n牛郎俱樂部marmelo",
+   "name": "ホストクラブマルメロ",
    "author": "おぐらっこ",
    "players": "4人",
    "era": "現代",
@@ -2173,10 +2211,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "牛郎俱樂部marmelo"
   },
   {
-   "name": "魔女の預かり子\n魔女的養子",
+   "name": "魔女の預かり子",
    "author": "橘ラリー。",
    "players": "1人",
    "era": "特殊",
@@ -2190,10 +2229,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "魔女的養子"
   },
   {
-   "name": "ナ・アカの残響\n納．阿卡的殘響",
+   "name": "ナ・アカの残響",
    "author": "aj",
    "players": "4人",
    "era": "特殊",
@@ -2205,7 +2245,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "納．阿卡的殘響"
   },
   {
    "name": "爛爛",
@@ -2222,10 +2263,11 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "彼誰時のピケット\n彼誰時的哨兵",
+   "name": "彼誰時のピケット",
    "author": "彩乃さん.txt",
    "players": "4人",
    "era": "現代",
@@ -2237,10 +2279,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "彼誰時的哨兵"
   },
   {
-   "name": "伽藍堂書店へようこそ\n歡迎伽藍堂書店",
+   "name": "伽藍堂書店へようこそ",
    "author": "霧島ジャック",
    "players": "1人",
    "era": "現代",
@@ -2254,10 +2297,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "歡迎伽藍堂書店"
   },
   {
-   "name": "覚醒の潮騒\n覺醒之潮",
+   "name": "覚醒の潮騒",
    "author": "ゆめたろう",
    "players": "2人",
    "era": "特殊",
@@ -2271,10 +2315,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "覺醒之潮"
   },
   {
-   "name": "対の棲みか\n成對的居所",
+   "name": "対の棲みか",
    "author": "かなむら",
    "players": "1人",
    "era": "現代",
@@ -2288,7 +2333,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "成對的居所"
   },
   {
    "name": "神話奇譚",
@@ -2303,7 +2349,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
    "name": "離百合一覚夢十夜",
@@ -2320,10 +2367,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "海面下52ヘルツ\n海面下52赫茲",
+   "name": "海面下52ヘルツ",
    "author": "盛石",
    "players": "1～2人",
    "era": "現代",
@@ -2335,10 +2383,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "海面下52赫茲"
   },
   {
-   "name": "ゼフィランサスの不在\n澤菲蘭薩斯的缺席",
+   "name": "ゼフィランサスの不在",
    "author": "丹後みにち",
    "players": "1～2人",
    "era": "",
@@ -2352,10 +2401,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "澤菲蘭薩斯的缺席"
   },
   {
-   "name": "ヲレンジをひときれ摘まんで\n摘一片橙子",
+   "name": "ヲレンジをひときれ摘まんで",
    "author": "丹後みにち",
    "players": "1人",
    "era": "",
@@ -2370,10 +2420,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "摘一片橙子"
   },
   {
-   "name": "シーラカンスと玉響の夢\n腔棘魚與須臾之夢",
+   "name": "シーラカンスと玉響の夢",
    "author": "丹後みにち",
    "players": "1人",
    "era": "",
@@ -2388,10 +2439,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "腔棘魚與須臾之夢"
   },
   {
-   "name": "行き先は、白紙につき。\n目的地，空白",
+   "name": "行き先は、白紙につき。",
    "author": "あませな",
    "players": "1人",
    "era": "現代",
@@ -2405,10 +2457,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "目的地，空白"
   },
   {
-   "name": "エエングラに降る\n深淵下行",
+   "name": "エエングラに降る",
    "author": "イコミ",
    "players": "1人",
    "era": "現代",
@@ -2422,10 +2475,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "深淵下行"
   },
   {
-   "name": "しじまにおゐで、幽霊さん\n來到寂靜之中吧、幽靈先生",
+   "name": "しじまにおゐで、幽霊さん",
    "author": "玻璃",
    "players": "1人",
    "era": "現代",
@@ -2439,10 +2493,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "來到寂靜之中吧、幽靈先生"
   },
   {
-   "name": "ゴーストレコード\n幽靈紀錄",
+   "name": "ゴーストレコード",
    "author": "神の水割りロック",
    "players": "4人",
    "era": "特殊",
@@ -2454,10 +2509,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "幽靈紀錄"
   },
   {
-   "name": "拝啓 君へ、アイスランドポピーの花束を\n敬啟 向你獻上一束冰島罌粟",
+   "name": "拝啓 君へ、アイスランドポピーの花束を",
    "author": "omochi",
    "players": "2人",
    "era": "現代",
@@ -2471,10 +2527,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "敬啟 向你獻上一束冰島罌粟"
   },
   {
-   "name": "ドーナツの穴ときみ\n甜甜圈洞與你",
+   "name": "ドーナツの穴ときみ",
    "author": "高尾",
    "players": "1人",
    "era": "現代",
@@ -2486,10 +2543,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "甜甜圈洞與你"
   },
   {
-   "name": "ワルツは1人じゃ踊れない\n一個人跳不了華爾茲",
+   "name": "ワルツは1人じゃ踊れない",
    "author": "はねぽち",
    "players": "1人",
    "era": "現代",
@@ -2503,10 +2561,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "一個人跳不了華爾茲"
   },
   {
-   "name": "リピートアクターミー\nrepeat actor me",
+   "name": "リピートアクターミー",
    "author": "青空ひのぎ",
    "players": "4～7人",
    "era": "現代",
@@ -2520,10 +2579,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "repeat actor me"
   },
   {
-   "name": "よふけのかがり\n深宵篝火",
+   "name": "よふけのかがり",
    "author": "百千",
    "players": "沒限制",
    "era": "現代",
@@ -2538,10 +2598,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "深宵篝火"
   },
   {
-   "name": "その声ごと口に含んで\n連同那聲音一同含入口中",
+   "name": "その声ごと口に含んで",
    "author": "言の葉紡ぎ",
    "players": "1人",
    "era": "現代",
@@ -2555,10 +2616,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "連同那聲音一同含入口中"
   },
   {
-   "name": "閉じえぬ瞼\n不闔之眼",
+   "name": "閉じえぬ瞼",
    "author": "ムーンホワイトの止まり木",
    "players": "無限制",
    "era": "現代",
@@ -2570,7 +2632,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "不闔之眼"
   },
   {
    "name": "Cosmo Carrot Daydream",
@@ -2585,10 +2648,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "リューグナーに真実を\n沉於媒介",
+   "name": "リューグナーに真実を",
    "author": "まりん",
    "players": "2人",
    "era": "現代",
@@ -2602,10 +2666,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "沉於媒介"
   },
   {
-   "name": "ミュゼ・ド・ソワール\n暮色美術館",
+   "name": "ミュゼ・ド・ソワール",
    "author": "まりん",
    "players": "2～6人",
    "era": "現代",
@@ -2619,7 +2684,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "暮色美術館"
   },
   {
    "name": "NOTHINGFOUR",
@@ -2637,10 +2703,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "筆執り騙るは人間未満\n筆行騙則不堪為人若執",
+   "name": "筆執り騙るは人間未満",
    "author": "猫端",
    "players": "4人",
    "era": "現代",
@@ -2654,10 +2721,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "筆行騙則不堪為人若執"
   },
   {
-   "name": "SORORiZE -ソロライズ-",
+   "name": "SORORiZE",
    "author": "大点(INU)",
    "players": "4人",
    "era": "現代",
@@ -2671,10 +2739,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "-ソロライズ-"
   },
   {
-   "name": "不可逆性回転木馬の秘密\n不可逆性旋轉木馬的秘密",
+   "name": "不可逆性回転木馬の秘密",
    "author": "ぶんどき",
    "players": "2人",
    "era": "現代",
@@ -2688,7 +2757,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "不可逆性旋轉木馬的秘密"
   },
   {
    "name": "いいから早く飲み干せよ",
@@ -2705,10 +2775,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": ""
   },
   {
-   "name": "イザナミの棺\n伊邪那美之棺",
+   "name": "イザナミの棺",
    "author": "中尾",
    "players": "2人",
    "era": "現代",
@@ -2722,10 +2793,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "伊邪那美之棺"
   },
   {
-   "name": "イザナギの禊\n伊邪那岐之禊",
+   "name": "イザナギの禊",
    "author": "中尾",
    "players": "2人",
    "era": "現代",
@@ -2739,10 +2811,11 @@ window.TRPG = {
    "translated": false,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "伊邪那岐之禊"
   },
   {
-   "name": "群青、暴けど。\n群青，揭破之時",
+   "name": "群青、暴けど。",
    "author": "JASHIN STUDIO",
    "players": "2人",
    "era": "現代",
@@ -2756,10 +2829,11 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "群青，揭破之時"
   },
   {
-   "name": "ロスカとヴァンパイア\n羅斯卡與吸血鬼",
+   "name": "ロスカとヴァンパイア",
    "author": "今日ほよ",
    "players": "2人",
    "era": "現代",
@@ -2773,7 +2847,8 @@ window.TRPG = {
    "translated": true,
    "cover": "",
    "intro": "",
-   "coverPos": ""
+   "coverPos": "",
+   "alias": "羅斯卡與吸血鬼"
   }
  ],
  "rules": [
