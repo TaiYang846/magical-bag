@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{var t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")</script>
 <title>太陽的魔法包包</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>">
+<link rel="icon" type="image/png" href="favicon.png?v=1">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=1"><text y='.9em' font-size='90'>☀️</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <style>
@@ -217,6 +218,7 @@ const splitName=n=>{n=String(n||"").trim();const nl=n.search(/\n/);if(nl>=0)retu
  const t=n.split(/\s+/),a=/^[\x20-\x7e]+$/;if(!a.test(t[0]))return{name:t[0],alias:t.slice(1).join(" ")};let i=0;while(i<t.length&&a.test(t[i]))i++;return{name:t.slice(0,i).join(" "),alias:t.slice(i).join(" ")}};
 D.modules.forEach(m=>{if(m.alias===undefined)Object.assign(m,splitName(m.name))});
 const IMG=p=>(window.PENDING&&window.PENDING[p])||p;
+[["icon",D.profile.favicon],["apple-touch-icon",D.profile.touchIcon]].forEach(([r,u])=>{const l=document.querySelector(`link[rel="${r}"]`);if(l&&u)l.href=IMG(u)});
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const chip=(t,on)=>`<span class="chip ${on===undefined?"":on?"on":"off"}">${esc(t)}</span>`;
 const hrs=t=>{const h=/([\d.]+)\s*hr/.exec(t||""),m=/(\d+)\s*min/.exec(t||"");return (h?+h[1]:0)+(m?+m[1]/60:0)};
