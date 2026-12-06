@@ -1442,9 +1442,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/3059457",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbv61ob.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "潮鳴中的月見里"
   },
   {
@@ -1460,9 +1460,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/1712065",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbv6j8e.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 0%",
    "alias": "至海枯時"
   },
   {
@@ -1478,9 +1478,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/4712454",
    "note": "看不懂",
    "translated": false,
-   "cover": "",
+   "cover": "covers/img-mxbv728t.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "60% 50%",
    "alias": ""
   },
   {
@@ -1496,9 +1496,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/3044762",
    "note": "按頭，基本上不會帶",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbv8lm8.jpg",
    "intro": "",
-   "coverPos": "50% 50%",
+   "coverPos": "50% 33%",
    "alias": ""
   },
   {
@@ -1514,9 +1514,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-cn/items/1006420",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbv956k.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": ""
   },
   {
@@ -1532,9 +1532,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/3403696",
    "note": "一言難盡",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbv9ts6.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "木魚"
   },
   {
@@ -1550,9 +1550,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/1715406",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbva6hl.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 0%",
    "alias": "邪典"
   },
   {
@@ -1568,9 +1568,9 @@ window.TRPG = {
    "url": "https://tukimeguri.booth.pm/items/2128181",
    "note": "R18，基本上不會帶",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvakde.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "蛙祭"
   },
   {
@@ -1586,9 +1586,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/2278798",
    "note": "戰鬥本，有假面騎士成分",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvbfic.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 39%",
    "alias": ""
   },
   {
@@ -1604,9 +1604,9 @@ window.TRPG = {
    "url": "https://tyoukouoncocs.booth.pm/items/1517249",
    "note": "太可怕了不要叫我帶這個",
    "translated": false,
-   "cover": "",
+   "cover": "covers/img-mxbvbr84.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "45% 50%",
    "alias": ""
   },
   {
@@ -1622,9 +1622,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/4204391",
    "note": "茶番",
    "translated": false,
-   "cover": "",
+   "cover": "covers/img-mxbvc7yy.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "7% 50%",
    "alias": ""
   },
   {
@@ -1640,9 +1640,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/3563200",
    "note": "貼本",
    "translated": false,
-   "cover": "",
+   "cover": "covers/img-mxbvcq5a.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "59% 50%",
    "alias": "洛特卡・沃爾泰拉的愛墮侵攻"
   },
   {
@@ -1658,9 +1658,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/5202796",
    "note": "還沒看",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvd30q.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 59%",
    "alias": "同空"
   },
   {
@@ -1676,9 +1676,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/3601506",
    "note": "神作",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvdhv8.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "複製人的葬列"
   },
   {
@@ -1694,9 +1694,9 @@ window.TRPG = {
    "url": "https://kyomtani.booth.pm/items/3631529",
    "note": "R18，絕版，不好看",
    "translated": false,
-   "cover": "",
+   "cover": "covers/img-mxbvdvrc.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": ""
   },
   {
@@ -1712,9 +1712,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/4653723",
    "note": "字數超多= =",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbveilr.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "海龜湯"
   },
   {
@@ -1730,9 +1730,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/4929538",
    "note": "被勸退的劇本",
    "translated": false,
-   "cover": "",
+   "cover": "covers/img-mxbvevls.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": ""
   },
   {
@@ -1748,9 +1748,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/6752459",
    "note": "人這麼多誰要帶",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvfd6j.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 59%",
    "alias": "所羅門與七枚戒指"
   },
   {
@@ -1767,9 +1767,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/5520024",
    "note": "貼本（吧）",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvfty9.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 59%",
    "alias": ""
   },
   {
@@ -1785,9 +1785,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/5255799",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvg7jb.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 64%",
    "alias": "雛鷹的雙眸"
   },
   {
@@ -1803,9 +1803,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/6403063",
    "note": "",
    "translated": false,
-   "cover": "",
+   "cover": "covers/img-mxbvgr47.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 9%",
    "alias": "維納斯的聖痕"
   },
   {
@@ -1821,9 +1821,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/2600675?srsltid=AfmBOopT_lz8SiPgyBjTD8KfOWDaoLFVjD3SF1MSPMTJcZ_czrK2Y7fI",
    "note": "據說是神作",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvhju9.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 47%",
    "alias": "行走於黑暗中的人之宴/闇宴"
   },
   {
@@ -1839,9 +1839,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/3251000?srsltid=AfmBOoocltYwbjNVOTn3-Hwvi5v8TE04xI5Tna648n19T_VQWCCgWoSG",
    "note": "很好看",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvhzro.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "100% 50%",
    "alias": "靜謐的反抗者/美術館"
   },
   {
@@ -1857,7 +1857,7 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/4383414",
    "note": "童話故事",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbviccj.jpg",
    "intro": "",
    "coverPos": "50% 50%",
    "alias": ""
@@ -1875,9 +1875,9 @@ window.TRPG = {
    "url": "https://daiten.booth.pm/items/2880146",
    "note": "比想像中難看……甲本",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbviw3a.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": ""
   },
   {
@@ -1891,9 +1891,9 @@ window.TRPG = {
    "url": "http://reglcide-full/",
    "note": "前作不好看就不想看了",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvj52l.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": ""
   },
   {
@@ -1909,9 +1909,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/3397888",
    "note": "KP和PL都很累的本",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvjnj7.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "自殺行為"
   },
   {
@@ -1927,9 +1927,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/7288991",
    "note": "滿好看的",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvk1sk.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 41%",
    "alias": "碧色心臟"
   },
   {
@@ -1945,9 +1945,9 @@ window.TRPG = {
    "url": "https://kosoado-city.booth.pm/items/7211185",
    "note": "完全不知道在幹嘛",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvkm5l.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "冒充神明的童話"
   },
   {
@@ -1963,9 +1963,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/6868913?srsltid=AfmBOooSThlSmYxOTi_GVKfGqMcce_KuUI8quRCisZlFBEf96FXaMlxi",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvl2yz.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "亞森與夏洛克"
   },
   {
@@ -1981,9 +1981,9 @@ window.TRPG = {
    "url": "https://talto.cc/projects/VKrutk8oSNNGtRbMgMmHB",
    "note": "這輩子帶一次就好（流團拉哈哈）",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvlkfs.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": ""
   },
   {
@@ -1999,9 +1999,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/6805820",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvm0zd.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "死季的亡靈們"
   },
   {
@@ -2015,9 +2015,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/6374152",
    "note": "吃東西本，不要浪費錢買",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvmbbu.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "義大利之旅～美食篇～"
   },
   {
@@ -2033,9 +2033,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/5222930",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvmot8.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "金酒"
   },
   {
@@ -2051,9 +2051,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/6864618",
    "note": "",
    "translated": false,
-   "cover": "",
+   "cover": "covers/img-mxbvmx7s.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 49%",
    "alias": ""
   },
   {
@@ -2069,9 +2069,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/5120622",
    "note": "",
    "translated": false,
-   "cover": "",
+   "cover": "covers/img-mxbvn5zj.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": ""
   },
   {
@@ -2085,9 +2085,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/7364747",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvrnpe.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "綻放吧香豌豆"
   },
   {
@@ -2103,9 +2103,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/5221155",
    "note": "狸貓！",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvp9w1.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "分福狸貓四重奏"
   },
   {
@@ -2121,9 +2121,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/6644876?srsltid=AfmBOorEz5iFKQRCZASq81sof8ZULbFFSiYZlr_qn_pLLjhUrujYQ4iY",
    "note": "日本人= =",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvuzp2.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "61% 50%",
    "alias": "敬啟、致贖罪郵便局的各位"
   },
   {
@@ -2139,9 +2139,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/7638131",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbvyk6c.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "對魔人特例課"
   },
   {
@@ -2157,9 +2157,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/7623414",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw02zb.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 45%",
    "alias": "第十三位騎士"
   },
   {
@@ -2175,9 +2175,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/7238893",
    "note": "不差",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw18g2.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 46%",
    "alias": "博物館奇妙夜企劃中"
   },
   {
@@ -2193,9 +2193,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/7729834",
    "note": "太多NPC了",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw1kvi.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "lailaps．squad"
   },
   {
@@ -2227,9 +2227,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/5093082",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw3mto.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "魔女的養子"
   },
   {
@@ -2243,9 +2243,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/7567144",
    "note": "感覺就很難帶",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw405j.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "納．阿卡的殘響"
   },
   {
@@ -2261,9 +2261,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/3086808",
    "note": "這本有夠貴",
    "translated": false,
-   "cover": "",
+   "cover": "covers/img-mxbw4ajc.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": ""
   },
   {
@@ -2274,12 +2274,12 @@ window.TRPG = {
    "type": [],
    "secret": true,
    "mode": "新規限",
-   "url": "https://booth.pm/zh-tw/items/7386773?_gl=1*sdoi4b*_ga*NDAwMjYyNzUwLjE3NTkyODY0NTk.*_ga_RWT2QKJLDC*czE3NzkwNjkwMzIkbzEyJGcxJHQxNzc5MDcwNDM0JGo2JGwwJGgw",
+   "url": "https://booth.pm/zh-tw/items/7386773",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw52zv.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "彼誰時的哨兵"
   },
   {
@@ -2291,13 +2291,13 @@ window.TRPG = {
     "Closed"
    ],
    "secret": false,
-   "mode": "継続可",
-   "url": "https://booth.pm/zh-tw/items/5516991?_gl=1*1vfijt7*_ga*NDAwMjYyNzUwLjE3NTkyODY0NTk.*_ga_RWT2QKJLDC*czE3NzkwNjkwMzIkbzEyJGcxJHQxNzc5MDcwNDU3JGo2MCRsMCRoMA..",
+   "mode": "継続推奨",
+   "url": "https://booth.pm/zh-tw/items/5516991",
    "note": "售後本",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw5he5.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "歡迎伽藍堂書店"
   },
   {
@@ -2310,12 +2310,12 @@ window.TRPG = {
    ],
    "secret": true,
    "mode": "新規限",
-   "url": "https://booth.pm/zh-tw/items/5537754?_gl=1*1vfijt7*_ga*NDAwMjYyNzUwLjE3NTkyODY0NTk.*_ga_RWT2QKJLDC*czE3NzkwNjkwMzIkbzEyJGcxJHQxNzc5MDcwNDU3JGo2MCRsMCRoMA..",
+   "url": "https://booth.pm/zh-tw/items/5537754",
    "note": "還不錯，但應該不好帶",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw6drh.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "覺醒之潮"
   },
   {
@@ -2331,9 +2331,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/2898962",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw6ydw.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 100%",
    "alias": "成對的居所"
   },
   {
@@ -2347,9 +2347,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/7208766",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw7843.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": ""
   },
   {
@@ -2365,9 +2365,9 @@ window.TRPG = {
    "url": "https://ginzukisizuku.booth.pm/items/5870039",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw7zla.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": ""
   },
   {
@@ -2381,9 +2381,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/1136688",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbw8mo5.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "海面下52赫茲"
   },
   {
@@ -2399,9 +2399,9 @@ window.TRPG = {
    "url": "https://miniti.booth.pm/items/7906862",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwayz5.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "澤菲蘭薩斯的缺席"
   },
   {
@@ -2418,9 +2418,9 @@ window.TRPG = {
    "url": "https://miniti.booth.pm/items/7906862",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwb601.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "摘一片橙子"
   },
   {
@@ -2437,9 +2437,9 @@ window.TRPG = {
    "url": "https://miniti.booth.pm/items/7906862",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwbclo.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 36%",
    "alias": "腔棘魚與須臾之夢"
   },
   {
@@ -2455,9 +2455,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/7940644",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwdlpd.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "目的地，空白"
   },
   {
@@ -2473,9 +2473,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/4739573",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwdxct.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "深淵下行"
   },
   {
@@ -2491,9 +2491,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/7908161",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwe84a.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "來到寂靜之中吧、幽靈先生"
   },
   {
@@ -2507,9 +2507,9 @@ window.TRPG = {
    "url": "https://miace.booth.pm/items/8001238",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwen5z.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "幽靈紀錄"
   },
   {
@@ -2525,9 +2525,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/7205880",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwg25a.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "敬啟 向你獻上一束冰島罌粟"
   },
   {
@@ -2541,9 +2541,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/7793079",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwgfix.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "甜甜圈洞與你"
   },
   {
@@ -2559,9 +2559,9 @@ window.TRPG = {
    "url": "https://hanepoti.booth.pm/items/8090555",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwh0l2.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 52%",
    "alias": "一個人跳不了華爾茲"
   },
   {
@@ -2577,9 +2577,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/6963916",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwhg91.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "repeat actor me"
   },
   {
@@ -2596,9 +2596,9 @@ window.TRPG = {
    "url": "https://talto.cc/projects/tCUfHAf2hNsHLlun7EKzT",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwi8ie.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "深宵篝火"
   },
   {
@@ -2614,9 +2614,9 @@ window.TRPG = {
    "url": "https://kotonohasyobou.booth.pm/items/5404616",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwin6a.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "連同那聲音一同含入口中"
   },
   {
@@ -2630,9 +2630,9 @@ window.TRPG = {
    "url": "https://moonwhiteroost.booth.pm/items/7652838",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwiyg2.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "不闔之眼"
   },
   {
@@ -2646,9 +2646,9 @@ window.TRPG = {
    "url": "https://moonwhiteroost.booth.pm/items/7942253",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwj9ps.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 86%",
    "alias": ""
   },
   {
@@ -2664,9 +2664,9 @@ window.TRPG = {
    "url": "https://rintorin.booth.pm/items/8149402",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwjnzz.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "77% 50%",
    "alias": "沉於媒介"
   },
   {
@@ -2678,13 +2678,13 @@ window.TRPG = {
     "Closed"
    ],
    "secret": false,
-   "mode": "継続可",
+   "mode": "不限",
    "url": "https://rintorin.booth.pm/items/8107451",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwk72c.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "暮色美術館"
   },
   {
@@ -2701,9 +2701,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/8478281",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwkssi.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": ""
   },
   {
@@ -2719,9 +2719,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/5519951",
    "note": "還不錯，可以帶",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwl5k9.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "筆行騙則不堪為人若執"
   },
   {
@@ -2737,9 +2737,9 @@ window.TRPG = {
    "url": "https://booth.pm/ja/items/8394293",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwle5p.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "-ソロライズ-"
   },
   {
@@ -2755,9 +2755,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/8503623",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwlm60.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "不可逆性旋轉木馬的秘密"
   },
   {
@@ -2773,9 +2773,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/8104147",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwm1k4.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 42%",
    "alias": ""
   },
   {
@@ -2791,9 +2791,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/6264530?_gl=1*118kqsr*_ga*NDAwMjYyNzUwLjE3NTkyODY0NTk.*_ga_RWT2QKJLDC*czE3OTU1NzIwMTgkbzEkZzEkdDE3OTU1NzMzMzAkajU5JGwwJGgw",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwmii2.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "伊邪那美之棺"
   },
   {
@@ -2809,9 +2809,9 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/7611952?_gl=1*118kqsr*_ga*NDAwMjYyNzUwLjE3NTkyODY0NTk.*_ga_RWT2QKJLDC*czE3OTU1NzIwMTgkbzEkZzEkdDE3OTU1NzMzMzAkajU5JGwwJGgw",
    "note": "《イザナミの棺》繼續限定",
    "translated": false,
-   "cover": "",
+   "cover": "covers/img-mxbwmr4w.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "伊邪那岐之禊"
   },
   {
@@ -2824,12 +2824,12 @@ window.TRPG = {
    ],
    "secret": true,
    "mode": "新規限",
-   "url": "https://booth.pm/zh-tw/items/7536379?_gl=1*118kqsr*_ga*NDAwMjYyNzUwLjE3NTkyODY0NTk.*_ga_RWT2QKJLDC*czE3OTU1NzIwMTgkbzEkZzEkdDE3OTU1NzMzMzAkajU5JGwwJGgw",
+   "url": "https://booth.pm/zh-tw/items/7536379",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwn140.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "55% 50%",
    "alias": "群青，揭破之時"
   },
   {
@@ -2845,10 +2845,47 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/7365646?_gl=1*dk3i7a*_ga*NDAwMjYyNzUwLjE3NTkyODY0NTk.*_ga_RWT2QKJLDC*czE3OTU1NzIwMTgkbzEkZzEkdDE3OTU1NzMzMzAkajU5JGwwJGgw",
    "note": "",
    "translated": true,
-   "cover": "",
+   "cover": "covers/img-mxbwnfby.jpg",
    "intro": "",
-   "coverPos": "",
+   "coverPos": "50% 50%",
    "alias": "羅斯卡與吸血鬼"
+  },
+  {
+   "name": "メイフラワーの咲く森で",
+   "alias": "",
+   "author": "ヒンシのシャカイ人",
+   "players": "1人",
+   "era": "現代",
+   "type": [
+    "Closed",
+    "タイマン"
+   ],
+   "secret": false,
+   "mode": "継続推奨",
+   "url": "https://booth.pm/zh-tw/items/5556037",
+   "note": "",
+   "translated": false,
+   "cover": "covers/img-mxbwphc9.jpg",
+   "intro": "5月の花の季節。\n不思議な子猫と出会った君たちは、\n異形の者たちの「春の祝祭」へと招かれる。",
+   "coverPos": "50% 64%"
+  },
+  {
+   "name": "ぼくらのロクス・アモエヌス",
+   "alias": "",
+   "author": "ヒンシのシャカイ人",
+   "players": "4人",
+   "era": "現代",
+   "type": [
+    "Closed"
+   ],
+   "secret": false,
+   "mode": "新規限",
+   "url": "https://hin4society.booth.pm/items/4648370",
+   "note": "NPC很帥",
+   "translated": false,
+   "cover": "covers/img-mxbwr88c.jpg",
+   "intro": "君たちは怪物たちのサーカス「ヴィーデ」で暮らす、少年少女たちだ。\nサーカスは今、記念すべき100回目の公演に向けて、準備に大忙し。\nパフォーマーの「人魚」と「パンの子」を、\n裏方の「人狼」、「吸血鬼」、「世話係」たちが支える。\n明日の夜がいよいよ本番！\nさあ、サーカスの幕を開けよう。",
+   "coverPos": "50% 43%"
   }
  ],
  "rules": [
