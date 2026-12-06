@@ -28,6 +28,7 @@ a{color:inherit}
 .tg svg{position:absolute;z-index:1;top:6px;width:16px;height:16px;fill:none;stroke:var(--mute);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .tg .mn{left:8px}.tg .sn{left:38px}
 :root[data-theme=light] .tg .sn,:root[data-theme=dark] .tg .mn{stroke:var(--on-sun)}
+.gd{width:1.05em;height:1.05em;vertical-align:-.14em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}.top .pill{white-space:nowrap}
 .lk{display:inline-block;font-size:12.5px;padding:0 10px;margin:6px 6px 0 0;border:1px solid var(--line);border-radius:99px;text-decoration:none}.lk:hover{background:var(--sun);border-color:var(--acc);color:var(--on-sun)}
 .fld{display:grid;gap:8px;margin-top:14px}.fld input{font:inherit;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
@@ -61,6 +62,7 @@ a{color:inherit}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
 .stats div{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:6px}.stats b{display:block;font:900 24px/1.2 var(--serif)}.stats span{font-size:12px;color:var(--mute)}
 .h{font-size:22px;margin:34px 0 12px}
+@media (max-width:600px){.tools{order:-1;width:100%;justify-content:flex-end;padding-top:12px}.top .site{padding:2px 0 14px}}
 @media (max-width:800px){.cardpg{grid-template-columns:1fr}.side{position:static;max-width:260px;margin:0 auto}}
 
 /* cards */
@@ -161,7 +163,7 @@ dialog::backdrop{background:rgba(10,14,35,.55)}
 .lockb{position:absolute;top:10px;right:12px;font-size:15px}
 .note{margin:0 0 16px;font-size:14px;color:var(--mute)}
 .back{display:inline-block;margin-bottom:14px;text-decoration:none;color:var(--sun-d)}.back:hover{text-decoration:underline}
-.dt{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:start}
+.dt{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:center}
 .dt h2{display:inline-block;font-size:clamp(28px,6vw,42px);border-bottom:2px solid var(--ink);padding-bottom:2px}
 .al{color:var(--mute);margin:2px 0 6px}.meta{font-size:18px;margin:10px 0 4px}.meta i{font-style:normal;color:var(--mute);margin:0 10px}
 .warn{background:color-mix(in srgb,var(--sun) 35%,var(--paper));border-radius:10px;padding:8px 14px;font-size:14px;margin:10px 0}
@@ -347,13 +349,13 @@ const zod=bd=>{const m=/^(\d+)-(\d+)$/.exec(bd||"");if(!m)return"";const v=+m[1]
 const fmtBd=bd=>{const m=/^(\d+)-(\d+)$/.exec(bd||"");return m?`${m[1]}月${m[2]}日`:bd||""};
 const bdTxt=bd=>bd?(zod(bd)?zod(bd)+" ":"生日 ")+fmtBd(bd):"";
 const allPC=PCS.eras.flatMap(e=>e.cards.map(c=>({...c,era:e.name})));
-let pe=PCS.eras[0].id;const sym={F:"♀",M:"♂"};
+let pe=PCS.eras[0].id;const gIcon=g=>g==="F"?'<svg class="gd" viewBox="0 0 24 24" role="img" aria-label="女"><circle cx="12" cy="9" r="5"/><path d="M12 14v8M8.5 18.5h7"/></svg>':g==="M"?'<svg class="gd" viewBox="0 0 24 24" role="img" aria-label="男"><circle cx="10" cy="14" r="5"/><path d="M14 10l6-6M15 4h5v5"/></svg>':"";
 const photo=c=>`<div class="pph">${c.photo?`<img src="${esc(IMG(c.photo))}" alt="${esc(c.name)}">`:`<span>${esc(c.emoji||"👤")}</span>`}</div>`;
 $("#pcNote").textContent=PCS.note;
 function drawPCs(){
  $("#pcBar").innerHTML=PCS.eras.map(e=>`<button class="pill" data-e="${e.id}" aria-pressed="${pe===e.id}">${esc(e.name)}・${e.cards.length}</button>`).join("")+`<span class="sub" style="margin:0 0 0 8px">${Object.entries(PCS.legend).map(([k,v])=>`${esc(k)} ${esc(v)}`).join("　")}</span>`;
  $("#pcList").innerHTML=PCS.eras.find(e=>e.id===pe).cards.map(c=>`<article class="pc" style="--c:${esc(c.color||"#9aa3c7")}">${c.lock?`<span class="lockb" title="有秘密資訊">🔒</span>`:""}${photo(c)}<div><h3><a href="#pc/${esc(c.id)}">${esc(c.name)}</a></h3>${c.reading?`<small>${esc(c.reading)}</small>`:""}
-  <div class="pm">${[(sym[c.gender]||"")+(c.age?" "+c.age+" 歲":""),c.job,c.nation,bdTxt(c.birthday),c.photo?c.emoji:""].filter(x=>x&&x.trim()).map(x=>`<span>${esc(x)}</span>`).join("")}</div>
+  <div class="pm">${c.gender||c.age?`<span>${gIcon(c.gender)}${c.age?" "+esc(c.age)+" 歲":""}</span>`:""}${[c.job,c.nation,bdTxt(c.birthday),c.photo?c.emoji:""].filter(x=>x&&x.trim()).map(x=>`<span>${esc(x)}</span>`).join("")}</div>
   ${c.history.length?`<ul class="hist">${c.history.map(x=>`<li><span class="mk" title="${esc(PCS.legend[x.mark]||"")}">${esc(x.mark)}</span><span>${esc(x.title)}</span>${x.note?`<em>${esc(x.note)}</em>`:""}</li>`).join("")}</ul>`:""}</div></article>`).join("");
 }
 $("#pcBar").addEventListener("click",e=>{const b=e.target.closest("[data-e]");if(b){pe=b.dataset.e;drawPCs()}});
@@ -367,7 +369,7 @@ function radar(p){const ks=["STR","CON","SIZ","DEX","APP","INT","POW","EDU"],v=k
 function drawPC(id){const c=allPC.find(x=>x.id===id),el=$("#pcDetail");if(!c){el.innerHTML='<p class="sub">找不到這位調查員。</p>';return}
  const x=parseCCF(c),none='<p class="sub" style="margin:0">尚未匯入 角卡 資料。</p>',att=x?x.params:[];
  el.innerHTML=`<div class="dt" style="--c:${esc(c.color||"#9aa3c7")}">${photo(c)}<div><h2>${esc(c.name)}${c.emoji?`<span class="em">${esc(c.emoji)}</span>`:""}</h2>${c.reading?`<div class="al">${esc(c.reading)}</div>`:""}
- <div class="facts">${[["性別",sym[c.gender]],["年齡",c.age&&c.age+" 歲"],["生日",bdTxt(c.birthday)],["職業",c.job],["國籍",c.nation]].map(([k,v])=>`<div><small>${k}</small><b>${esc(v||"—")}</b></div>`).join("")}</div>${c.lock?'<p class="warn">🔒 這位調查員有秘密資訊，同團或還沒跑過的人，請小心觀看。</p>':""}
+ <div class="facts">${[["性別",c.gender],["年齡",c.age&&c.age+" 歲"],["生日",bdTxt(c.birthday)],["職業",c.job],["國籍",c.nation]].map(([k,v])=>`<div><small>${k}</small><b>${k==="性別"?(v?gIcon(v)+" "+(v==="F"?"女":"男"):"—"):esc(v||"—")}</b></div>`).join("")}</div>${c.lock?'<p class="warn">🔒 這位調查員有秘密資訊，同團或還沒跑過的人，請小心觀看。</p>':""}
  <div class="box" style="margin-top:0"><h3>基礎屬性</h3>${x?`<div class="stt">${x.status.map(s=>`<div><small>${esc(s.label)}</small><b>${esc(s.value)}${s.max!=null?" / "+esc(s.max):""}</b></div>`).join("")}</div><div class="att" style="grid-template-columns:repeat(${att.length},minmax(62px,1fr))">${att.map(s=>`<div><small>${esc(s.label)}</small><b>${esc(s.value)}</b></div>`).join("")}</div>`:none}</div></div></div>
  <div class="mid"><div class="box"><h3>技能</h3>${x&&x.skills.length?`<div class="sk" style="--c:${esc(c.color||"#9aa3c7")}">${x.skills.map(s=>`<div class="sk1"><span>${esc(s.n)}</span><b>${s.v}</b><i style="width:${Math.min(100,s.v)}%"></i></div>`).join("")}</div>`:none}</div>
  <div class="box rd2" style="--c:${esc(c.color||"#9aa3c7")}"><h3>雷達圖</h3>${x?radar(att):none}</div></div>
