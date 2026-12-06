@@ -8,11 +8,10 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#e8effb;--paper:#fbfcff;--ink:#2e3a6e;--mute:#5b6899;--line:#c9d8f2;--pl:#5a6fba;--sun:#f3d2ac;--acc:#e2ad6f;--sun-d:#94622a;--on-sun:#2e3a6e;--gold:#f0b44c;--red:#c24f68;--yel:#e8bd55;--grn:#2f7f66;
 --grad:linear-gradient(165deg,#e4edfb 0%,#eef0fb 50%,#fcecf2 100%);color-scheme:light;
---serif:"Noto Serif TC","Songti TC",serif;--sans:"LXGW WenKai TC","PingFang TC","Noto Sans TC",sans-serif}
+--serif:"Microsoft JhengHei","微軟正黑體","PingFang TC","Noto Sans TC",sans-serif;--sans:"Microsoft JhengHei","微軟正黑體","PingFang TC","Noto Sans TC",sans-serif}
 :root[data-theme=dark]{--bg:#272932;--paper:#303341;--ink:#e3e8f3;--mute:#9ea9c2;--line:#454a5e;--pl:#44729c;--sun:#9e90a2;--acc:#9e90a2;--sun-d:#d2c3dc;--on-sun:#1d1f27;--gold:#e3b449;--grad:linear-gradient(165deg,#252731,#2b2e3b);color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -212,6 +211,9 @@ footer{margin-top:72px;padding:28px 0 48px;border-top:1px solid var(--line);colo
 <script src="private.js"></script>
 <script id="app">
 const D=window.TRPG,P=D.profile,$=s=>document.querySelector(s);
+const splitName=n=>{n=String(n||"").trim();const nl=n.search(/\n/);if(nl>=0)return{name:n.slice(0,nl).trim(),alias:n.slice(nl+1).replace(/\s+/g," ").trim()};
+ const t=n.split(/\s+/),a=/^[\x20-\x7e]+$/;if(!a.test(t[0]))return{name:t[0],alias:t.slice(1).join(" ")};let i=0;while(i<t.length&&a.test(t[i]))i++;return{name:t.slice(0,i).join(" "),alias:t.slice(i).join(" ")}};
+D.modules.forEach(m=>{if(m.alias===undefined)Object.assign(m,splitName(m.name))});
 const IMG=p=>(window.PENDING&&window.PENDING[p])||p;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const chip=(t,on)=>`<span class="chip ${on===undefined?"":on?"on":"off"}">${esc(t)}</span>`;
@@ -232,12 +234,13 @@ const S=P.systems;
 $("#profile").innerHTML=`
 <div class="card"><h3>系統</h3><div class="row"><small>常玩</small>${S.main.map(x=>chip(x)).join("")}</div><div class="row"><small>玩過</small>${S.played.map(x=>chip(x)).join("")}</div><div class="row"><small>有興趣</small>${S.interested.map(x=>chip(x)).join("")}</div></div>
 <div class="card"><h3>可以遊玩的時間</h3><div class="days">${Object.entries(P.days).map(([d,v])=>`<i class="${v?"on":""}">${d}</i>`).join("")}</div><div>⏱ ${esc(P.time)}</div>${P.calendar?`<div style="margin-top:4px">📅 <a href="${esc(P.calendar)}" target="_blank" rel="noopener">行事曆</a></div>`:""}</div>
-<div class="card"><h3>關係傾向</h3>${P.relations.map(g=>`<div class="row"><small>${esc(g.label)}</small>${g.items.map(([t,v])=>chip(t,!!v)).join("")}</div>`).join("")}<h3 style="margin-top:16px">跑團形式</h3><div class="row"><small>形式</small>${P.format.map(([t,v])=>chip(t,!!v)).join("")}</div><div class="row"><small>平台</small>${P.platforms.map(x=>chip(x)).join("")}</div></div>
+<div class="card"><h3>關係傾向</h3>${P.relations.map(g=>`<div class="row"><small>${esc(g.label)}</small>${g.items.map(([t,v])=>chip(t,!!v)).join("")}</div>`).join("")}</div>
+<div class="card"><h3>跑團形式</h3><div class="row"><small>形式</small>${P.format.map(([t,v])=>chip(t,!!v)).join("")}</div><div class="row"><small>平台</small>${P.platforms.map(x=>chip(x)).join("")}</div></div>
 <div class="card wide"><h3>RP 與遊玩習慣</h3><div class="axes">${P.axes.map(a=>`<div class="axis"><span>${esc(a.l)}</span><div class="track"><i style="left:${(a.pos+.5)/9*100}%"></i></div><span>${esc(a.r)}</span></div>`).join("")}</div></div>
 <div class="card wide"><h3>喜歡的劇本傾向</h3><div class="row">${P.likes.map(([t,v])=>chip(t,!!v)).join("")}</div><p class="sub" style="margin:8px 0 0">亮起來的是比較喜歡的，虛線的是比較不偏好。</p></div>`;
 
 /* ---------- 目前團務 ---------- */
-$("#cols").innerHTML=D.current.map(g=>`<div class="col"><h3>${esc(g.title)}</h3>${g.rows.map(([t,role,who,pf,note])=>`<div class="tk ${role}"><b>${esc(t)}</b><small><span class="role">${role}</span>${esc(who)}　${esc(pf)}${note?`　${esc(note)}`:""}</small></div>`).join("")}</div>`).join("");
+function drawCols(){const hid=(PRIV&&PRIV.cur)||[];$("#cols").innerHTML=D.current.map((g,gi)=>`<div class="col"><h3>${esc(g.title)}</h3>${g.rows.map(r=>({r})).concat(hid.filter(x=>x.g===gi).map(x=>({r:x.r,h:1}))).map(({r:[t,role,who,pf,note],h})=>`<div class="tk ${role}"><b>${h?"🔒 ":""}${esc(t)}</b><small><span class="role">${role}</span>${esc(who)}\u3000${esc(pf)}${note?`\u3000${esc(note)}`:""}</small></div>`).join("")}</div>`).join("")}
 
 /* ---------- 地雷 ---------- */
 $("#mineSub").textContent="紅＝絕對不想出現　黃＝可以出現但不要詳細描寫　綠＝我超喜歡，可以多來一點。";
@@ -249,11 +252,12 @@ $("#mineExtra").innerHTML=(none.length?`<details><summary>還沒遇過、沒有�
 /* ---------- 跑團經歷 ---------- */
 let PRIV=null;const OPEN=new Set();
 const nz=s=>String(s||"").toLowerCase().replace(/[\s・:：!！?？,，.。~～\-＆&+＋'"“”「」『』（）()]/g,"");
-const modOf=r=>{const t=nz(r.module||r.title);if(t.length<2)return -1;return D.modules.findIndex(m=>m.name.split(/\s+/).some(p=>{const q=nz(p);return q&&(q===t||(q.length>=3&&t.length>=3&&(q.includes(t)||t.includes(q))))}))};
+const modOf=r=>{const t=nz(r.module||r.title);if(t.length<2)return -1;return D.modules.findIndex(m=>[m.name,m.alias||""].some(p=>{const q=nz(p);return q&&(q===t||(q.length>=3&&t.length>=3&&(q.includes(t)||t.includes(q))))}))};
+let KB=0,KS=0;
 const fl={role:"全部",st:"全部",q:""};
 const pills=(key,opts)=>opts.map(o=>`<button class="pill" data-k="${key}" aria-pressed="${fl[key]===o}">${o}</button>`).join("");
 function drawLog(){
- $("#logBar").innerHTML=pills("role",["全部","KP","PL"])+'<span class="sep"></span>'+pills("st",["全部","進行中","準備中","結團"])+`<input id="lq" type="search" placeholder="搜尋團名、夥伴" value="${esc(fl.q)}" aria-label="搜尋團名">`;
+ if(!KB)$("#logBar").innerHTML=pills("role",["全部","KP","PL"])+'<span class="sep"></span>'+pills("st",["全部","進行中","準備中","結團"])+`<input id="lq" type="search" placeholder="搜尋團名、夥伴" value="${esc(fl.q)}" aria-label="搜尋團名">`;
  const list=runs.filter(r=>(fl.role==="全部"||r.role===fl.role)&&(fl.st==="全部"||r.status.replace("結團","結團")===fl.st||(fl.st==="結團"&&r.status==="結團"))&&(r.title+r.partners+r.kp).toLowerCase().includes(fl.q.toLowerCase()));
  const g={};list.forEach(r=>{const y=r.start?r.start.slice(0,4):"預定中";(g[y]??=[]).push(r)});
  const ys=Object.keys(g).sort((a,b)=>a==="預定中"?-1:b==="預定中"?1:b-a);
@@ -269,7 +273,8 @@ function drawLog(){
    <div class="acts">${A("review","心得")}${A("log","團錄")}${A("room","房間")}${r.moduleUrl?`<a class="ab" href="${esc(r.moduleUrl)}" target="_blank" rel="noopener">模組</a>`:mi>=0?`<button class="ab" data-mod="${mi}">模組</button>`:`<button class="ab dim" data-tip="還沒有放模組連結">模組</button>`}</div></div></article>`}).join("")}</div>`}).join("")||'<p class="sub">沒有符合的團務，換個條件試試。</p>';
 }
 $("#logBar").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(b){fl[b.dataset.k]=b.textContent;drawLog()}});
-$("#logBar").addEventListener("input",e=>{if(e.target.id==="lq"){fl.q=e.target.value;const p=e.target.selectionStart;drawLog();const i=$("#lq");i.focus();i.setSelectionRange(p,p)}});
+const logQ=e=>{if(e.target.id==="lq"){fl.q=e.target.value;KB=1;drawLog();KB=0}};
+$("#logBar").addEventListener("input",e=>{if(!e.isComposing)logQ(e)});$("#logBar").addEventListener("compositionend",logQ);
 $("#logList").addEventListener("click",e=>{
  const mb=e.target.closest("[data-mod]");if(mb){location.hash="#shelf";openMod(mb.dataset.mod);return}
  const tp=e.target.closest(".ab[data-tip]");if(tp){tp.classList.add("tip");setTimeout(()=>tp.classList.remove("tip"),1800);return}
@@ -282,25 +287,26 @@ const typ=m=>m.type[0]||"未分類";
 const rng=m=>{const n=(m.players.match(/\d+/g)||[]).map(Number);return n.length?[n[0],n[1]??n[0]]:[5,9]};
 const ht=m=>{const h=rng(m)[1];return h<=1?112:h<=2?130:h<=4?148:166};
 const pxw=s=>[...s].reduce((a,c)=>a+(c.charCodeAt(0)<128?7.5:13),0);
-const spw=(m,i)=>{const c=Math.min(3,Math.max(1,Math.ceil(pxw(m.name.split(/\s+/)[0])/(ht(m)-30))));return 14+c*17+(i*7%3)*2};
+const spw=(m,i)=>{const c=Math.min(3,Math.max(1,Math.ceil(pxw(m.name)/(ht(m)-30))));return 14+c*17+(i*7%3)*2};
 const fm={type:"全部",pl:"全部",sec:false,mode:"全部",q:""};
 const PL=["全部","1人","2人","3–4人","5人以上"];
 const hit=(m,p)=>{const[l,h]=rng(m);return p==="全部"||(p==="1人"?l<=1&&h>=1:p==="2人"?l<=2&&h>=2:p==="3–4人"?l<=4&&h>=3:h>=5)};
 function drawShelf(){
  const types=["全部",...new Set(D.modules.map(typ))];
- $("#shelfBar").innerHTML=types.map(t=>`<button class="pill" data-t="${t}" aria-pressed="${fm.type===t}">${t!=="全部"?`<span class="legend"><i style="background:${TC[t]||TC["未分類"]}"></i>${t}</span>`:t}</button>`).join("")+'<span class="sep"></span>'
+ if(!KS)$("#shelfBar").innerHTML=types.map(t=>`<button class="pill" data-t="${t}" aria-pressed="${fm.type===t}">${t!=="全部"?`<span class="legend"><i style="background:${TC[t]||TC["未分類"]}"></i>${t}</span>`:t}</button>`).join("")+'<span class="sep"></span>'
   +`<select id="spl" aria-label="人數">${PL.map(p=>`<option ${fm.pl===p?"selected":""}>${p}</option>`).join("")}</select>`
   +`<button class="pill" id="ssec" aria-pressed="${fm.sec}">有秘密 HO</button>`
   +`<input id="sq" type="search" placeholder="搜尋名稱、作者" value="${esc(fm.q)}" aria-label="搜尋模組"><span class="sub" style="margin:0" id="cnt"></span>`;
- const list=D.modules.map((m,i)=>({m,i})).filter(({m})=>(fm.type==="全部"||m.type.includes(fm.type)||(fm.type==="未分類"&&!m.type.length))&&hit(m,fm.pl)&&(!fm.sec||m.secret)&&(m.name+m.author).toLowerCase().includes(fm.q.toLowerCase()));
+ const list=D.modules.map((m,i)=>({m,i})).filter(({m})=>(fm.type==="全部"||m.type.includes(fm.type)||(fm.type==="未分類"&&!m.type.length))&&hit(m,fm.pl)&&(!fm.sec||m.secret)&&(m.name+(m.alias||"")+m.author).toLowerCase().includes(fm.q.toLowerCase()));
  $("#cnt").textContent=`共 ${list.length} 本`;
- $("#books").innerHTML=list.map(({m,i})=>`<div class="slot" data-n="${esc(m.name.replace(/\s+/,"\n"))}" style="--h:${ht(m)}px"><button class="spine ${m.secret?"sec":""}" data-i="${i}" aria-label="${esc(m.name)}" style="height:${ht(m)}px;width:${spw(m,i)}px;background:${TC[typ(m)]||TC["未分類"]}">${esc(m.name.split(/\s+/)[0])}</button></div>`).join("")||'<p class="sub" style="padding:20px">書架上沒有符合的模組。</p>';
+ $("#books").innerHTML=list.map(({m,i})=>`<div class="slot" data-n="${esc(m.alias?m.name+"\n"+m.alias:m.name)}" style="--h:${ht(m)}px"><button class="spine ${m.secret?"sec":""}" data-i="${i}" aria-label="${esc(m.name)}" style="height:${ht(m)}px;width:${spw(m,i)}px;background:${TC[typ(m)]||TC["未分類"]}">${esc(m.name)}</button></div>`).join("")||'<p class="sub" style="padding:20px">書架上沒有符合的模組。</p>';
 }
 $("#shelfBar").addEventListener("click",e=>{const t=e.target.closest("[data-t]");if(t){fm.type=t.dataset.t;drawShelf()}if(e.target.closest("#ssec")){fm.sec=!fm.sec;drawShelf()}});
 $("#shelfBar").addEventListener("change",e=>{if(e.target.id==="spl"){fm.pl=e.target.value;drawShelf()}});
-$("#shelfBar").addEventListener("input",e=>{if(e.target.id==="sq"){fm.q=e.target.value;const p=e.target.selectionStart;drawShelf();const i=$("#sq");i.focus();i.setSelectionRange(p,p)}});
+const shQ=e=>{if(e.target.id==="sq"){fm.q=e.target.value;KS=1;drawShelf();KS=0}};
+$("#shelfBar").addEventListener("input",e=>{if(!e.isComposing)shQ(e)});$("#shelfBar").addEventListener("compositionend",shQ);
 function openMod(i){
- const m=D.modules[i],[main,...alias]=m.name.split(/\s+/);
+ const m=D.modules[i],main=m.name,alias=m.alias?[m.alias]:[];
  const col=TC[typ(m)]||TC["未分類"];
  $("#dlg").innerHTML=`<div class="bk"><div class="cvbox">${m.cover?`<img src="${esc(IMG(m.cover))}" alt="${esc(main)} 封面" style="object-position:${esc(m.coverPos||"50% 50%")}">`:`<div class="cvph" style="background:${col}">封面</div>`}<button class="x" aria-label="關閉" onclick="dlg.close()">×</button></div>
  <div class="in"><h3>${esc(main)}</h3>${alias.length?`<p class="al">${esc(alias.join(" "))}</p>`:""}<p class="al">${esc(m.author)}</p>
@@ -321,7 +327,7 @@ async function decrypt(acc,pw){const P=window.TRPG_PRIVATE,a=acc.trim().toLowerC
  const out=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b64(P.payload.iv)},dk,b64(P.payload.ct))));window.DEK=raw;return out}
 
 function paintLogin(){$("#loginBtn").textContent=PRIV?"🔓 登出":"🔒 登入";$("#lockHint").textContent=PRIV?"":"點開每個團可看詳細資訊；心得、團錄、房間需登入才能點選。";
- runs=D.runs.concat(PRIV?(PRIV.runs||[]).map(r=>({...r,hidden:true})):[]);drawStats();drawLog()}
+ runs=D.runs.concat(PRIV?(PRIV.runs||[]).map(r=>({...r,hidden:true})):[]);drawStats();drawCols();drawLog()}
 async function tryLogin(acc,pw,quiet){try{PRIV=await decrypt(acc,pw);try{sessionStorage.setItem("cred",JSON.stringify([acc,pw]))}catch(e){}$("#lg").close();paintLogin();if(window.__wantEdit){window.__wantEdit=0;openEditor()}}catch(e){if(!quiet)$("#pwErr").textContent=window.crypto&&crypto.subtle?"帳號或密碼不對，再試一次。":"這個環境不支援加密，請用 https 網址開啟。"}}
 $("#loginBtn").onclick=()=>{if(PRIV){PRIV=null;try{sessionStorage.removeItem("cred")}catch(e){}paintLogin()}else{$("#pwErr").textContent="";$("#pw").value="";$("#lg").showModal();$("#acc").focus()}};
 const go=()=>tryLogin($("#acc").value,$("#pw").value);

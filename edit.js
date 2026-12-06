@@ -20,23 +20,34 @@ async function buildPriv(users){const iv=crypto.getRandomValues(new Uint8Array(1
  return{v:2,iter:ITER,users,payload:{iv:tob(iv),ct:tob(new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv},k,te.encode(JSON.stringify(W)))))}}}
 
 /* ---------- 表單 ---------- */
+const selOpts=(o,v)=>v!==undefined&&v!==""&&v!==null&&!o.some(x=>(Array.isArray(x)?x[0]:x)==v)?[...o,v]:o;
+const rbRow=(cols,r)=>`<div class="rr">${cols.map(c=>{const v=r[c.k]??c.d??"",t=c.t||"text";
+ if(t==="bool")return `<label><input type="checkbox" data-c="${c.k}" ${v?"checked":""}> ${c.ph}</label>`;
+ if(t==="sel")return `<select data-c="${c.k}">${selOpts(c.o,v).map(x=>`<option ${x==v?"selected":""}>${esc(x)}</option>`).join("")}</select>`;
+ if(t==="num")return `<input type="number" data-c="${c.k}" min="${c.min??""}" max="${c.max??""}" value="${esc(v)}" title="${esc(c.ph||"")}" placeholder="${esc(c.ph||"")}">`;
+ return `<input data-c="${c.k}" value="${esc(v)}" placeholder="${esc(c.ph||"")}" style="flex:${c.f||1}">`}).join("")}<button type="button" class="eb" data-delrow title="刪除這一行">✕</button></div>`;
+const setPos=(d,f,x,y)=>{x=Math.round(x);y=Math.round(y);d.querySelector(`[data-k="${f.pos}"]`).value=`${x}% ${y}%`;d.querySelector(`[data-px="${f.k}"]`).value=x;d.querySelector(`[data-py="${f.k}"]`).value=y;const i=d.querySelector(`[data-pv="${f.k}"] img`);if(i)i.style.objectPosition=`${x}% ${y}%`};
 function fld(f,o){const v=f.get?f.get(o):gp(o,f.k),t=f.t||"text",L=`<label class="ef${f.w?" w":""}"><span>${f.l}</span>`;
  if(t==="hidden")return"";
  if(t==="bool")return `<label class="ef ck"><input type="checkbox" data-k="${f.k}" ${v?"checked":""}> ${f.l}</label>`;
  if(t==="area")return L+`<textarea data-k="${f.k}" rows="${f.r||3}">${esc(v)}</textarea></label>`;
- if(t==="sel")return L+`<select data-k="${f.k}">${f.o.map(x=>{const[a,b]=Array.isArray(x)?x:[x,x];return `<option value="${esc(a)}" ${a==v?"selected":""}>${esc(b)}</option>`}).join("")}</select></label>`;
+ if(t==="sel")return L+`<select data-k="${f.k}">${selOpts(f.o,v).map(x=>{const[a,b]=Array.isArray(x)?x:[x,x];return `<option value="${esc(a)}" ${a==v?"selected":""}>${esc(b)}</option>`}).join("")}</select></label>`;
  if(t==="list")return L+`<input data-k="${f.k}" value="${esc((v||[]).join("、"))}" placeholder="用「、」分隔"></label>`;
  if(t==="rows")return L+`<textarea data-k="${f.k}" rows="${f.r||4}" placeholder="${esc(f.ph||"")}">${esc((v||[]).map(r=>f.cols.map((c,i)=>f.arr?r[i]:r[c]).join("｜")).join("\n"))}</textarea></label>`;
  if(t==="tog")return `<div class="ef w"><span>${f.l}</span><div class="tg2" data-k="${f.k}">${(v||[]).map(([a,b])=>`<label><input type="checkbox" ${b?"checked":""} data-n="${esc(a)}"> ${esc(a)}</label>`).join("")}</div><input data-add="${f.k}" placeholder="新增選項後按 Enter"></div>`;
+ if(t==="days")return `<div class="ef w"><span>${f.l}</span><div class="tg2" data-k="${f.k}">${Object.entries(v||{}).map(([a,b])=>`<label><input type="checkbox" ${b?"checked":""} data-n="${esc(a)}"> 星期${esc(a)}</label>`).join("")}</div></div>`;
+ if(t==="rb")return `<div class="ef w"><span>${f.l}</span><div class="rb" data-k="${f.k}">${(v||[]).map(r=>rbRow(f.cols,r)).join("")}<button type="button" class="eb" data-addrow="${f.k}">＋ 新增內容</button></div></div>`;
  if(t==="img"){const pos=f.pos?gp(o,f.pos)||"50% 50%":"",[x,y]=pos.split(" ").map(parseFloat);
-  return `<div class="ef w"><span>${f.l}</span><div class="imgf"><div class="pv ${f.pr||""}" data-pv="${f.k}">${v?`<img src="${esc(PEND[v]||v)}" style="object-position:${esc(pos)}">`:"（無）"}</div><div class="ic"><input type="file" accept="image/*" data-file="${f.k}"><input type="hidden" data-k="${f.k}" value="${esc(v||"")}">
+  return `<div class="ef w"><span>${f.l}</span><div class="imgf"><div class="pv ${f.pr||(f.pos?"big":"")}" data-pv="${f.k}" ${f.pos?`data-drag="${f.k}"`:""}>${v?`<img src="${esc(PEND[v]||v)}" style="object-position:${esc(pos)}">`:"（無）"}</div><div class="ic"><input type="file" accept="image/*" data-file="${f.k}"><input type="hidden" data-k="${f.k}" value="${esc(v||"")}">
   ${f.pos?`<input type="hidden" data-k="${f.pos}" value="${esc(pos)}"><label>裁切位置　水平 <input type="range" min="0" max="100" data-px="${f.k}" value="${x}"></label><label>垂直 <input type="range" min="0" max="100" data-py="${f.k}" value="${y}"></label>`:""}
-  <button type="button" class="eb" data-clr="${f.k}">移除圖片</button></div></div></div>`}
+  ${f.pos?`<small>可以直接在左邊的圖上拖曳，調整要顯示的位置</small>`:""}<button type="button" class="eb" data-clr="${f.k}">移除圖片</button></div></div></div>`}
  return L+`<input type="${t==="color"?"color":t}" data-k="${f.k}" value="${esc(t==="color"&&!/^#[0-9a-f]{6}$/i.test(v||"")?"#9aa3c7":v)}"></label>`}
 function read(root,spec,o){spec.forEach(f=>{const el=root.querySelector(`[data-k="${f.k}"]`);if(!el)return;const t=f.t||"text";let v;
  if(t==="bool")v=el.checked;
  else if(t==="list")v=el.value.split(/[、,，]/).map(s=>s.trim()).filter(Boolean);
  else if(t==="rows")v=el.value.split("\n").map(l=>l.trim()).filter(Boolean).map(l=>{const p=l.split(/[｜|]/).map(s=>s.trim());return f.arr?f.cols.map((c,i)=>p[i]??""):Object.fromEntries(f.cols.map((c,i)=>[c,f.num&&f.num.includes(c)?+p[i]||0:p[i]??""]))});
+ else if(t==="days")v=Object.fromEntries([...el.querySelectorAll("input")].map(i=>[i.dataset.n,i.checked?1:0]));
+ else if(t==="rb")v=[...el.querySelectorAll(".rr")].map(rr=>Object.fromEntries(f.cols.map(c=>{const i=rr.querySelector(`[data-c="${c.k}"]`);return[c.k,c.t==="bool"?(i.checked?1:0):c.t==="num"?+i.value||0:i.value.trim()]}))).filter(r=>f.cols.some(c=>!c.t&&r[c.k]));
  else if(t==="tog")v=[...el.querySelectorAll("input")].map(i=>[i.dataset.n,i.checked?1:0]);
  else if(t==="num")v=el.value===""?"":+el.value;else v=el.value;
  f.set?f.set(o,v):sp(o,f.k,v)})}
@@ -44,7 +55,10 @@ async function shrink(file,w,h,webp){const b=await createImageBitmap(file),s=Mat
 function wire(d,spec,o){
  const pv=k=>{const f=spec.find(x=>x.k===k),p=d.querySelector(`[data-k="${k}"]`).value,pos=f.pos?d.querySelector(`[data-k="${f.pos}"]`).value:"";d.querySelector(`[data-pv="${k}"]`).innerHTML=p?`<img src="${esc(PEND[p]||p)}" style="object-position:${esc(pos||"50% 50%")}">`:"（無）"};
  d.addEventListener("change",async e=>{const i=e.target,k=i.dataset.file;if(!k||!i.files[0])return;const f=spec.find(x=>x.k===k),[w,h]=f.max,du=await shrink(i.files[0],w,h,f.fmt==="webp"),ext=/^data:image\/(\w+)/.exec(du)[1].replace("jpeg","jpg"),path=`${f.dir}/${f.nm?f.nm(o):"img"}-${Date.now().toString(36)}.${ext}`;PEND[path]=du;d.querySelector(`[data-k="${k}"]`).value=path;pv(k)});
- d.addEventListener("input",e=>{const k=e.target.dataset.px||e.target.dataset.py;if(!k)return;const f=spec.find(x=>x.k===k);d.querySelector(`[data-k="${f.pos}"]`).value=`${d.querySelector(`[data-px="${k}"]`).value}% ${d.querySelector(`[data-py="${k}"]`).value}%`;pv(k)});
+ d.addEventListener("input",e=>{const k=e.target.dataset.px||e.target.dataset.py;if(!k)return;const f=spec.find(x=>x.k===k);setPos(d,f,+d.querySelector(`[data-px="${k}"]`).value,+d.querySelector(`[data-py="${k}"]`).value)});
+ d.addEventListener("click",e=>{const a=e.target.dataset.addrow;if(a){e.target.insertAdjacentHTML("beforebegin",rbRow(spec.find(x=>x.k===a).cols,{}));return}if(e.target.dataset.delrow!==undefined){e.target.closest(".rr").remove();return}});
+ d.addEventListener("pointerdown",e=>{const box=e.target.closest("[data-drag]"),img=box&&box.querySelector("img");if(!img)return;e.preventDefault();const f=spec.find(x=>x.k===box.dataset.drag),[x0,y0]=d.querySelector(`[data-k="${f.pos}"]`).value.split(" ").map(parseFloat),sx=e.clientX,sy=e.clientY,bw=box.clientWidth,bh=box.clientHeight,sc=Math.max(bw/img.naturalWidth,bh/img.naturalHeight),ow=img.naturalWidth*sc-bw,oh=img.naturalHeight*sc-bh;
+  const mv=ev=>setPos(d,f,ow>1?Math.min(100,Math.max(0,x0-(ev.clientX-sx)/ow*100)):x0,oh>1?Math.min(100,Math.max(0,y0-(ev.clientY-sy)/oh*100)):y0),up=()=>{removeEventListener("pointermove",mv);removeEventListener("pointerup",up)};addEventListener("pointermove",mv);addEventListener("pointerup",up)});
  d.addEventListener("click",e=>{const c=e.target.dataset.clr;if(c){d.querySelector(`[data-k="${c}"]`).value="";pv(c)}});
  d.addEventListener("keydown",e=>{const a=e.target.dataset.add;if(a&&e.key==="Enter"){e.preventDefault();const v=e.target.value.trim();if(v){d.querySelector(`[data-k="${a}"]`).insertAdjacentHTML("beforeend",`<label><input type="checkbox" checked data-n="${esc(v)}"> ${esc(v)}</label>`);e.target.value=""}}})}
 function modal(title,spec,o,ok,ex){const d=document.createElement("dialog");d.className="emd";
@@ -56,19 +70,26 @@ function modal(title,spec,o,ok,ex){const d=document.createElement("dialog");d.cl
 
 /* ---------- 各頁的欄位 ---------- */
 const RUN=[{k:"title",l:"團名",w:1},{k:"status",l:"狀態",t:"sel",o:["進行中","準備中","結團"]},{k:"role",l:"身分",t:"sel",o:["KP","PL"]},{k:"kp",l:"KP"},{k:"pc",l:"PC 名"},{k:"partners",l:"遊玩夥伴"},{k:"platform",l:"平台"},{k:"start",l:"開始日",t:"date"},{k:"end",l:"結束日",t:"date"},{k:"sessions",l:"次數"},{k:"hours",l:"時長（例：8hr47min）"},{k:"moduleUrl",l:"劇本連結",w:1},{k:"_hidden",l:"要登入才看得到這筆經歷",t:"bool"},{k:"_review",l:"心得連結（登入後可點）",w:1},{k:"_log",l:"團錄連結",w:1},{k:"_room",l:"房間連結",w:1}];
-const MOD=[{k:"name",l:"劇本名（原文 空格 翻譯名）",w:1},{k:"author",l:"作者"},{k:"players",l:"人數（例：3~4人）"},{k:"era",l:"背景（現代／大正／特殊）"},{k:"type",l:"類型",t:"list"},{k:"mode",l:"新規限／継続可"},{k:"secret",l:"有秘密 HO",t:"bool"},{k:"translated",l:"有中文翻譯",t:"bool"},{k:"url",l:"商品頁連結",w:1},{k:"note",l:"備註",w:1},{k:"intro",l:"簡介",t:"area",r:5,w:1},{k:"cover",l:"封面",t:"img",dir:"covers",max:[900,1300],pos:"coverPos"},{k:"coverPos",t:"hidden"}];
+const TYPES=["City探索","Closed","タイマン","回SAN本","推理"],tsel=[["","—"],...TYPES];
+const MOD=[{k:"name",l:"劇本名（原文）",w:1},{k:"alias",l:"翻譯名",w:1},{k:"author",l:"作者"},{k:"players",l:"人數（例：3~4人）"},{k:"era",l:"背景（現代／大正／特殊）"},
+ {k:"_t0",l:"類型",t:"sel",o:tsel,get:o=>(o.type||[])[0]||"",set:(o,v)=>{o._t0=v}},{k:"_t1",l:"第二類型（可不選）",t:"sel",o:tsel,get:o=>(o.type||[])[1]||"",set:(o,v)=>{o.type=[o._t0,v].filter(Boolean);delete o._t0}},
+ {k:"mode",l:"繼續/新規",t:"sel",o:[["","—"],"新規限","新規推奨","継続推奨","不限"]},{k:"secret",l:"有秘密 HO",t:"bool"},{k:"translated",l:"有中文翻譯",t:"bool"},{k:"url",l:"商品頁連結",w:1},{k:"note",l:"備註",w:1},{k:"intro",l:"簡介",t:"area",r:5,w:1},{k:"cover",l:"封面",t:"img",dir:"covers",max:[900,1300],pos:"coverPos"},{k:"coverPos",t:"hidden"}];
 const PC=eras=>[{k:"_era",l:"年代",t:"sel",o:eras.map(e=>[e.id,e.name])},{k:"name",l:"姓名"},{k:"reading",l:"讀音／外文名"},{k:"gender",l:"性別",t:"sel",o:[["","—"],["F","女"],["M","男"]]},{k:"age",l:"年齡"},{k:"birthday",l:"生日（月-日，例：7-17）"},{k:"nation",l:"國籍"},{k:"job",l:"職業"},{k:"emoji",l:"emoji"},{k:"color",l:"代表色",t:"color"},{k:"lock",l:"有秘密資訊 🔒",t:"bool"},
  {k:"photo",l:"照片（透明背景最好）",t:"img",dir:"photos",max:[520,640],fmt:"webp",pr:"ph",nm:o=>o.id},{k:"intro",l:"介紹",t:"area",r:5,w:1},{k:"history",l:"經歷（符號｜劇本名｜備註，一行一筆）",t:"rows",cols:["mark","title","note"],r:4,w:1},
  {k:"ccf",l:"角卡資料（貼上 CCFOLIA 複製出來的整段內容）",t:"area",r:5,w:1,get:o=>o.ccf&&typeof o.ccf==="object"?JSON.stringify(o.ccf):o.ccf||"",set:(o,v)=>{try{o.ccf=v.trim()?JSON.parse(v):""}catch(e){o.ccf=v}}}];
 const LV={red:"紅・絕對不想",yellow:"黃・可以但別詳寫",green:"綠・超喜歡",none:"沒有想法"};
 const MINE=[{k:"item",l:"項目",w:1},{k:"level",l:"分類",t:"sel",o:Object.entries(LV)},{k:"note",l:"備註",w:1}];
+const AXC=[{k:"l",ph:"左邊內容",f:2},{k:"pos",t:"num",min:0,max:8,ph:"分數",d:4},{k:"r",ph:"右邊內容",f:2}];
+const CURC=[{k:"t",ph:"團名",f:3},{k:"role",t:"sel",o:["KP","PL"]},{k:"who",ph:"人員",f:3},{k:"pf",ph:"平台",f:2},{k:"note",ph:"備註",f:2},{k:"h",t:"bool",ph:"登入後才可見"}];
 const PROF=()=>[{k:"profile.since",l:"入坑年份",t:"num"},{k:"profile.updated",l:"編輯日期"},{k:"profile.time",l:"可以遊玩的時間",w:1},{k:"profile.calendar",l:"行事曆連結",w:1},
  {k:"profile.avatar",l:"名片圖片",t:"img",dir:"avatar",max:[600,800],pr:"ph"},
  {k:"profile.systems.main",l:"常玩系統",t:"list"},{k:"profile.systems.played",l:"玩過",t:"list"},{k:"profile.systems.interested",l:"有興趣",t:"list"},
- ...Object.keys(D.profile.days).map(d=>({k:"profile.days."+d,l:"星期"+d,t:"bool"})),
+ {k:"profile.days",l:"可以遊玩的星期",t:"days"},
  {k:"profile.relations.0.items",l:"關係",t:"tog"},{k:"profile.relations.1.items",l:"戀愛類型",t:"tog"},{k:"profile.format",l:"跑團形式",t:"tog"},{k:"profile.platforms",l:"慣用平台",t:"list"},{k:"profile.likes",l:"喜歡的劇本傾向",t:"tog"},
- {k:"profile.axes",l:"RP 與遊玩習慣（左｜右｜位置 0～8｜備註）",t:"rows",cols:["l","r","pos","label"],num:["pos"],r:8,w:1},
- ...D.current.flatMap((g,i)=>[{k:`current.${i}.title`,l:`目前團務 第 ${i+1} 組名稱`},{k:`current.${i}.rows`,l:"一行一團：團名｜KP 或 PL｜人員｜平台｜備註",t:"rows",arr:1,cols:[0,1,2,3,4],r:6,w:1}])];
+ {k:"profile.axes",l:"RP 與遊玩習慣（分數 0～8：0＝最左邊、8＝最右邊）",t:"rb",cols:AXC},
+ ...D.current.flatMap((g,i)=>[{k:`current.${i}.title`,l:`目前團務 第 ${i+1} 組名稱`},{k:`current.${i}.rows`,l:"這一組的團務",t:"rb",cols:CURC,w:1,
+  get:o=>[...g.rows.map(([t,role,who,pf,note])=>({t,role,who,pf,note,h:0})),...W.cur.filter(x=>x.g===i).map(x=>({t:x.r[0],role:x.r[1],who:x.r[2],pf:x.r[3],note:x.r[4],h:1}))],
+  set:(o,v)=>{D.current[i].rows=v.filter(r=>!r.h).map(r=>[r.t,r.role,r.who,r.pf,r.note]);W.cur=W.cur.filter(x=>x.g!==i).concat(v.filter(r=>r.h).map(r=>({g:i,r:[r.t,r.role,r.who,r.pf,r.note]})))}}])];
 function ruleSpec(s){const L=a=>(a||[]).map(r=>Array.isArray(r)?r.join("｜"):r).join("\n"),P=(v,pair)=>v.split("\n").map(x=>x.trim()).filter(Boolean).map(l=>pair?l.split(/[｜|]/).map(z=>z.trim()):l);
  const r=[{k:"title",l:"標題",w:1}];
  if(s.items)r.push({k:"items",l:"條列（一行一條，「名稱｜內容」用｜分隔）",t:"area",r:6,w:1,get:o=>L(o.items),set:(o,v)=>o.items=P(v,Array.isArray(s.items[0]))});
@@ -92,7 +113,7 @@ const del=(n,f)=>{if(confirm(`確定要刪除「${n}」嗎？`)){f();S.dirty=tru
 const ACT={
  runs:{add:()=>editRun({id:nextId(),title:"",status:"準備中",role:"KP",kp:"太陽",pc:"",partners:"",platform:"ココフォリア",start:"",end:"",sessions:"",hours:"",moduleUrl:""},false),ed:i=>editRun(LIST[i].o,LIST[i].h),
   dl:i=>del(LIST[i].o.title,()=>{const id=LIST[i].o.id;D.runs=D.runs.filter(x=>x.id!==id);W.runs=W.runs.filter(x=>x.id!==id);delete W.links[id]})},
- mods:{add:()=>editIn("新增模組",MOD,{name:"",author:"",players:"",era:"",type:[],secret:false,mode:"",url:"",note:"",translated:false,cover:"",intro:"",coverPos:""},D.modules,true),ed:i=>editIn("編輯模組",MOD,LIST[i].o,D.modules),dl:i=>del(LIST[i].o.name,()=>D.modules.splice(LIST[i].i,1))},
+ mods:{add:()=>editIn("新增模組",MOD,{name:"",alias:"",author:"",players:"",era:"",type:[],secret:false,mode:"",url:"",note:"",translated:false,cover:"",intro:"",coverPos:""},D.modules,true),ed:i=>editIn("編輯模組",MOD,LIST[i].o,D.modules),dl:i=>del(LIST[i].o.name,()=>D.modules.splice(LIST[i].i,1))},
  pcs:{add:()=>editPC({id:"pc-"+Date.now().toString(36),name:"",reading:"",gender:"",lock:false,birthday:"",age:"",nation:"",job:"",color:"#9aa3c7",emoji:"",history:[],photo:"",intro:"",ccf:""},D.pcs.eras[0],true),ed:i=>editPC(LIST[i].o,LIST[i].e),dl:i=>del(LIST[i].o.name,()=>LIST[i].e.cards=LIST[i].e.cards.filter(x=>x!==LIST[i].o))},
  mines:{add:()=>editIn("新增項目",MINE,{item:"",level:"yellow",note:""},D.mines,true),ed:i=>editIn("編輯項目",MINE,LIST[i].o,D.mines),dl:i=>del(LIST[i].o.item,()=>D.mines.splice(LIST[i].i,1))},
  rules:{add:()=>{D.rules.push({title:"新段落",items:[]});S.dirty=true;render()},ed:i=>editRule(i,structuredClone(D.rules[i])),dl:i=>del(D.rules[i].title,()=>D.rules.splice(i,1))},
@@ -105,7 +126,8 @@ const ACT={
 /* ---------- 畫面 ---------- */
 const TABS=[["prof","名片"],["rules","房規"],["runs","經歷"],["pcs","調查員"],["mines","地雷"],["mods","模組"],["acct","帳號"],["gh","GitHub 設定"]];
 const st=(m,err)=>{S.msg=m;const e=$("#est");if(e){e.textContent=m;e.style.color=err?"var(--red)":""}};
-const lp=(rows,lab)=>{LIST=rows;return `<div class="tb"><button class="eb pri" data-act="add">＋ ${lab}</button><input id="eq" type="search" placeholder="搜尋" value="${esc(S.q)}"></div><div class="ls">${rows.map((r,i)=>(r.m+r.s).toLowerCase().includes(S.q.toLowerCase())?`<div class="li"><div><b>${esc(r.m)}</b><small>${esc(r.s)}</small></div><button class="eb" data-act="ed" data-i="${i}">編輯</button><button class="eb" data-act="dl" data-i="${i}">刪除</button></div>`:"").join("")}</div>`};
+const listHtml=rows=>rows.map((r,i)=>(r.m+r.s).toLowerCase().includes(S.q.toLowerCase())?`<div class="li"><div><b>${esc(r.m)}</b><small>${esc(r.s)}</small></div><button class="eb" data-act="ed" data-i="${i}">編輯</button><button class="eb" data-act="dl" data-i="${i}">刪除</button></div>`:"").join("");
+const lp=(rows,lab)=>{LIST=rows;return `<div class="tb"><button class="eb pri" data-act="add">＋ ${lab}</button><input id="eq" type="search" placeholder="搜尋" value="${esc(S.q)}"></div><div class="ls" id="ls">${listHtml(rows)}</div>`};
 function pane(){const p=$("#epane"),t=S.tab;
  if(t==="runs")p.innerHTML=lp([...D.runs.map(o=>({o,h:0})),...W.runs.map(o=>({o,h:1}))].sort((a,b)=>(b.o.start||"9").localeCompare(a.o.start||"9")).map(x=>({...x,m:(x.h?"🔒 ":"")+x.o.title,s:`${x.o.role}・${x.o.status}・${x.o.start||"未開始"}`})),"新增經歷");
  else if(t==="mods")p.innerHTML=lp(D.modules.map((o,i)=>({o,i,m:o.name,s:[o.author,o.players,o.type.join("／")].filter(Boolean).join("・")})),"新增模組");
@@ -118,7 +140,8 @@ function pane(){const p=$("#epane"),t=S.tab;
 function shell(){let d=$("#ec");if(!d){d=document.createElement("dialog");d.id="ec";document.body.append(d)}return d}
 function render(){const d=shell();d.innerHTML=`<div class="eh"><b>✎ 編輯台</b><span id="est">${esc(S.msg)}</span><button class="eb pri" data-a="save">儲存到 GitHub${S.dirty?" ●":""}</button><button class="eb" data-a="close">關閉</button></div><div class="ebody"><nav>${TABS.map(([k,l])=>`<button data-t="${k}" class="${S.tab===k?"on":""}">${l}</button>`).join("")}</nav><div id="epane"></div></div>`;pane();if(!d.open)d.showModal();
  d.onclick=e=>{const t=e.target.closest("[data-t],[data-a],[data-act]");if(!t)return;if(t.dataset.t){S.tab=t.dataset.t;S.q="";render()}else if(t.dataset.a==="save")save();else if(t.dataset.a==="close")close();else ACT[S.tab][t.dataset.act](+t.dataset.i)};
- d.oninput=e=>{if(e.target.id==="eq"){S.q=e.target.value;const p=e.target.selectionStart;pane();const q=$("#eq");q.focus();q.setSelectionRange(p,p)}else if(e.target.id==="rmk"){D.mineRemark=e.target.value;S.dirty=true}}}
+ d.oninput=e=>{if(e.target.id==="eq"){if(e.isComposing)return;S.q=e.target.value;$("#ls").innerHTML=listHtml(LIST)}else if(e.target.id==="rmk"){D.mineRemark=e.target.value;S.dirty=true}};
+ d.oncompositionend=e=>{if(e.target.id==="eq"){S.q=e.target.value;$("#ls").innerHTML=listHtml(LIST)}}}
 async function close(){window.TRPG_PRIVATE=await buildPriv(window.TRPG_PRIVATE.users);document.querySelectorAll("#ec,dialog.emd").forEach(x=>{x.close();x.remove()});window.APP.reboot()}
 
 /* ---------- 儲存到 GitHub ---------- */
@@ -142,8 +165,9 @@ const css=document.createElement("style");css.textContent=`#ec{width:min(980px,9
 #ec input:not([type=checkbox]):not([type=range]):not([type=file]):not([type=hidden]),#ec textarea,#ec select,.emd input:not([type=checkbox]):not([type=range]):not([type=file]):not([type=hidden]),.emd textarea,.emd select{font:inherit;font-size:14px;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
 .tb{display:flex;gap:10px;margin-bottom:12px}.tb input{flex:1}.ls .li{display:flex;align-items:center;gap:8px;padding:8px 12px;background:var(--paper);border:1px solid var(--line);border-radius:10px;margin-bottom:6px}.li div{flex:1;min-width:0}.li b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.li small{color:var(--mute)}
 .ff{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}.ef{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--mute)}.ef.w{grid-column:1/-1}.ef.ck{flex-direction:row;align-items:center;gap:8px;color:var(--ink);font-size:14px}.tg2{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--ink);font-size:14px}.fa{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}.ep{font-size:14px;color:var(--mute)}
+.rb{display:flex;flex-direction:column;gap:6px;align-items:flex-start}.rr{display:flex;gap:6px;align-items:center;width:100%}#ec .rr input:not([type=checkbox]){width:auto;flex:1;min-width:0}#ec .rr input[type=number]{flex:none;width:76px}#ec .rr select{width:auto}.rr label{font-size:13px;color:var(--ink);white-space:nowrap;display:flex;gap:4px;align-items:center}.pv.big{width:320px;max-width:100%;cursor:grab;touch-action:none;user-select:none}.pv.big img{pointer-events:none}
 .imgf{display:flex;gap:14px;align-items:flex-start}.pv{width:170px;aspect-ratio:16/10;border-radius:8px;background:var(--bg);overflow:hidden;display:grid;place-items:center;color:var(--mute);flex:none}.pv.ph{width:110px;aspect-ratio:4/5}.pv img{width:100%;height:100%;object-fit:cover}.pv.ph img{object-fit:contain}.ic{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
 @media(max-width:700px){.ff{grid-template-columns:1fr}.ebody{flex-direction:column}.ebody nav{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}}`;document.head.append(css);
 window.addEventListener("beforeunload",e=>{if(S.dirty){e.preventDefault();e.returnValue=""}});
-window.TRPG_EDIT={open(){const p=window.APP.priv();W={links:structuredClone(p.links||{}),runs:structuredClone(p.runs||[])};render()}};
+window.TRPG_EDIT={open(){const p=window.APP.priv();W={links:structuredClone(p.links||{}),runs:structuredClone(p.runs||[]),cur:structuredClone(p.cur||[])};render()}};
 })();
