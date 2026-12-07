@@ -2906,9 +2906,11 @@ window.TRPG = {
    "url": "https://booth.pm/zh-tw/items/647539",
    "note": "算不錯吧？",
    "translated": true,
-   "cover": "covers/img-mxcp07a0.jpg",
+   "cover": "covers/img-mxdbrrum.jpg",
    "intro": "你們互為友人，並且都認識一個叫阿雷克．雷紮．沃雷爾的英國人朋友。\n他是一個不到三十歲的獸醫，開朗且受人歡迎，是個認真誠實的人。\n探索者們在阿雷克的邀請下於黃金周前往英國旅行，故事從前往他在神戶的家這一幕開始。",
-   "coverPos": "50% 50%"
+   "coverPos": "50% 50%",
+   "hoUrl": "",
+   "coverFit": ""
   },
   {
    "name": "墜落するサルヴァトーレ",
