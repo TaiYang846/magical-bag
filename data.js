@@ -3070,7 +3070,74 @@ window.TRPG = {
       ],
       "photo": "photos/modern-1-mxbzi2w6.webp",
       "intro": "在馬祖長大的離島人，高中畢業後在台北就讀大學，是個青春美麗的準大學生。\n在充滿愛的家庭中長大，是所有人期待的女孩子，備受寵愛。即使如此，該教的還是會教，所以該自己做的事情還是會自己做，不驕傲不任性！\n\n非常喜歡打扮，在國中時因為膚質的關係，瘋狂冒痘痘。媽媽因為交通意外過世時，因為打擊影響到身心狀況，皮膚更是越來越糟糕。振作起來後，透過YT影片、美容書籍學習很多保養的技巧。高中打工賺取零用錢，用自己的錢買了許多的化妝品、保養品，為的就是讓自己變漂亮。其實不是回頭率百分百的美女，但對自己非常有自信，認為自己是最可愛的女孩。\n\n高中時雖然有在打工，但還是很認真在顧自己的課業。很早就立定要就讀化學系，即使對英文不擅長，還是很努力地克服。\n\n整體來說是個非常努力，非常有自信的女孩子。絕對沒有公主病。",
-      "ccf": ""
+      "ccf": {
+       "kind": "character",
+       "data": {
+        "name": "張郁婷",
+        "initiative": 7,
+        "status": [
+         {
+          "label": "HP",
+          "value": 11,
+          "max": 11
+         },
+         {
+          "label": "MP",
+          "value": 12,
+          "max": 12
+         },
+         {
+          "label": "SAN",
+          "value": 56,
+          "max": 60
+         }
+        ],
+        "params": [
+         {
+          "label": "STR",
+          "value": "50"
+         },
+         {
+          "label": "CON",
+          "value": "60"
+         },
+         {
+          "label": "DEX",
+          "value": "50"
+         },
+         {
+          "label": "APP",
+          "value": "50"
+         },
+         {
+          "label": "POW",
+          "value": "60"
+         },
+         {
+          "label": "SIZ",
+          "value": "55"
+         },
+         {
+          "label": "INT",
+          "value": "70"
+         },
+         {
+          "label": "EDU",
+          "value": "55"
+         },
+         {
+          "label": "LUK",
+          "value": "67"
+         },
+         {
+          "label": "DB",
+          "value": "0"
+         }
+        ],
+        "color": "",
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=30 聆聽\ncc<=50 圖書館使用\ncc<=10 信用評級\ncc<=25 魅力\ncc<=35 話術\ncc<=25 攝影\ncc<=40 喬裝\ncc<=40 巧手\ncc<=25 空手\n1D3+{DB} 空手傷害\ncc<=40 電腦使用\ncc<=56 \ncc<=47 \ncc<=50 英語\ncc<=55 國語\ncc<=2 克蘇魯神話"
+       }
+      }
      },
      {
       "id": "modern-2",
@@ -3158,7 +3225,7 @@ window.TRPG = {
          }
         ],
         "color": "",
-        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=40 偵查\ncc<=35 聆聽\ncc<=50 圖書館使用\ncc<=40 信用評級\ncc<=50 話術\ncc<=16 說服\ncc<=50 急救\ncc<=25 空手\n1D3+{DB} 空手傷害\ncc<=35 會計\ncc<=50 鑑定\ncc<=20 考古學\ncc<=30 歷史\ncc<=25 法律\ncc<=30 神祕學\ncc<=20 心理學\ncc<=36 自定義\ncc<=60 自定義\ncc<=11 克蘇魯神話"
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=40 偵查\ncc<=35 聆聽\ncc<=50 圖書館使用\ncc<=40 信用評級\ncc<=50 話術\ncc<=16 說服\ncc<=50 急救\ncc<=25 空手\n1D3+{DB} 空手傷害\ncc<=35 會計\ncc<=50 鑑定\ncc<=20 考古學\ncc<=30 歷史\ncc<=25 法律\ncc<=30 神祕學\ncc<=20 心理學\ncc<=36 英語\ncc<=60 日語\ncc<=11 克蘇魯神話"
        }
       }
      },
@@ -3183,7 +3250,74 @@ window.TRPG = {
       ],
       "photo": "photos/modern-3-mxbzn8gu.webp",
       "intro": "北海道出身、北海道長大。家裡是神社的所有人，雖然也喜歡神社的工作，但更喜歡藥學相關，所以大學就讀藥學系。\n\n因為從小就在神社幫忙，所以會吹奏笛子和彈奏二胡。無聊時會自己創作曲目，上傳到YT上，粉絲不多也不太在意。\n\n有個從小一起長大的青梅竹馬，在15歲時被對方告白，直到自己16歲生日時才答應對方，目前穩定交往中。",
-      "ccf": ""
+      "ccf": {
+       "kind": "character",
+       "data": {
+        "name": "水卜 祐香里",
+        "initiative": 8,
+        "status": [
+         {
+          "label": "HP",
+          "value": 11,
+          "max": 11
+         },
+         {
+          "label": "MP",
+          "value": 13,
+          "max": 13
+         },
+         {
+          "label": "SAN",
+          "value": 65,
+          "max": 65
+         }
+        ],
+        "params": [
+         {
+          "label": "STR",
+          "value": "55"
+         },
+         {
+          "label": "CON",
+          "value": "55"
+         },
+         {
+          "label": "DEX",
+          "value": "50"
+         },
+         {
+          "label": "APP",
+          "value": "60"
+         },
+         {
+          "label": "POW",
+          "value": "65"
+         },
+         {
+          "label": "SIZ",
+          "value": "55"
+         },
+         {
+          "label": "INT",
+          "value": "60"
+         },
+         {
+          "label": "EDU",
+          "value": "55"
+         },
+         {
+          "label": "LUK",
+          "value": "60"
+         },
+         {
+          "label": "DB",
+          "value": "0"
+         }
+        ],
+        "color": "",
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=40 偵查\ncc<=55 圖書館使用\ncc<=7 信用評級\ncc<=40 話術\ncc<=45 急救\ncc<=46 醫學\ncc<=45 音樂\ncc<=25 空手\n1D3+{DB} 空手傷害\ncc<=25 電腦使用\ncc<=35 神祕學\ncc<=46 \ncc<=33 心理學\ncc<=31 英語\ncc<=55 日語\ncc<=1 克蘇魯神話"
+       }
+      }
      },
      {
       "id": "modern-4",
@@ -3206,7 +3340,74 @@ window.TRPG = {
       ],
       "photo": "photos/modern-4-mxbzidl4.webp",
       "intro": "熊本縣出生，一直不懂熊本熊可愛的點，越看越覺得討厭。在高中終於下定決心，決定離開熊本縣，去東京念書工作。\n\n小學時爸爸送了《小婦人》當禮物，這本書成為陽依菜愛上書的開端。上了國中開始創作故事，放在網路上供人欣賞，雖然讀者不多，但非常享受撰寫的過程。因為長時間窩在自己的世界，加上一板一眼的個性，導致學生時期沒什麼朋友。唯一可以接受自己這樣的，只有國中認識的莉央。\n\n上了大學後再也不能滿足在撰寫故事，就讀文學系希望可以增進文筆，希望自己的故事可以被更多人看見。此時認識了同班的稚琢叔光，兩個人擁有同樣的目標和理想，很快地就成為好朋友及好戰友。兩個人互相扶持、檢討作品，再一起為了失敗乾杯。不知不覺兩個人的關係越來越近，在大二時進一步交往，成為伴侶。\n\n兩個人順利交往後都很順利，直到畢業前夕叔光離奇消失，連畢業典禮當天都沒有出席。不管是租屋處、電話、社交平台，都聯繫不到叔光。陽依菜就這樣莫名其妙被分手。分手後的陽依菜面試上一間出版社，雖然沒有成為作家，但成為了編輯。即使如此，陽依菜也沒有放棄寫作，下班後窩在自己的書房裡，持續撰寫屬於自己的故事。陽依菜夢想著，總有一天這些故事會被他人給看見。",
-      "ccf": ""
+      "ccf": {
+       "kind": "character",
+       "data": {
+        "name": "矢島 陽依菜",
+        "initiative": 8,
+        "status": [
+         {
+          "label": "HP",
+          "value": 13,
+          "max": 13
+         },
+         {
+          "label": "MP",
+          "value": 11,
+          "max": 11
+         },
+         {
+          "label": "SAN",
+          "value": 55,
+          "max": 55
+         }
+        ],
+        "params": [
+         {
+          "label": "STR",
+          "value": "70"
+         },
+         {
+          "label": "CON",
+          "value": "65"
+         },
+         {
+          "label": "DEX",
+          "value": "75"
+         },
+         {
+          "label": "APP",
+          "value": "70"
+         },
+         {
+          "label": "POW",
+          "value": "55"
+         },
+         {
+          "label": "SIZ",
+          "value": "70"
+         },
+         {
+          "label": "INT",
+          "value": "75"
+         },
+         {
+          "label": "EDU",
+          "value": "74"
+         },
+         {
+          "label": "LUK",
+          "value": "65"
+         },
+         {
+          "label": "DB",
+          "value": "1D4"
+         }
+        ],
+        "color": "",
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=55 偵查\ncc<=30 聆聽\ncc<=65 圖書館使用\ncc<=20 信用評級\ncc<=41 話術\ncc<=35 說服\ncc<=40 急救\ncc<=40 創作\ncc<=15 攝影\ncc<=50 迴避\ncc<=25 跳躍\ncc<=40 空手\n1D3+{DB} 空手傷害\ncc<=35 會計\ncc<=26 人類學\ncc<=45 歷史\ncc<=45 心理學\ncc<=41 英語\ncc<=23 中文\ncc<=74 日語"
+       }
+      }
      },
      {
       "id": "modern-5",
@@ -3229,7 +3430,74 @@ window.TRPG = {
       ],
       "photo": "photos/modern-5.webp",
       "intro": "生長在一個很糟糕的家庭。從小因為長的很好看，成為父親猥瑣的對象，母親明知父親會對自己動手動腳，卻沒有阻止過。在耕司小學三年級時，母親發現父親在外頭養小三，在出軌加上更喜歡耕司的情況下，母親寫了滿滿一張的遺書後上吊自殺。那是一個很冷很冷的日子，天空飄下一絲絲的雪花。\n\n看見母親自殺的畫面，與其說難過，不如說是興奮。看見母親留下的遺書，耕司深深愛上文字裡的濃厚情感。為了可以再次看見這樣的字句，耕司利用了父親。小學四年級逼死父親後，發現這樣的遺書不如母親的美好，才知道人類要陷入更深更深的絕望之中，寫出的遺書才是最美好的。\n\n父母雙亡後，耕司被送去安養院。由於這裡的老師和同學都對耕司非常的好，所以當乖寶寶好幾年，但這段期間也沒有閒下來。耕司用功讀書，提升自己的知識量，知道自己臉蛋的優勢，也學習了不少魅惑的技巧。上了國中三年級，越發成熟及好看的耕司，成為新任安養院院長的目標。發現院長的私心，耕司盡其所能的討好，為了讓他陷入更大的絕望。在高中三年級哄騙威脅院長，讓他寫下遺書後，用很殘忍的方式殺掉他。當院長很親近的人看到遺書時的反應，耕司發現原來人類露出痛苦、難過、後悔的情緒可以這麼的美麗，更加愛上名為「遺書」的物品。\n\n高中畢業後考上還不錯的醫學大學，就學期間領了不少獎學金，是個成績很好的人。大學畢業後，很順利的找到醫院的工作，一邊工作一邊念碩博士。除了念書之外，耕司還透過一些方法接案，殺害目標前必定會要對方寫下遺書，如果遺書的內容不夠滿意，會撕掉要對方重寫，直到他滿意為止。殺害目標後，必定會把遺書交給對方最親密的人，十分陶醉對方看見遺書的模樣。",
-      "ccf": ""
+      "ccf": {
+       "kind": "character",
+       "data": {
+        "name": "笹倉 耕司",
+        "initiative": 8,
+        "status": [
+         {
+          "label": "HP",
+          "value": 11,
+          "max": 11
+         },
+         {
+          "label": "MP",
+          "value": 12,
+          "max": 12
+         },
+         {
+          "label": "SAN",
+          "value": 57,
+          "max": 60
+         }
+        ],
+        "params": [
+         {
+          "label": "STR",
+          "value": "45"
+         },
+         {
+          "label": "CON",
+          "value": "50"
+         },
+         {
+          "label": "DEX",
+          "value": "70"
+         },
+         {
+          "label": "APP",
+          "value": "65"
+         },
+         {
+          "label": "POW",
+          "value": "60"
+         },
+         {
+          "label": "SIZ",
+          "value": "60"
+         },
+         {
+          "label": "INT",
+          "value": "70"
+         },
+         {
+          "label": "EDU",
+          "value": "90"
+         },
+         {
+          "label": "LUK",
+          "value": "65"
+         },
+         {
+          "label": "DB",
+          "value": "0"
+         }
+        ],
+        "color": "",
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<= 偵查\ncc<= 聆聽\ncc<= 圖書館使用\ncc<= 追蹤\ncc<=25 信用評級\ncc<=40 魅力\ncc<=40 話術\ncc<=40 威嚇\ncc<=50 急救\ncc<=71 醫學\ncc<=50 喬裝\ncc<=45 迴避\ncc<=54 隱密行動\ncc<=25 空手\n1D3+{DB} 空手傷害\ncc<=25 電腦使用\ncc<=20 法律\ncc<=31 精神分析\ncc<=20 心理學\ncc<=26 英語\ncc<=90 日語\ncc<=2 克蘇魯神話"
+       }
+      }
      },
      {
       "id": "modern-6",
@@ -3252,7 +3520,74 @@ window.TRPG = {
       ],
       "photo": "photos/modern-6.webp",
       "intro": "MI精品公司的千金，還有一個小他五歲弟弟，和科修是青梅竹馬。兩人第一次見面芙蕾雅五歲、科修八歲，對科修一見鍾情，理由很簡單，因為臉很好看。一開始沒有把喜歡表露出來，會裝做對科修不在意的模樣，為了不讓其他人知道自己的感情，小時候會拒絕科修的邀約，使的科修以為芙蕾雅不喜歡自己。直到科修上了高中，交了第一名女朋友後受到衝擊，發現自己再隱瞞下去，科修就會成為別人的人了！等科修和女朋友分手後，決定改變態度，熱情的追求他。但也許是因為以前的態度，讓科修以為芙蕾雅討厭自己到要用這種方式折磨自己。\n\n興趣是攝影，但只拍人，不如說是只拍科修，電腦裡有個專門放科修照片的資料夾。為了拍出科修的顏，還特地找了專業的攝影師來教自己拍照，砸了不少錢在攝影的設備上。\n\n知道科修開始登山後，死纏爛打的跟著，因為這樣MI精品開發了不少登山的產品。雖然是因為科修，但開始登山後便喜歡上這項運動，也了解到這是個非常危險的運動。為了不讓自己和科修遇上危險，去學習了簡單的醫療知識，也認真鍛鍊自己的體能。每次登山前必定會做好萬全的準備，超出自己能力的，會適時地放棄。芙蕾雅認為，唯有謹慎的登山，才是真正的登山人，不能夠理解為了登山而把性命放在第二順位的人。",
-      "ccf": ""
+      "ccf": {
+       "kind": "character",
+       "data": {
+        "name": "芙蕾雅．米勒",
+        "initiative": 9,
+        "status": [
+         {
+          "label": "HP",
+          "value": 13,
+          "max": 13
+         },
+         {
+          "label": "MP",
+          "value": 13,
+          "max": 13
+         },
+         {
+          "label": "SAN",
+          "value": 65,
+          "max": 65
+         }
+        ],
+        "params": [
+         {
+          "label": "STR",
+          "value": "60"
+         },
+         {
+          "label": "CON",
+          "value": "75"
+         },
+         {
+          "label": "DEX",
+          "value": "65"
+         },
+         {
+          "label": "APP",
+          "value": "70"
+         },
+         {
+          "label": "POW",
+          "value": "65"
+         },
+         {
+          "label": "SIZ",
+          "value": "55"
+         },
+         {
+          "label": "INT",
+          "value": "70"
+         },
+         {
+          "label": "EDU",
+          "value": "70"
+         },
+         {
+          "label": "LUK",
+          "value": "55"
+         },
+         {
+          "label": "DB",
+          "value": "0"
+         }
+        ],
+        "color": "",
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<= 偵查\ncc<= 聆聽\ncc<= 追蹤\ncc<=50 信用評級\ncc<=60 急救\ncc<=41 醫學\ncc<=50 攝影\ncc<=52 迴避\ncc<=70 攀爬\ncc<=76 跳躍\ncc<=25 空手\n1D3+{DB} 空手傷害\ncc<=70 導航\ncc<=50 求生\ncc<=70 英語"
+       }
+      }
      },
      {
       "id": "modern-7",
@@ -3336,7 +3671,7 @@ window.TRPG = {
          }
         ],
         "color": "#895184",
-        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=83 偵查\ncc<=70 聆聽\ncc<=40 圖書館使用\ncc<=50 追蹤\ncc<=15 信用評級\ncc<=35 話術\ncc<=15 說服\ncc<=50 急救\ncc<=51 醫學\ncc<=50 藝術與工藝(音樂)\ncc<=65 迴避\ncc<=30 攀爬\ncc<=50 隱密行動\ncc<=40 戰鬥(鬥毆)\ncc<=99 火器(來福槍)\ncc<=90 火器(機關槍)\ncc<=68 火器(手槍)\ncc<=32 心理學\ncc<=36 他國語言(英文)\ncc<=3 克蘇魯神話"
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=83 偵查\ncc<=70 聆聽\ncc<=40 圖書館使用\ncc<=50 追蹤\ncc<=15 信用評級\ncc<=35 話術\ncc<=15 說服\ncc<=50 急救\ncc<=51 醫學\ncc<=50 藝術與工藝(音樂)\ncc<=65 迴避\ncc<=30 攀爬\ncc<=50 隱密行動\ncc<=40 戰鬥(鬥毆)\ncc<=99 火器(來福槍)\ncc<=90 火器(機關槍)\ncc<=68 火器(手槍)\ncc<=32 心理學\ncc<=36 他國語言(英語)\ncc<=70 日語\ncc<=3 克蘇魯神話"
        }
       }
      },
@@ -3426,7 +3761,7 @@ window.TRPG = {
          }
         ],
         "color": "#e6b422",
-        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=60 偵查\ncc<=60 聆聽\ncc<=55 圖書館使用\ncc<=30 追蹤\ncc<=19 信用評級\ncc<=65 魅力\ncc<=50 話術\ncc<=70 急救\ncc<=51 醫學\ncc<=20 美術\ncc<=20 園藝\ncc<=55 迴避\ncc<=30 隱密行動\ncc<=40 游泳\ncc<=25 空手\n1D3+{DB} 空手傷害\ncc<= \ncc<= \ncc<= \ncc<=21 化學\ncc<=21 生物學\ncc<=36 精神分析\ncc<=40 心理學\ncc<=90 自定義\ncc<=2 克蘇魯神話"
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=60 偵查\ncc<=60 聆聽\ncc<=55 圖書館使用\ncc<=30 追蹤\ncc<=19 信用評級\ncc<=65 魅力\ncc<=50 話術\ncc<=70 急救\ncc<=51 醫學\ncc<=20 美術\ncc<=20 園藝\ncc<=55 迴避\ncc<=30 隱密行動\ncc<=40 游泳\ncc<=25 空手\n1D3+{DB} 空手傷害\ncc<= \ncc<= \ncc<= \ncc<=21 化學\ncc<=21 生物學\ncc<=36 精神分析\ncc<=40 心理學\ncc<=90 英語\ncc<=2 克蘇魯神話"
        }
       }
      },
@@ -3645,7 +3980,74 @@ window.TRPG = {
       ],
       "photo": "",
       "intro": "愛德拉是被丟棄在劇團門口前的嬰兒，在大家推託之下，最後交由唐娜照顧。唐娜並不是多有人氣的演員，但在年幼的愛德拉眼中，唐娜是舞台上最厲害的人，因此對演戲產生興趣，也發現愛德拉的演戲天分。\n\n唐娜為了生活及照顧愛德拉，所以私下與客人、劇團的高層發生關係。她也為了愛德拉未來獨自一個人也能生活下去，教導她不少勾引男人的技巧。\n\n愛德拉16歲時，唐娜因為流感的關係過世。為了不讓唐娜擔心，愛德拉努力的在劇團裡培養人氣，也私下勾引不少的男性來劇團裡看他演戲。",
-      "ccf": ""
+      "ccf": {
+       "kind": "character",
+       "data": {
+        "name": "愛德拉",
+        "initiative": 8,
+        "status": [
+         {
+          "label": "HP",
+          "value": 12,
+          "max": 12
+         },
+         {
+          "label": "MP",
+          "value": 9,
+          "max": 9
+         },
+         {
+          "label": "SAN",
+          "value": 45,
+          "max": 45
+         }
+        ],
+        "params": [
+         {
+          "label": "STR",
+          "value": "60"
+         },
+         {
+          "label": "CON",
+          "value": "55"
+         },
+         {
+          "label": "DEX",
+          "value": "70"
+         },
+         {
+          "label": "APP",
+          "value": "80"
+         },
+         {
+          "label": "POW",
+          "value": "45"
+         },
+         {
+          "label": "SIZ",
+          "value": "65"
+         },
+         {
+          "label": "INT",
+          "value": "55"
+         },
+         {
+          "label": "EDU",
+          "value": "33"
+         },
+         {
+          "label": "LUK",
+          "value": "50"
+         },
+         {
+          "label": "DB",
+          "value": "1D4"
+         }
+        ],
+        "color": "",
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=25 聆聽\ncc<=30 圖書館使用\ncc<=35 信用評級\ncc<=50 魅力\ncc<=30 話術\ncc<=30 威嚇\ncc<=35 說服\ncc<=50 急救\ncc<=60 演技\ncc<=45 喬裝\ncc<=30 巧手\ncc<=40 攀爬\ncc<=25 空手\n1D3+{DB} 空手傷害\ncc<=25 歷史\ncc<=21 心理學\ncc<=33 英語"
+       }
+      }
      }
     ]
    },
@@ -3674,7 +4076,74 @@ window.TRPG = {
       ],
       "photo": "",
       "intro": "大家閨秀，爸爸是很有名的飾品匠人，媽媽則是商人世家，結婚後負責銷售丈夫製作的飾品，並負責家裡的生計。因為是獨生女，為了有人可以繼承家業，家裡收養了手藝好的徒弟為養子，年紀比美櫻還小。美櫻和養弟的感情不深，不會主動和他說話，但也不會去找他麻煩，對美櫻來說他就是個不熟悉的人。有個未婚夫，為了家裡的生意才有了婚姻關係，雖然兩個人之間沒有愛情，但未婚夫對美櫻很好，是個善良又體貼的紳士。\n\n因為出生的關係，又加上父親非常疼愛美櫻，導致她講話很自傲，會說出傷人的話，事後會有點後悔，但也不會道歉（不擅長這麼做）。和同性相比，對異性更加毒舌，尤其是自己的表哥－德懷特。主要是不能夠理解表哥同時和複數女性交往的行為，雖然不崇尚自由戀愛，但也不能接受花心。\n\n目前還在就讀女子學校，在學校成績中上，不是特別優秀，但也不是會讓老師煩惱的學生。為了拓展家裡的生意，有一套對外、彬彬有禮的模樣，不過在比較熟悉的朋友面前會露出真面目。為了結婚後可以當個好妻子，會在假日的時候去表哥經營的偵探事務所進行新娘特訓，幫忙打掃環境等工作。還偷偷詢問家裡傭人打掃的技巧，嚇壞大家了。",
-      "ccf": ""
+      "ccf": {
+       "kind": "character",
+       "data": {
+        "name": "瀬川 美櫻",
+        "initiative": 9,
+        "status": [
+         {
+          "label": "HP",
+          "value": 9,
+          "max": 9
+         },
+         {
+          "label": "MP",
+          "value": 11,
+          "max": 11
+         },
+         {
+          "label": "SAN",
+          "value": 60,
+          "max": 55
+         }
+        ],
+        "params": [
+         {
+          "label": "STR",
+          "value": "75"
+         },
+         {
+          "label": "CON",
+          "value": "40"
+         },
+         {
+          "label": "DEX",
+          "value": "75"
+         },
+         {
+          "label": "APP",
+          "value": "60"
+         },
+         {
+          "label": "POW",
+          "value": "55"
+         },
+         {
+          "label": "SIZ",
+          "value": "55"
+         },
+         {
+          "label": "INT",
+          "value": "65"
+         },
+         {
+          "label": "EDU",
+          "value": "55"
+         },
+         {
+          "label": "LUK",
+          "value": "65"
+         },
+         {
+          "label": "DB",
+          "value": "1D4"
+         }
+        ],
+        "color": "",
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=45 偵查\ncc<=40 聆聽\ncc<=50 圖書館使用\ncc<=10 信用評級\ncc<=25 魅力\ncc<=35 話術\ncc<=40 說服\ncc<=50 急救\ncc<=25 巧手\ncc<=25 空手\n1D3+{DB} 空手傷害\ncc<=35 會計\ncc<=31 人類學\ncc<=30 歷史\ncc<=20 法律\ncc<=16 \ncc<=55 日語"
+       }
+      }
      },
      {
       "id": "taisho-2",
