@@ -3949,7 +3949,7 @@ window.TRPG = {
         "secret": false,
         "invisible": false,
         "hideStatus": false,
-        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=75 偵查\ncc<=50 聆聽\ncc<=40 圖書館使用\ncc<=35 話術\ncc<=70 急救\ncc<=76 醫學\ncc<=25 空手\n1D3+{DB} 傷害\ncc<=25 會計\ncc<=25 法律\ncc<=71 生物學\ncc<=71 藥學\ncc<=15 心理學\ncc<=41 英文\ncc<=80 日語"
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=75 偵查\ncc<=50 聆聽\ncc<=40 圖書館使用\ncc<=35 話術\ncc<=70 急救\ncc<=76 醫學\ncc<=25 空手\n1D3+{DB} 傷害\ncc<=25 會計\ncc<=25 法律\ncc<=71 生物學\ncc<=71 藥學\ncc<=15 心理學\ncc<=41 英語\ncc<=80 日語"
        }
       }
      }
@@ -4410,7 +4410,7 @@ window.TRPG = {
          }
         ],
         "color": "#9ba88d",
-        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=65 偵查\ncc<=60 聆聽\ncc<=70 急救\ncc<=31 醫學\ncc<=30 廚藝\ncc<=77 迴避\ncc<=70 隱密行動\ncc<=85 空手\n1D3+{DB} 空手傷害\ncc<=85 弓箭\n1D6+{DB}/2 弓箭傷害\ncc<=85 小型刀具\n1D4+{DB} 小型刀具傷害\ncc<=50 導航\ncc<=41 生物學\ncc<=41 精神分析\ncc<=75 自定義\ncc<=10 克蘇魯神話"
+        "commands": "cc<={SAN} SAN\ncc<={LUK} LUK\ncc<={STR} STR\ncc<={CON} CON\ncc<={POW} POW\ncc<={DEX} DEX\ncc<={APP} APP\ncc<={INT} INT\ncc<={EDU} EDU\ncc<=65 偵查\ncc<=60 聆聽\ncc<=70 急救\ncc<=31 醫學\ncc<=30 廚藝\ncc<=77 迴避\ncc<=70 隱密行動\ncc<=85 空手\n1D3+{DB} 空手傷害\ncc<=85 弓箭\n1D6+{DB}/2 弓箭傷害\ncc<=85 小型刀具\n1D4+{DB} 小型刀具傷害\ncc<=50 導航\ncc<=41 生物學\ncc<=41 精神分析\ncc<=75 母語\ncc<=10 克蘇魯神話"
        }
       }
      }
