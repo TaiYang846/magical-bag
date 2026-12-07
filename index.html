@@ -178,6 +178,34 @@ dialog::backdrop{background:rgba(10,14,35,.55)}
 .totop.show{opacity:1;pointer-events:auto;transform:none}.totop:hover{background:var(--sun);border-color:var(--acc)}
 .totop svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .lnk{font:inherit;font-size:13px;color:var(--mute);background:none;border:0;cursor:pointer;opacity:.6}.lnk:hover{opacity:1;text-decoration:underline}
+@media (min-width:801px){
+ #dlg.wide{max-width:min(960px,94vw)}
+ #dlg.wide .bk{display:grid;grid-template-columns:320px 1fr;column-gap:30px;align-content:start;padding:18px 28px 28px}
+ #dlg.wide .cvbox{margin:0;grid-column:1;grid-row:1}
+ #dlg.wide .in{display:contents}
+ #dlg.wide .hd{grid-column:1;grid-row:2;padding-top:14px}
+ #dlg.wide .bd{grid-column:2;grid-row:1/3}
+ #dlg.wide .bd .intro{margin-top:0}
+}
+/* 翻開的書 */
+#dlg.bookd{max-width:none;width:min(1000px,94vw);height:min(84vh,700px);max-height:none;padding:0;background:transparent;box-shadow:none;overflow:visible}
+.book{position:relative;display:grid;grid-template-columns:auto 1fr;height:100%;border-radius:14px;background:var(--paper);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4),0 0 0 1px var(--line),7px 7px 0 -1px var(--paper),7px 7px 0 0 var(--line),14px 14px 0 -1px var(--paper),14px 14px 0 0 var(--line)}
+.pgL{position:relative;height:100%;aspect-ratio:2/3;background:var(--bg);overflow:hidden}.pgL img{width:100%;height:100%;object-fit:cover;display:block}
+.pgL::after{content:"";position:absolute;inset:0 0 0 auto;width:30px;background:linear-gradient(to right,transparent,rgba(0,0,0,.22))}
+.pgL .cvph{height:100%}.pgL .cvph span{writing-mode:vertical-rl;font:700 30px/1.5 var(--serif);letter-spacing:.2em;color:#fff;max-height:90%;overflow:hidden}
+.pgR{position:relative;display:flex;flex-direction:column;min-width:0;min-height:0;padding:32px 36px 24px 44px;background:linear-gradient(to right,rgba(0,0,0,.12),transparent 30px),var(--paper)}
+.pgR .hd{padding-right:30px}.pgR .hd h3{font-size:24px;line-height:1.35}.pgR .al{margin:0;color:var(--mute);font-size:14px}
+.pgR .scr{flex:1;min-height:0;overflow:auto;margin:14px -12px 0 0;padding:14px 12px 4px 0;border-top:1px solid var(--line)}
+.pgR .note{color:var(--mute);font-size:14px;margin:12px 0 0}
+.acts2{display:flex;gap:10px;flex-wrap:wrap;padding-top:14px}.acts2 .btn{margin:0}.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}.btn.alt:hover{background:var(--sun);border-color:var(--acc)}
+.bx{position:absolute;top:12px;right:14px;z-index:2;border:0;background:var(--bg);color:var(--ink);border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer}
+@media (max-width:760px){#dlg.bookd{height:auto;max-height:92vh;overflow:auto;border-radius:14px}.book{grid-template-columns:1fr;height:auto;box-shadow:none}.pgL{height:auto;width:100%;aspect-ratio:16/10}.pgL::after{display:none}.pgR{position:static;padding:20px 22px;background:var(--paper)}.bx{background:rgba(0,0,0,.4);color:#fff}.pgR .scr{overflow:visible;margin-right:0;padding-right:0}}
+.md{font-size:15px;line-height:1.85;letter-spacing:.03em}.md>:first-child{margin-top:0}.md p{margin:.6em 0}
+.md h3,.md h4,.md h5,.md h6{font-family:var(--serif);margin:1.1em 0 .4em;line-height:1.4}.md h3{font-size:20px}.md h4{font-size:17px}.md h5,.md h6{font-size:15px}
+.md ul,.md ol{padding-left:1.5em;margin:.6em 0}.md li{margin:.15em 0}
+.md blockquote{margin:.8em 0;padding:.3em 14px;border-left:3px solid var(--acc);background:color-mix(in srgb,var(--sun) 22%,transparent);color:var(--ink);border-radius:0 8px 8px 0}
+.md code{font-family:Consolas,"Courier New",monospace;font-size:.92em;background:var(--bg);padding:1px 6px;border-radius:5px}.md pre{background:var(--bg);padding:12px 14px;border-radius:10px;overflow:auto}.md pre code{background:none;padding:0}
+.md hr{border:0;border-top:1px solid var(--line);margin:1em 0}.md a{color:var(--sun-d)}
 footer{margin-top:72px;padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:13px;text-align:center}
 @media (prefers-reduced-motion:reduce){.tg::after{transition:none}.totop{transition:none}.sun::before{animation:none}.spine{transition:none}html{scroll-behavior:auto}}
 </style>
@@ -215,6 +243,19 @@ const D=window.TRPG,P=D.profile,$=s=>document.querySelector(s);
 const splitName=n=>{n=String(n||"").trim();const nl=n.search(/\n/);if(nl>=0)return{name:n.slice(0,nl).trim(),alias:n.slice(nl+1).replace(/\s+/g," ").trim()};
  const t=n.split(/\s+/),a=/^[\x20-\x7e]+$/;if(!a.test(t[0]))return{name:t[0],alias:t.slice(1).join(" ")};let i=0;while(i<t.length&&a.test(t[i]))i++;return{name:t.slice(0,i).join(" "),alias:t.slice(i).join(" ")}};
 D.modules.forEach(m=>{if(m.alias===undefined)Object.assign(m,splitName(m.name))});
+const MD=t=>{const E=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),
+ inl=s=>E(s).split(/(`[^`]+`)/).map(p=>p[0]==="`"&&p.length>2?`<code>${p.slice(1,-1)}</code>`:p.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/__(.+?)__/g,"<u>$1</u>").replace(/~~(.+?)~~/g,"<s>$1</s>").replace(/(^|[^*])\*(?!\s)(.+?)\*(?!\*)/g,"$1<i>$2</i>").replace(/(^|[^_\w])_(?!\s)(.+?)_(?![_\w])/g,"$1<i>$2</i>").replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')).join(""),
+ L=String(t||"").replace(/\r/g,"").split("\n"),o=[],UL=/^\s*[-*+]\s+/,OL=/^\s*\d+[.)]\s+/;let i=0,m;
+ while(i<L.length){const l=L[i];
+  if(/^```/.test(l)){const b=[];i++;while(i<L.length&&!/^```/.test(L[i]))b.push(L[i++]);i++;o.push(`<pre><code>${E(b.join("\n"))}</code></pre>`);continue}
+  if(m=/^(#{1,4})\s+(.*)$/.exec(l)){const n=m[1].length+2;o.push(`<h${n}>${inl(m[2])}</h${n}>`);i++;continue}
+  if(UL.test(l)){const b=[];while(i<L.length&&UL.test(L[i]))b.push(`<li>${inl(L[i++].replace(UL,""))}</li>`);o.push(`<ul>${b.join("")}</ul>`);continue}
+  if(OL.test(l)){const b=[];while(i<L.length&&OL.test(L[i]))b.push(`<li>${inl(L[i++].replace(OL,""))}</li>`);o.push(`<ol>${b.join("")}</ol>`);continue}
+  if(/^>/.test(l)){const b=[];while(i<L.length&&/^>/.test(L[i]))b.push(inl(L[i++].replace(/^>\s?/,"")));o.push(`<blockquote>${b.join("<br>")}</blockquote>`);continue}
+  if(/^\s*(-{3,}|\*{3,})\s*$/.test(l)){o.push("<hr>");i++;continue}
+  if(!l.trim()){i++;continue}
+  const b=[];while(i<L.length&&L[i].trim()&&!/^(```|#{1,4}\s|>)/.test(L[i])&&!UL.test(L[i])&&!OL.test(L[i]))b.push(inl(L[i++]));o.push(`<p>${b.join("<br>")}</p>`)}
+ return o.join("")};window.MD=MD;
 const IMG=p=>(window.PENDING&&window.PENDING[p])||p;
 [["icon",D.profile.favicon],["apple-touch-icon",D.profile.touchIcon]].forEach(([r,u])=>{const l=document.querySelector(`link[rel="${r}"]`);if(l&&u)l.href=IMG(u)});
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -309,13 +350,13 @@ $("#shelfBar").addEventListener("change",e=>{if(e.target.id==="spl"){fm.pl=e.tar
 const shQ=e=>{if(e.target.id==="sq"){fm.q=e.target.value;KS=1;drawShelf();KS=0}};
 $("#shelfBar").addEventListener("input",e=>{if(!e.isComposing)shQ(e)});$("#shelfBar").addEventListener("compositionend",shQ);
 function openMod(i){
- const m=D.modules[i],main=m.name,alias=m.alias?[m.alias]:[];
- const col=tcol(typ(m));
- $("#dlg").innerHTML=`<div class="bk"><div class="cvbox">${m.cover?`<img src="${esc(IMG(m.cover))}" alt="${esc(main)} 封面" style="object-position:${esc(m.coverPos||"50% 50%")}">`:`<div class="cvph" style="background:${col}">封面</div>`}<button class="x" aria-label="關閉" onclick="dlg.close()">×</button></div>
- <div class="in"><h3>${esc(main)}</h3>${alias.length?`<p class="al">${esc(alias.join(" "))}</p>`:""}<p class="al">${esc(m.author)}</p>
- <div class="row" style="margin-top:10px">${[m.players,m.era,...m.type].filter(Boolean).map(x=>chip(x)).join("")}${m.secret?chip("秘密 HO"):""}${m.mode?chip(m.mode):""}${m.translated?chip("有中文翻譯"):""}</div>
- ${m.intro?`<p class="intro">${esc(m.intro)}</p>`:""}${m.note?`<p class="note">「${esc(m.note)}」</p>`:""}${m.url?`<a class="btn" href="${esc(m.url)}" target="_blank" rel="noopener">前往商品頁</a>`:""}</div></div>`;
- $("#dlg").showModal()}
+ const m=D.modules[i],main=m.name,col=tcol(typ(m));
+ $("#dlg").innerHTML=`<div class="book"><div class="pgL">${m.cover?`<img src="${esc(IMG(m.cover))}" alt="${esc(main)} 封面" style="object-position:${esc(m.coverPos||"50% 50%")}">`:`<div class="cvph" style="background:${col}"><span>${esc(main)}</span></div>`}</div>
+ <div class="pgR"><button class="bx" aria-label="關閉" onclick="dlg.close()">×</button><div class="hd"><h3>${esc(main)}</h3>${m.alias?`<p class="al">${esc(m.alias)}</p>`:""}<p class="al">${esc(m.author)}</p>
+ <div class="row" style="margin-top:10px">${[m.players,m.era,...m.type].filter(Boolean).map(x=>chip(x)).join("")}${m.secret?chip("秘密 HO"):""}${m.mode?chip(m.mode):""}${m.translated?chip("有中文翻譯"):""}</div></div>
+ <div class="scr">${m.intro?`<div class="intro md">${MD(m.intro)}</div>`:""}${m.note?`<p class="note">「${esc(m.note)}」</p>`:""}</div>
+ ${m.url||m.hoUrl?`<div class="acts2">${m.url?`<a class="btn" href="${esc(m.url)}" target="_blank" rel="noopener">前往商品頁</a>`:""}${m.hoUrl?`<a class="btn alt" href="${esc(m.hoUrl)}" target="_blank" rel="noopener">HO診斷</a>`:""}</div>`:""}</div></div>`;
+ $("#dlg").className="bookd";$("#dlg").showModal()}
 $("#books").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)openMod(b.dataset.i)});
 $("#dlg").addEventListener("click",e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
 drawShelf();
@@ -373,7 +414,7 @@ function drawPC(id){const c=allPC.find(x=>x.id===id),el=$("#pcDetail");if(!c){el
  <div class="box" style="margin-top:0"><h3>基礎屬性</h3>${x?`<div class="stt">${x.status.map(s=>`<div><small>${esc(s.label)}</small><b>${esc(s.value)}${s.max!=null?" / "+esc(s.max):""}</b></div>`).join("")}</div><div class="att" style="grid-template-columns:repeat(${att.length},minmax(62px,1fr))">${att.map(s=>`<div><small>${esc(s.label)}</small><b>${esc(s.value)}</b></div>`).join("")}</div>`:none}</div></div></div>
  <div class="mid"><div class="box"><h3>技能</h3>${x&&x.skills.length?`<div class="sk" style="--c:${esc(c.color||"#9aa3c7")}">${x.skills.map(s=>`<div class="sk1"><span>${esc(s.n)}</span><b>${s.v}</b><i style="width:${Math.min(100,s.v)}%"></i></div>`).join("")}</div>`:none}</div>
  <div class="box rd2" style="--c:${esc(c.color||"#9aa3c7")}"><h3>雷達圖</h3>${x?radar(att):none}</div></div>
- <div class="box"><h3>介紹</h3>${c.intro?`<p style="white-space:pre-line;margin:0">${esc(c.intro)}</p>`:'<p class="sub" style="margin:0">還沒有介紹。</p>'}</div>
+ <div class="box"><h3>介紹</h3>${c.intro?`<div class="md">${MD(c.intro)}</div>`:'<p class="sub" style="margin:0">還沒有介紹。</p>'}</div>
  <div class="box"><h3>經歷</h3>${c.history.length?`<ul class="hist">${c.history.map(h=>`<li><span class="mk" title="${esc(PCS.legend[h.mark]||"")}">${esc(h.mark)}</span><span>${esc(h.title)}</span>${h.note?`<em>${esc(h.note)}</em>`:""}</li>`).join("")}</ul>`:'<p class="sub" style="margin:0">還沒有經歷。</p>'}</div>`}
 
 /* ---------- 回到最上面 ---------- */
