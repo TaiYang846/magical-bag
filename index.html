@@ -210,6 +210,7 @@ dialog::backdrop{background:rgba(10,14,35,.55)}
 .rt{display:flex;align-items:center;justify-content:center;width:34px;height:36px;border-radius:0 12px 12px 0;background:var(--paper);border:1px solid var(--line);border-left:0;font:700 18px var(--sans);color:var(--mute);opacity:.75;transition:width .15s}
 .rt.on{width:46px;opacity:1;color:#fff;font-size:22px;box-shadow:2px 3px 8px rgba(0,0,0,.28);border-color:transparent}.rt.s-no.on{background:var(--red)}.rt.s-all.on{background:var(--grn)}.rt.s-half.on{background:var(--gold);color:#3b3220}
 @media (max-width:760px){.rtabs{left:12px;top:12px;margin:0;flex-direction:row;z-index:2}.rt{border-radius:10px;border-left:1px solid var(--line);background:color-mix(in srgb,var(--paper) 88%,transparent)}.rt.on{width:36px;border-color:transparent}}
+.ver{font-size:11px;color:var(--mute);opacity:.5;margin-top:4px}
 footer{margin-top:72px;padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:13px;text-align:center}
 @media (prefers-reduced-motion:reduce){.tg::after{transition:none}.totop{transition:none}.sun::before{animation:none}.spine{transition:none}html{scroll-behavior:auto}}
 </style>
@@ -235,7 +236,7 @@ footer{margin-top:72px;padding:28px 0 48px;border-top:1px solid var(--line);colo
 <section id="shelf" class="page"><div class="wrap"><h2>模組書架</h2><p class="sub">一本書脊就是一個模組：書越高，人數越多；頂端金色是有秘密 HO。點開看詳細。</p>
  <div class="bar" id="shelfBar"></div><div class="shelf" id="books"></div></div></section>
 </main>
-<footer><div class="wrap"><button class="lnk" id="editBtn">編輯</button></div></footer>
+<footer><div class="wrap"><button class="lnk" id="editBtn">編輯</button><div class="ver">版本 1208a</div></div></footer>
 <button class="totop" id="toTop" aria-label="回到最上面"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <dialog id="dlg"></dialog>
 <dialog id="lg"><div class="bk"><div class="in" style="padding-top:24px"><h3 style="font-size:20px">登入</h3><div class="fld"><input id="acc" type="text" placeholder="帳號" autocomplete="username" autocapitalize="off" aria-label="帳號"><input id="pw" type="password" placeholder="密碼" autocomplete="current-password" aria-label="密碼"></div><button class="pill" id="pwGo" style="background:var(--ink);color:var(--paper);width:100%;margin-top:12px;padding:6px">登入</button><p class="err" id="pwErr" role="alert"></p></div></div></dialog>
