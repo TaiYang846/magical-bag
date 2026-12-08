@@ -1409,7 +1409,10 @@ window.TRPG = {
    "cover": "covers/last-0.jpg",
    "intro": "究竟是什麼，讓人之所以為人？\n是文化、外形，還是情感？\n若是缺少了這些，便是「非人」嗎？\n\n「並非人類」的你們，是「0」。",
    "coverPos": "50% 44%",
-   "alias": ""
+   "alias": "",
+   "read": "未讀",
+   "hoUrl": "",
+   "coverFit": ""
   },
   {
    "name": "花肌創造しい",
