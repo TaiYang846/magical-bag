@@ -1430,10 +1430,7 @@ window.TRPG = {
    "cover": "covers/img-mxbbsks4.jpg",
    "intro": "若能解開，便是事件；若無法解開，便是意外。\n不想成為犯人的話，就奏響推理吧，探索者！\n\n自由選擇六種 HO 的那一刻，便代表你收到了邀請函。\n運用神話事件與相關知識，揭開宅邸中的謎團吧！\n\n話說回來，擺在眼前的盤子上，並非料理，而是一封設計雅致的信封。",
    "coverPos": "100% 50%",
-   "alias": "",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "潮騒に月見",
@@ -1451,10 +1448,7 @@ window.TRPG = {
    "cover": "covers/img-mxbv61ob.jpg",
    "intro": "時髦、秘密與命運，\n永遠都是少女最強大的武裝。\n\n大正十二年，帝都。\n\n據說，當時走在銀座街頭的人們，男性的穿著有 33％是和服、67％是洋服；女性則有 99％是和服，僅有 1％是洋服。\n\n在那樣的時代裡，有一群少女悄悄地使用著特別的裁縫工具，為自己量身縫製洋裝。",
    "coverPos": "50% 50%",
-   "alias": "潮鳴中的月見里",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "潮鳴中的月見里"
   },
   {
    "name": "海も枯れるまで",
@@ -1472,10 +1466,7 @@ window.TRPG = {
    "cover": "covers/img-mxbv6j8e.jpg",
    "intro": "",
    "coverPos": "50% 0%",
-   "alias": "至海枯時",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "至海枯時"
   },
   {
    "name": "傀儡怪儡",
@@ -1493,10 +1484,7 @@ window.TRPG = {
    "cover": "covers/img-mxbv728t.jpg",
    "intro": "",
    "coverPos": "60% 50%",
-   "alias": "",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "片鱗",
@@ -1514,10 +1502,7 @@ window.TRPG = {
    "cover": "covers/img-mxbv8lm8.jpg",
    "intro": "",
    "coverPos": "50% 33%",
-   "alias": "",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "變身",
@@ -1535,10 +1520,7 @@ window.TRPG = {
    "cover": "covers/img-mxbv956k.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "鰯と柊",
@@ -1556,10 +1538,7 @@ window.TRPG = {
    "cover": "covers/img-mxbv9ts6.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "木魚",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "木魚"
   },
   {
    "name": "かいぶつたちとマホラカルト",
@@ -1577,10 +1556,7 @@ window.TRPG = {
    "cover": "covers/img-mxbva6hl.jpg",
    "intro": "",
    "coverPos": "50% 0%",
-   "alias": "邪典",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "邪典"
   },
   {
    "name": "あトの祀リ",
@@ -1598,10 +1574,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvakde.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "蛙祭",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "蛙祭"
   },
   {
    "name": "傀逅",
@@ -1619,10 +1592,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvbfic.jpg",
    "intro": "",
    "coverPos": "50% 39%",
-   "alias": "",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "同居人",
@@ -1640,10 +1610,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvbr84.jpg",
    "intro": "",
    "coverPos": "45% 50%",
-   "alias": "",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "猫カフェ行ったら猫耳生えた",
@@ -1661,10 +1628,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvc7yy.jpg",
    "intro": "",
    "coverPos": "7% 50%",
-   "alias": "",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "ロトカ・ヴォルテラの愛堕討ち",
@@ -1682,10 +1646,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvcq5a.jpg",
    "intro": "",
    "coverPos": "59% 50%",
-   "alias": "洛特卡・沃爾泰拉的愛墮侵攻",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "洛特卡・沃爾泰拉的愛墮侵攻"
   },
   {
    "name": "同じ空には昇れない",
@@ -1703,10 +1664,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvd30q.jpg",
    "intro": "",
    "coverPos": "50% 59%",
-   "alias": "同空",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "同空"
   },
   {
    "name": "レプリカントの葬列",
@@ -1724,10 +1682,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvdhv8.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "複製人的葬列",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "複製人的葬列"
   },
   {
    "name": "神婚",
@@ -1745,10 +1700,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvdvrc.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "うみがめのスープ◆誰が殺したミステリー",
@@ -1766,10 +1718,7 @@ window.TRPG = {
    "cover": "covers/img-mxbveilr.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "海龜湯",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "海龜湯"
   },
   {
    "name": "四季送り",
@@ -1787,10 +1736,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvevls.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "ソロモンと七つの輪",
@@ -1808,10 +1754,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvfd6j.jpg",
    "intro": "",
    "coverPos": "50% 59%",
-   "alias": "所羅門與七枚戒指",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "所羅門與七枚戒指"
   },
   {
    "name": "嗄囬",
@@ -1830,10 +1773,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvfty9.jpg",
    "intro": "",
    "coverPos": "50% 59%",
-   "alias": "",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "若鷲の双眸",
@@ -1851,10 +1791,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvg7jb.jpg",
    "intro": "",
    "coverPos": "50% 64%",
-   "alias": "雛鷹的雙眸",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "雛鷹的雙眸"
   },
   {
    "name": "ウェヌスの聖痕",
@@ -1872,10 +1809,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvgr47.jpg",
    "intro": "",
    "coverPos": "50% 9%",
-   "alias": "維納斯的聖痕",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "維納斯的聖痕"
   },
   {
    "name": "闇をゆく者達の宴",
@@ -1893,10 +1827,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvhju9.jpg",
    "intro": "",
    "coverPos": "50% 47%",
-   "alias": "行走於黑暗中的人之宴/闇宴",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "行走於黑暗中的人之宴/闇宴"
   },
   {
    "name": "静なるテロリスタ",
@@ -1914,10 +1845,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvhzro.jpg",
    "intro": "",
    "coverPos": "100% 50%",
-   "alias": "靜謐的反抗者/美術館",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "靜謐的反抗者/美術館"
   },
   {
    "name": "My dear,“H”",
@@ -1935,10 +1863,7 @@ window.TRPG = {
    "cover": "covers/img-mxbviccj.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "FRaTRlCiDE",
@@ -1956,19 +1881,14 @@ window.TRPG = {
    "cover": "covers/img-mxbviw3a.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "REGlCiDE-full",
    "author": "大点(INU)",
    "players": "4人",
    "era": "現代",
-   "type": [
-    "Closed"
-   ],
+   "type": [],
    "secret": true,
    "mode": "",
    "url": "http://reglcide-full/",
@@ -1977,10 +1897,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvj52l.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "スイサイダルアクト",
@@ -2016,10 +1933,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvk1sk.jpg",
    "intro": "",
    "coverPos": "50% 41%",
-   "alias": "碧色心臟",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "碧色心臟"
   },
   {
    "name": "神を騙るメルヒェン",
@@ -2037,10 +1951,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvkm5l.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "冒充神明的童話",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "冒充神明的童話"
   },
   {
    "name": "アルセーヌとシャーロック",
@@ -2058,10 +1969,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvl2yz.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "亞森與夏洛克",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "亞森與夏洛克"
   },
   {
    "name": "胡桃炸裂症候群",
@@ -2079,10 +1987,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvlkfs.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "死季の亡霊達",
@@ -2100,10 +2005,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvm0zd.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "死季的亡靈們",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "死季的亡靈們"
   },
   {
    "name": "イタリャーナ・ヴィアッジョ！〜美食編〜",
@@ -2119,10 +2021,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvmbbu.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "義大利之旅～美食篇～",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "義大利之旅～美食篇～"
   },
   {
    "name": "Gin・Craze",
@@ -2140,10 +2039,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvmot8.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "金酒",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "金酒"
   },
   {
    "name": "虚構水銀注射",
@@ -2161,10 +2057,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvmx7s.jpg",
    "intro": "",
    "coverPos": "50% 49%",
-   "alias": "",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "愚者炎症手術",
@@ -2182,10 +2075,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvn5zj.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": ""
   },
   {
    "name": "咲って、スイートピー",
@@ -2201,10 +2091,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvrnpe.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "綻放吧香豌豆",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "綻放吧香豌豆"
   },
   {
    "name": "ぶんぷく四重奏",
@@ -2222,10 +2109,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvp9w1.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "分福狸貓四重奏",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "分福狸貓四重奏"
   },
   {
    "name": "拝啓、贖イ郵便局の皆様へ",
@@ -2243,10 +2127,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvuzp2.jpg",
    "intro": "",
    "coverPos": "61% 50%",
-   "alias": "敬啟、致贖罪郵便局的各位",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "敬啟、致贖罪郵便局的各位"
   },
   {
    "name": "対魔人特例課：最後の審判",
@@ -2264,10 +2145,7 @@ window.TRPG = {
    "cover": "covers/img-mxbvyk6c.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "對魔人特例課",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "對魔人特例課"
   },
   {
    "name": "十三番目の騎士",
@@ -2285,10 +2163,7 @@ window.TRPG = {
    "cover": "covers/img-mxbw02zb.jpg",
    "intro": "",
    "coverPos": "50% 45%",
-   "alias": "第十三位騎士",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "第十三位騎士"
   },
   {
    "name": "ナイトミュージアム企画中！！",
@@ -2306,10 +2181,7 @@ window.TRPG = {
    "cover": "covers/img-mxbw18g2.jpg",
    "intro": "",
    "coverPos": "50% 46%",
-   "alias": "博物館奇妙夜企劃中",
-   "read": "已讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "博物館奇妙夜企劃中"
   },
   {
    "name": "ライラプス・スクアッド",
@@ -2327,10 +2199,7 @@ window.TRPG = {
    "cover": "covers/img-mxbw1kvi.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "lailaps．squad",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "lailaps．squad"
   },
   {
    "name": "ホストクラブマルメロ",
@@ -2348,10 +2217,7 @@ window.TRPG = {
    "cover": "covers/img-mxc0w2tv.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "牛郎俱樂部marmelo",
-   "read": "讀一半",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "牛郎俱樂部marmelo"
   },
   {
    "name": "魔女の預かり子",
@@ -2369,10 +2235,7 @@ window.TRPG = {
    "cover": "covers/img-mxbw3mto.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "魔女的養子",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "魔女的養子"
   },
   {
    "name": "ナ・アカの残響",
@@ -2388,10 +2251,7 @@ window.TRPG = {
    "cover": "covers/img-mxbw405j.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "納．阿卡的殘響",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "納．阿卡的殘響"
   },
   {
    "name": "爛爛",
@@ -2411,8 +2271,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "彼誰時のピケット",
@@ -2430,8 +2289,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "彼誰時的哨兵",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "伽藍堂書店へようこそ",
@@ -2451,8 +2309,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "歡迎伽藍堂書店",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "已讀"
+   "coverFit": ""
   },
   {
    "name": "覚醒の潮騒",
@@ -2472,8 +2329,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "覺醒之潮",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "已讀"
+   "coverFit": ""
   },
   {
    "name": "対の棲みか",
@@ -2493,8 +2349,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "成對的居所",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "神話奇譚",
@@ -2512,8 +2367,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "離百合一覚夢十夜",
@@ -2533,8 +2387,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "海面下52ヘルツ",
@@ -2554,8 +2407,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "海面下52赫茲",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "ゼフィランサスの不在",
@@ -2575,8 +2427,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "澤菲蘭薩斯的缺席",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "ヲレンジをひときれ摘まんで",
@@ -2597,8 +2448,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "摘一片橙子",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "シーラカンスと玉響の夢",
@@ -2619,8 +2469,7 @@ window.TRPG = {
    "coverPos": "50% 36%",
    "alias": "腔棘魚與須臾之夢",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "行き先は、白紙につき。",
@@ -2640,8 +2489,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "目的地，空白",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "エエングラに降る",
@@ -2662,8 +2510,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "深淵下行",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "しじまにおゐで、幽霊さん",
@@ -2683,8 +2530,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "來到寂靜之中吧、幽靈先生",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "ゴーストレコード",
@@ -2702,8 +2548,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "幽靈紀錄",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "拝啓 君へ、アイスランドポピーの花束を",
@@ -2723,8 +2568,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "敬啟 向你獻上一束冰島罌粟",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "ドーナツの穴ときみ",
@@ -2742,8 +2586,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "甜甜圈洞與你",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "ワルツは1人じゃ踊れない",
@@ -2763,8 +2606,7 @@ window.TRPG = {
    "coverPos": "50% 52%",
    "alias": "一個人跳不了華爾茲",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "リピートアクターミー",
@@ -2782,10 +2624,7 @@ window.TRPG = {
    "cover": "covers/img-mxbwhg91.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "repeat actor me",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "repeat actor me"
   },
   {
    "name": "よふけのかがり",
@@ -2806,8 +2645,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "深宵篝火",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "その声ごと口に含んで",
@@ -2827,8 +2665,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "連同那聲音一同含入口中",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "閉じえぬ瞼",
@@ -2846,8 +2683,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "不闔之眼",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "Cosmo Carrot Daydream",
@@ -2865,8 +2701,7 @@ window.TRPG = {
    "coverPos": "50% 86%",
    "alias": "",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "リューグナーに真実を",
@@ -2884,10 +2719,7 @@ window.TRPG = {
    "cover": "covers/img-mxbwjnzz.jpg",
    "intro": "",
    "coverPos": "77% 50%",
-   "alias": "沉於媒介",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "沉於媒介"
   },
   {
    "name": "ミュゼ・ド・ソワール",
@@ -2907,8 +2739,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "暮色美術館",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "NOTHINGFOUR",
@@ -2929,8 +2760,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "",
    "hoUrl": "https://kuizy.net/analysis/31842",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "筆執り騙るは人間未満",
@@ -2950,8 +2780,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "筆行騙則不堪為人若執",
    "hoUrl": "https://kuizy.net/analysis/24649",
-   "coverFit": "",
-   "read": "已讀"
+   "coverFit": ""
   },
   {
    "name": "SORORiZE",
@@ -2971,8 +2800,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "-ソロライズ-",
    "hoUrl": "https://honavi.app/diagnoses/diagnosis-166",
-   "coverFit": "",
-   "read": "未讀"
+   "coverFit": ""
   },
   {
    "name": "不可逆性回転木馬の秘密",
@@ -2992,8 +2820,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "不可逆性旋轉木馬的秘密",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "いいから早く飲み干せよ",
@@ -3013,8 +2840,7 @@ window.TRPG = {
    "coverPos": "50% 42%",
    "alias": "",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "イザナミの棺",
@@ -3034,8 +2860,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "伊邪那美之棺",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "イザナギの禊",
@@ -3047,16 +2872,13 @@ window.TRPG = {
    ],
    "secret": true,
    "mode": "",
-   "url": "https://booth.pm/zh-tw/items/7611952",
+   "url": "https://booth.pm/zh-tw/items/7611952?_gl=1*118kqsr*_ga*NDAwMjYyNzUwLjE3NTkyODY0NTk.*_ga_RWT2QKJLDC*czE3OTU1NzIwMTgkbzEkZzEkdDE3OTU1NzMzMzAkajU5JGwwJGgw",
    "note": "《イザナミの棺》繼續限定",
    "translated": false,
    "cover": "covers/img-mxbwmr4w.jpg",
    "intro": "",
    "coverPos": "50% 50%",
-   "alias": "伊邪那岐之禊",
-   "read": "未讀",
-   "hoUrl": "",
-   "coverFit": ""
+   "alias": "伊邪那岐之禊"
   },
   {
    "name": "群青、暴けど。",
@@ -3076,8 +2898,7 @@ window.TRPG = {
    "coverPos": "55% 50%",
    "alias": "群青，揭破之時",
    "hoUrl": "https://kuizy.net/analysis/29887",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "ロスカとヴァンパイア",
@@ -3098,8 +2919,7 @@ window.TRPG = {
    "coverPos": "50% 50%",
    "alias": "羅斯卡與吸血鬼",
    "hoUrl": "https://kuizy.net/analysis/29777",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "メイフラワーの咲く森で",
@@ -3120,8 +2940,7 @@ window.TRPG = {
    "intro": "在五月繁花盛開的季節。\n\n與一隻不可思議的小貓相遇的你們，\n將受邀參加異形者們的「春之祭典」。",
    "coverPos": "50% 64%",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "ぼくらのロクス・アモエヌス",
@@ -3141,8 +2960,7 @@ window.TRPG = {
    "intro": "# ▌概要\n「ヴィーデ」是你們所屬的一支巡迴馬戲團。\n他們奔走於世界各地，令那些對奇異事物懷抱興趣的觀眾們為之著迷。\n這座只在夜晚開演的馬戲團，隱藏著一個秘密。\n\n那就是，這是一座由「真正的怪物們」所組成的馬戲團。\n\n你們是生活在這座馬戲團中的團員。\n「怪物」是你們的夥伴、朋友，也是家人。\n\n有著一位溫柔的團長，以及各具特色的團員們。\n還有，你們最要好的朋友，同時也是馬戲團台柱的人魚。\n在這個與世隔絕的世界裡，你們過著平靜安穩的生活。\n\n#  ▌公開HO\n。HO1－對月長嘯的野獸\n> 你是一名狼人。\n> 每逢滿月之夜，便會顯露出野獸的姿態。\n> 你在年幼時便來到了這座馬戲團。\n> \n> 你以力量自豪，夥伴們也十分倚賴你的力量。\n> 在馬戲團裡，你負責幕後的工作。\n`探索者可以在任意時機變身為狼的姿態。`\n`變身前的外貌特徵，可由 PL 按照自己的喜好自由決定。`\n。HO2－仰望星辰的蝙蝠\n> 你是一名吸血鬼。\n> 人類的血液，是你生命的泉源。\n> 你在這座馬戲團中出生、長大。\n> \n> 你天生體弱多病，夥伴們也時常關心你的身體狀況。\n> 在馬戲團裡，你負責幕後的工作。\n`探索者長有為了吸血而生的尖銳獠牙。`\n`除此之外的外貌特徵，可由 PL 按照自己的喜好自由決定。`\n。HO3－薩堤爾之子\n> 你是大神潘恩與人類所生的混血兒。\n> 你那美麗的容貌，總是隱藏在面紗之下。\n> 你在年幼時便來到了這座馬戲團。\n> \n> 你無論何時都不曾摘下眼罩。\n> 在夥伴們眼中，你或許是個充滿謎團的存在。\n> 在馬戲團裡，你負責擔任馴獸師表演者。\n`探索者會佩戴遮住臉部（或眼部）的面紗或面具。`\n`除此之外的外貌特徵，可由 PL 按照自己的喜好自由決定。`\n。HO4－人魚的照護員\n> 你是這座馬戲團中少數的人類之一。\n> 你受命負責照顧人魚。\n> 你在這座馬戲團中出生、長大。\n> \n> 你非常擅長照料他人，夥伴們想必也都覺得你平易近人、容易親近。\n> 在馬戲團裡，你負責幕後的工作。\n`由於探索者是普通的人類，因此並不具備任何特殊的身體特徵。`\n。KPC－水之舞者\n> 是身為馬戲團台柱的人魚少年／少女。\n> 他們是你們的青梅竹馬，性格充滿好奇心。\n> 他們在馬戲團中出生、長大，並如同珍視家人一般，珍惜著每一位團員。\n> 身為人魚，他們的本領尚未純熟，不擅長長時間待在水中。\n> 在馬戲團裡，他們負責擔任舞者表演者。\n`人魚在陸地上的模樣與人類無異，但只要進入水中，雙腿便會化為尾鰭。`\n`尾鰭的造型可自由選擇魚類作為主題，無論是海水魚或淡水魚皆可。`",
    "coverPos": "50% 43%",
    "hoUrl": "https://kuizy.net/analysis/20801",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "星の神話、エンドロール",
@@ -3160,8 +2978,7 @@ window.TRPG = {
    "intro": "你們互為友人，並且都認識一個叫阿雷克．雷紮．沃雷爾的英國人朋友。\n他是一個不到三十歲的獸醫，開朗且受人歡迎，是個認真誠實的人。\n探索者們在阿雷克的邀請下於黃金周前往英國旅行，故事從前往他在神戶的家這一幕開始。",
    "coverPos": "50% 50%",
    "hoUrl": "",
-   "coverFit": "",
-   "read": "讀一半"
+   "coverFit": ""
   },
   {
    "name": "墜落するサルヴァトーレ",
@@ -3181,8 +2998,7 @@ window.TRPG = {
    "intro": "# ▌概要\n東京都 M 區來羅町接連發現來歷不明的「空中墜屍」。\n為了解決這起事件，你們被從各自所屬的部門調集而來。\n\n# ▌公開HO\n。HO1－搜查一課\n> 你被指派負責此次來羅町連續墜屍案的搜查行動。\n。HO2－搜查二課\n> 你在調查某個新興宗教組織時，該教團的幹部被發現墜落身亡。\n。HO3－派出所警員\n> 你所屬的派出所不斷接獲報案，稱有不明物體從天而降，落在路邊。\n。HO4－法醫\n>  你負責來羅町連續墜屍案的屍體解剖工作。\n\n# ▌注意事項\n- 包含對神格／神話生物／AF 等的個人詮釋。\n- 包含部分違背道德的描寫，但絕無鼓勵犯罪之意。\n- 本模組純屬虛構，與現實中存在的組織、團體及個人皆無關。\n- 本模組包含以下要素，請確認自己能夠接受後再進行遊戲。\n`霸凌／自殺／令人抑鬱的劇情發展／蟲子`\n- 本模組並非為了考驗調查員的正義感或倫理觀，而是希望調查員們能以警察的身分，認真履行自己的職責。本模組鼓勵 PL 們積極合作、共享資訊，不建議進行 PvP、採用過於特殊的角色設定，或做出違背倫理的行為。",
    "coverPos": "50% 50%",
    "coverFit": "",
-   "hoUrl": "https://kuizy.net/analysis/28944",
-   "read": "未讀"
+   "hoUrl": "https://kuizy.net/analysis/28944"
   }
  ],
  "rules": [
