@@ -188,7 +188,7 @@ dialog::backdrop{background:rgba(10,14,35,.55)}
  #dlg.wide .bd .intro{margin-top:0}
 }
 /* 翻開的書 */
-#dlg.bookd{max-width:none;width:min(1000px,94vw);height:min(84vh,700px);max-height:none;padding:0;background:transparent;box-shadow:none;overflow:visible}
+#dlg.bookd{max-width:none;width:min(1000px,calc(100vw - 120px));height:min(84vh,700px);max-height:none;padding:0;background:transparent;box-shadow:none;overflow:visible}
 .book{position:relative;display:grid;grid-template-columns:1fr 1fr;height:100%;border-radius:14px;background:var(--paper);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4),0 0 0 1px var(--line),7px 7px 0 -1px var(--paper),7px 7px 0 0 var(--line),14px 14px 0 -1px var(--paper),14px 14px 0 0 var(--line)}
 .pgL{position:relative;height:100%;background:var(--bg);overflow:hidden}.pgL.fit{padding:26px;box-sizing:border-box;display:grid;place-items:center}.pgL .bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(26px) brightness(.88) saturate(1.1)}.pgL.fit img.fg{position:relative;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 18px rgba(0,0,0,.4))}.pgL img{width:100%;height:100%;object-fit:cover;display:block}
 .pgL::after{content:"";position:absolute;inset:0 0 0 auto;width:30px;background:linear-gradient(to right,transparent,rgba(0,0,0,.22))}
@@ -199,13 +199,17 @@ dialog::backdrop{background:rgba(10,14,35,.55)}
 .pgR .note{color:var(--mute);font-size:14px;margin:10px 0 0;line-height:1.6}
 .acts2{display:flex;gap:10px;flex-wrap:wrap;padding-top:14px}.acts2 .btn{margin:0}.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}.btn.alt:hover{background:var(--sun);border-color:var(--acc)}
 .bx{position:absolute;top:12px;right:14px;z-index:2;border:0;background:var(--bg);color:var(--ink);border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer}
-@media (max-width:760px){#dlg.bookd{height:auto;max-height:92vh;overflow:auto;border-radius:14px}.book{grid-template-columns:1fr;height:auto;box-shadow:none}.pgL{height:auto;width:100%;aspect-ratio:1/1}.pgL::after{display:none}.pgR{position:static;padding:20px 22px;background:var(--paper)}.bx{background:rgba(0,0,0,.4);color:#fff}.pgR .scr{overflow:visible;margin-right:0;padding-right:0}}
+@media (max-width:760px){#dlg.bookd{width:94vw;height:auto;max-height:92vh;overflow:auto;border-radius:14px}.book{grid-template-columns:1fr;height:auto;box-shadow:none}.pgL{height:auto;width:100%;aspect-ratio:1/1}.pgL::after{display:none}.pgR{position:static;padding:20px 22px;background:var(--paper)}.bx{background:rgba(0,0,0,.4);color:#fff}.pgR .scr{overflow:visible;margin-right:0;padding-right:0}}
 .md{font-size:15px;line-height:1.85;letter-spacing:.03em}.md>:first-child{margin-top:0}.md p{margin:.6em 0}
 .md h3,.md h4,.md h5,.md h6{font-family:var(--serif);margin:1.1em 0 .4em;line-height:1.4}.md h3{font-size:20px}.md h4{font-size:17px}.md h5,.md h6{font-size:15px}
 .md ul,.md ol{padding-left:1.5em;margin:.6em 0}.md li{margin:.15em 0}
 .md blockquote{margin:.8em 0;padding:.3em 14px;border-left:3px solid var(--acc);background:color-mix(in srgb,var(--sun) 22%,transparent);color:var(--ink);border-radius:0 8px 8px 0}
 .md code{font-family:Consolas,"Courier New",monospace;font-size:.92em;background:var(--bg);padding:1px 6px;border-radius:5px}.md pre{background:var(--bg);padding:12px 14px;border-radius:10px;overflow:auto}.md pre code{background:none;padding:0}
 .md hr{border:0;border-top:1px solid var(--line);margin:1em 0}.md a{color:var(--sun-d)}
+.rtabs{position:absolute;left:100%;top:56px;margin-left:8px;display:flex;flex-direction:column;gap:8px}
+.rt{display:flex;align-items:center;justify-content:center;width:34px;height:36px;border-radius:0 12px 12px 0;background:var(--paper);border:1px solid var(--line);border-left:0;font:700 18px var(--sans);color:var(--mute);opacity:.75;transition:width .15s}
+.rt.on{width:46px;opacity:1;color:#fff;font-size:22px;box-shadow:2px 3px 8px rgba(0,0,0,.28);border-color:transparent}.rt.s-no.on{background:var(--red)}.rt.s-all.on{background:var(--grn)}.rt.s-half.on{background:var(--gold);color:#3b3220}
+@media (max-width:760px){.rtabs{left:12px;top:12px;margin:0;flex-direction:row;z-index:2}.rt{border-radius:10px;border-left:1px solid var(--line);background:color-mix(in srgb,var(--paper) 88%,transparent)}.rt.on{width:36px;border-color:transparent}}
 footer{margin-top:72px;padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:13px;text-align:center}
 @media (prefers-reduced-motion:reduce){.tg::after{transition:none}.totop{transition:none}.sun::before{animation:none}.spine{transition:none}html{scroll-behavior:auto}}
 </style>
@@ -349,6 +353,7 @@ $("#shelfBar").addEventListener("click",e=>{const t=e.target.closest("[data-t]")
 $("#shelfBar").addEventListener("change",e=>{if(e.target.id==="spl"){fm.pl=e.target.value;drawShelf()}});
 const shQ=e=>{if(e.target.id==="sq"){fm.q=e.target.value;KS=1;drawShelf();KS=0}};
 $("#shelfBar").addEventListener("input",e=>{if(!e.isComposing)shQ(e)});$("#shelfBar").addEventListener("compositionend",shQ);
+const RT=r=>r?`<div class="rtabs">${[["未讀","×","s-no"],["已讀","○","s-all"],["讀一半","△","s-half"]].map(([n,s,c])=>`<span class="rt ${c}${r===n?" on":""}" title="${n}" ${r===n?`role="img" aria-label="${n}"`:'aria-hidden="true"'}>${s}</span>`).join("")}</div>`:"";
 function openMod(i){
  const m=D.modules[i],main=m.name,col=tcol(typ(m)),src=m.cover?esc(IMG(m.cover)):"",fill=m.coverFit==="fill";
  const left=!m.cover?`<div class="cvph" style="background:${col}"><span>${esc(main)}</span></div>`:fill?`<img src="${src}" alt="${esc(main)} 封面" style="object-position:${esc(m.coverPos||"50% 50%")}">`:`<div class="bg" style="background-image:url('${src}')"></div><img class="fg" src="${src}" alt="${esc(main)} 封面">`;
@@ -356,7 +361,7 @@ function openMod(i){
  <div class="pgR"><button class="bx" aria-label="關閉" onclick="dlg.close()">×</button><div class="hd"><h3>${esc(main)}</h3>${m.alias?`<p class="al">${esc(m.alias)}</p>`:""}<p class="al">${esc(m.author)}</p>
  <div class="row" style="margin-top:10px">${[m.players,m.era,...m.type].filter(Boolean).map(x=>chip(x)).join("")}${m.secret?chip("秘密 HO"):""}${m.mode?chip(m.mode):""}${m.translated?chip("有中文翻譯"):""}</div>${m.note?`<p class="note">${esc(m.note)}</p>`:""}</div>
  <div class="scr">${m.intro?`<div class="intro md">${MD(m.intro)}</div>`:""}</div>
- ${m.url||m.hoUrl?`<div class="acts2">${m.url?`<a class="btn" href="${esc(m.url)}" target="_blank" rel="noopener">前往商品頁</a>`:""}${m.hoUrl?`<a class="btn alt" href="${esc(m.hoUrl)}" target="_blank" rel="noopener">HO診斷</a>`:""}</div>`:""}</div></div>`;
+ ${m.url||m.hoUrl?`<div class="acts2">${m.url?`<a class="btn" href="${esc(m.url)}" target="_blank" rel="noopener">前往商品頁</a>`:""}${m.hoUrl?`<a class="btn alt" href="${esc(m.hoUrl)}" target="_blank" rel="noopener">HO診斷</a>`:""}</div>`:""}</div></div>${RT(m.read)}`;
  $("#dlg").className="bookd";$("#dlg").showModal()}
 $("#books").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)openMod(b.dataset.i)});
 $("#dlg").addEventListener("click",e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
