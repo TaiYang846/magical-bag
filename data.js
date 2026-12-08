@@ -1621,14 +1621,17 @@ window.TRPG = {
     "City探索"
    ],
    "secret": false,
-   "mode": "継続可",
+   "mode": "継続推奨",
    "url": "https://booth.pm/zh-tw/items/4204391",
    "note": "茶番",
    "translated": false,
    "cover": "covers/img-mxbvc7yy.jpg",
    "intro": "",
    "coverPos": "7% 50%",
-   "alias": ""
+   "alias": "",
+   "read": "",
+   "hoUrl": "",
+   "coverFit": ""
   },
   {
    "name": "ロトカ・ヴォルテラの愛堕討ち",
