@@ -456,7 +456,7 @@ window.TRPG = {
   {
    "item": "恐怖演出",
    "level": "red",
-   "note": ""
+   "note": "我真的會被嚇爛"
   },
   {
    "item": "世界滅亡論",
