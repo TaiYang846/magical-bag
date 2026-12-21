@@ -668,7 +668,7 @@ window.TRPG = {
    "start": "2021-04-14",
    "end": "2021-04-15",
    "sessions": "1",
-   "hours": "2hr6min",
+   "hours": "2hr7min",
    "moduleUrl": ""
   },
   {
@@ -711,9 +711,9 @@ window.TRPG = {
    "partners": "夭哭、茶、寶、沉",
    "platform": "TRPG網頁版",
    "start": "2021-08-04",
-   "end": "2021-08-16",
+   "end": "2021-08-17",
    "sessions": "4",
-   "hours": "11hr29min",
+   "hours": "11hr43min",
    "moduleUrl": ""
   },
   {
@@ -741,9 +741,9 @@ window.TRPG = {
    "partners": "夭哭、雷",
    "platform": "TRPG網頁版",
    "start": "2022-08-04",
-   "end": "2022-08-05",
+   "end": "2022-08-06",
    "sessions": "2",
-   "hours": "6hr10min",
+   "hours": "6hr20min",
    "moduleUrl": ""
   },
   {
@@ -758,7 +758,7 @@ window.TRPG = {
    "start": "2022-08-20",
    "end": "2022-10-12",
    "sessions": "4",
-   "hours": "10hr33min",
+   "hours": "10hr53min",
    "moduleUrl": ""
   },
   {
@@ -803,7 +803,7 @@ window.TRPG = {
    "start": "2023-12-22",
    "end": "2024-01-13",
    "sessions": "4",
-   "hours": "12hr28min",
+   "hours": "12hr30min",
    "moduleUrl": ""
   },
   {
@@ -816,9 +816,9 @@ window.TRPG = {
    "partners": "茶、寶、奈、夭哭、沉",
    "platform": "ココフォリア",
    "start": "2024-03-06",
-   "end": "2024-09-22",
+   "end": "2024-09-23",
    "sessions": "22",
-   "hours": "53hr48min",
+   "hours": "52hr24min",
    "moduleUrl": ""
   },
   {
@@ -1176,9 +1176,9 @@ window.TRPG = {
    "partners": "茶、雷",
    "platform": "ココフォリア",
    "start": "2024-05-03",
-   "end": "2025-09-10",
-   "sessions": "45",
-   "hours": "109hr22min",
+   "end": "2025-09-11",
+   "sessions": "46",
+   "hours": "108hr25min",
    "moduleUrl": "https://booth.pm/zh-tw/items/2278798"
   },
   {
@@ -1193,7 +1193,7 @@ window.TRPG = {
    "start": "2024-02-19",
    "end": "2024-05-20",
    "sessions": "15",
-   "hours": "39hr27min",
+   "hours": "39hr16min",
    "moduleUrl": "https://shiliandenaiya.wordpress.com/2017/03/22/%E3%80%90%E5%8E%9F%E5%88%9B%E6%A8%A1%E7%BB%84%E5%89%A7%E9%80%8F%E5%8C%BA%E3%80%91%E9%9B%A8%E4%B8%AD%E6%BA%B6%E8%A7%A3/"
   },
   {
@@ -1207,8 +1207,8 @@ window.TRPG = {
    "platform": "ココフォリア",
    "start": "2023-08-18",
    "end": "2023-12-10",
-   "sessions": "9",
-   "hours": "22.5hr⇅",
+   "sessions": "10",
+   "hours": "24hr51min",
    "moduleUrl": "https://shiliandenaiya.wordpress.com/2017/03/22/%E3%80%90%E5%8E%9F%E5%88%9B%E6%A8%A1%E7%BB%84%E5%89%A7%E9%80%8F%E5%8C%BA%E3%80%91%E9%9B%A8%E4%B8%AD%E6%BA%B6%E8%A7%A3/"
   },
   {
@@ -1223,7 +1223,7 @@ window.TRPG = {
    "start": "2023-12-27",
    "end": "2024-01-31",
    "sessions": "9",
-   "hours": "22hr55min",
+   "hours": "23hr25min",
    "moduleUrl": "https://booth.pm/ja/items/1907819"
   },
   {
@@ -1253,7 +1253,7 @@ window.TRPG = {
    "start": "2023-07-20",
    "end": "2023-07-27",
    "sessions": "2",
-   "hours": "6hr⇅",
+   "hours": "5hr8min",
    "moduleUrl": "https://www.chaosium.com/call-of-cthulhu-starter-set-pdf/"
   },
   {
@@ -1267,8 +1267,8 @@ window.TRPG = {
    "platform": "ココフォリア",
    "start": "2023-07-05",
    "end": "2024-01-25",
-   "sessions": "18",
-   "hours": "37.5hr⇅",
+   "sessions": "16",
+   "hours": "36hr11min",
    "moduleUrl": "https://booth.pm/ja/items/4027277"
   },
   {
@@ -1283,7 +1283,7 @@ window.TRPG = {
    "start": "2023-06-08",
    "end": "2023-06-09",
    "sessions": "1",
-   "hours": "4hr36min",
+   "hours": "4hr9min",
    "moduleUrl": "https://store.kadokawa.co.jp/shop/g/g321712000813/"
   },
   {
@@ -1296,9 +1296,9 @@ window.TRPG = {
    "partners": "茶、沉、寶、雷、夭哭",
    "platform": "ココフォリア",
    "start": "2023-05-03",
-   "end": "2023-07-07",
+   "end": "2023-07-08",
    "sessions": "8",
-   "hours": "21hr⇅",
+   "hours": "21hr22min",
    "moduleUrl": "狂気山脈 ～邪神の山嶺～"
   },
   {
@@ -1313,7 +1313,7 @@ window.TRPG = {
    "start": "2023-04-14",
    "end": "2023-06-17",
    "sessions": "13",
-   "hours": "32.5hr⇅",
+   "hours": "26hr34min",
    "moduleUrl": "https://booth.pm/ja/items/1715406"
   },
   {
@@ -1326,9 +1326,9 @@ window.TRPG = {
    "partners": "夭哭、沉、寶、茶",
    "platform": "TRPG網頁版",
    "start": "2022-10-27",
-   "end": "2023-02-26",
+   "end": "2023-02-27",
    "sessions": "13",
-   "hours": "35hr53min",
+   "hours": "36hr32min",
    "moduleUrl": "https://booth.pm/ja/items/2600098"
   },
   {
@@ -1341,9 +1341,9 @@ window.TRPG = {
    "partners": "夭哭、江流",
    "platform": "TRPG網頁版",
    "start": "2022-09-13",
-   "end": "2023-03-03",
+   "end": "2023-03-04",
    "sessions": "4",
-   "hours": "12hr14min",
+   "hours": "12hr34min",
    "moduleUrl": "https://docs.google.com/document/d/18PeK3ZnPpf15dD1KSqY8nQWgxNpNyQ-37f-Usl7BPeU/edit?tab=t.0#heading=h.1yheyd7ku1kj"
   },
   {
@@ -1356,9 +1356,9 @@ window.TRPG = {
    "partners": "沉、茶、寶",
    "platform": "TRPG網頁版",
    "start": "2021-04-27",
-   "end": "2021-04-30",
+   "end": "2021-04-29",
    "sessions": "3",
-   "hours": "8hr47min",
+   "hours": "8hr50min",
    "moduleUrl": "https://www.pixiv.net/novel/show.php?id=6267190"
   },
   {
