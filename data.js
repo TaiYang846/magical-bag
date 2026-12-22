@@ -876,9 +876,9 @@ window.TRPG = {
    "partners": "寶",
    "platform": "ココフォリア",
    "start": "2026-11-06",
-   "end": "",
-   "sessions": "",
-   "hours": "",
+   "end": "2026-12-18",
+   "sessions": "4",
+   "hours": "11hr3min",
    "moduleUrl": "https://booth.pm/ja/items/4383414"
   },
   {
