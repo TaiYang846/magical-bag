@@ -869,7 +869,7 @@ window.TRPG = {
   {
    "id": "r052",
    "title": "My dear,“H”",
-   "status": "進行中",
+   "status": "結團",
    "role": "KP",
    "kp": "太陽",
    "pc": "",
