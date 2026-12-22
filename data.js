@@ -192,7 +192,9 @@ window.TRPG = {
    "ココフォリア",
    "Discord"
   ],
-  "calendar": "https://taku-calendar.vercel.app/u/taiyangtrpg"
+  "calendar": "https://taku-calendar.vercel.app/u/taiyangtrpg",
+  "favicon": "",
+  "touchIcon": ""
  },
  "current": [
   {
@@ -209,13 +211,6 @@ window.TRPG = {
      "庭師は何を口遊む",
      "PL",
      "犬狐／茶、陸、夭哭",
-     "ココフォリア",
-     ""
-    ],
-    [
-     "My dear,“H”",
-     "KP",
-     "寶",
      "ココフォリア",
      ""
     ],
@@ -250,7 +245,7 @@ window.TRPG = {
      "KP",
      "寶、Edo",
      "ココフォリア",
-     ""
+     "1/7 開始"
     ],
     [
      "My dear,“H”",
@@ -272,6 +267,13 @@ window.TRPG = {
      "寶、雷",
      "ココフォリア",
      ""
+    ],
+    [
+     "もっと食べたい",
+     "KP",
+     "千葉、莫昀、夭哭",
+     "Discord",
+     "1/5 開始"
     ]
    ]
   },
