@@ -312,7 +312,7 @@ window.TRPG = {
   },
   {
    "item": "性轉",
-   "level": "green",
+   "level": "none",
    "note": ""
   },
   {
@@ -322,7 +322,7 @@ window.TRPG = {
   },
   {
    "item": "年齡操作",
-   "level": "green",
+   "level": "none",
    "note": ""
   },
   {
@@ -332,7 +332,7 @@ window.TRPG = {
   },
   {
    "item": "人外化",
-   "level": "green",
+   "level": "none",
    "note": ""
   },
   {
@@ -342,7 +342,7 @@ window.TRPG = {
   },
   {
    "item": "失憶",
-   "level": "green",
+   "level": "none",
    "note": ""
   },
   {
@@ -368,7 +368,7 @@ window.TRPG = {
   {
    "item": "確定LOST",
    "level": "green",
-   "note": "PC／KPC／NPC"
+   "note": ""
   },
   {
    "item": "外遇",
@@ -383,11 +383,11 @@ window.TRPG = {
   {
    "item": "懷孕",
    "level": "yellow",
-   "note": "同上"
+   "note": "不要莫名其妙的懷孕（就是在說某個本）男孕也不行"
   },
   {
    "item": "後遺症",
-   "level": "green",
+   "level": "none",
    "note": ""
   },
   {
@@ -397,7 +397,7 @@ window.TRPG = {
   },
   {
    "item": "有關剩餘壽命的設定",
-   "level": "green",
+   "level": "none",
    "note": ""
   },
   {
@@ -422,7 +422,7 @@ window.TRPG = {
   },
   {
    "item": "想自殺的人",
-   "level": "green",
+   "level": "none",
    "note": ""
   },
   {
@@ -508,7 +508,7 @@ window.TRPG = {
   {
    "item": "強迫進行犯罪行為",
    "level": "yellow",
-   "note": "同上"
+   "note": "要看什麼事件，性相關的NG"
   },
   {
    "item": "都市傳說",
