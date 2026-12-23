@@ -347,7 +347,7 @@ window.TRPG = {
   },
   {
    "item": "打破第四道牆的演出",
-   "level": "green",
+   "level": "none",
    "note": ""
   },
   {
@@ -362,12 +362,12 @@ window.TRPG = {
   },
   {
    "item": "過去曾遭遇重要之人的死亡",
-   "level": "green",
+   "level": "none",
    "note": ""
   },
   {
    "item": "確定LOST",
-   "level": "green",
+   "level": "none",
    "note": ""
   },
   {
@@ -498,7 +498,7 @@ window.TRPG = {
   {
    "item": "PC成為事件當事人",
    "level": "yellow",
-   "note": "要看什麼事件，性相關的NG"
+   "note": "要看什麼事件\n性相關的NG"
   },
   {
    "item": "特定思想的強迫",
@@ -533,7 +533,7 @@ window.TRPG = {
   {
    "item": "近親相姦",
    "level": "red",
-   "note": "太噁了"
+   "note": "主動／被動"
   },
   {
    "item": "四肢殘缺",
@@ -543,7 +543,7 @@ window.TRPG = {
   {
    "item": "霸凌演出",
    "level": "yellow",
-   "note": ""
+   "note": "加害／被害"
   },
   {
    "item": "NL",
