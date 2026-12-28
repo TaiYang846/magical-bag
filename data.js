@@ -3169,6 +3169,27 @@ window.TRPG = {
    "coverFit": "",
    "hoUrl": "https://kuizy.net/analysis/28944",
    "read": "未讀"
+  },
+  {
+   "name": "不完全なる図書館",
+   "alias": "",
+   "author": "文町",
+   "players": "1人",
+   "era": "現代",
+   "type": [
+    "Closed"
+   ],
+   "secret": false,
+   "mode": "",
+   "url": "https://booth.pm/zh-tw/items/1290343",
+   "note": "",
+   "translated": true,
+   "cover": "covers/img-my6yf56h.jpg",
+   "intro": "探索者是對〈心理學〉、〈精神分析〉、〈人類學〉等知識有所涉獵的人類。來到圖書館查詢某些資料的探索者被某本書吸引了注意，不禁埋頭閱讀了許久。\n\n被圖書館裡播放的「螢之光」喚回現實的時候，時間已經是16點55分了。正當探索者打算去辦理手邊書籍的借閱手續而前往服務櫃檯時，館內的照明突然全部關閉。\n\n不一會兒，頭頂傳來「咻咻」的瓦斯聲，突然，天花板上亮起了橙色的燈光。重新收回視線的探索者眼前出現的是一座擺著無數書架的陌生圖書館。",
+   "coverPos": "50% 50%",
+   "coverFit": "",
+   "hoUrl": "",
+   "read": "未讀"
   }
  ],
  "rules": [
