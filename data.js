@@ -3238,8 +3238,8 @@ window.TRPG = {
    "type": [
     "City探索"
    ],
-   "secret": false,
-   "mode": "",
+   "secret": true,
+   "mode": "新規限",
    "url": "https://booth.pm/zh-tw/items/3154073",
    "note": "",
    "translated": false,
